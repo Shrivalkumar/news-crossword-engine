@@ -1,0 +1,446 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-23",
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "expected_solves": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "forecast_error": 0.25,
+    "distance_from_target": 0.0,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "bias": [
+        0.0,
+        -0.3096
+      ],
+      "sports_fan": [
+        0.0,
+        -0.3493
+      ],
+      "entertainment_fan": [
+        0.0,
+        -0.1063
+      ],
+      "current_affairs_fan": [
+        0.0,
+        0.146
+      ],
+      "home_topic": [
+        0.0,
+        1.5814
+      ],
+      "in_headline": [
+        0.0,
+        1.0702
+      ],
+      "home_and_headline": [
+        0.0,
+        0.4822
+      ],
+      "oblique_clue": [
+        0.0,
+        0.7514
+      ],
+      "everyday_word": [
+        0.0,
+        0.1098
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "When using oblique clues for body answers, include a distinctive hint to avoid blanks.",
+      "oblique_share": -1.0,
+      "evidence": "Both sports_fan and current_affairs_fan left 1A blank, indicating the oblique body clue was too vague.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1A",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "1A",
+          "result": "missed"
+        }
+      ],
+      "prediction": "Future puzzles will see fewer blanks on oblique body clues."
+    },
+    "playbook_version": 1,
+    "lessons": [
+      "When using oblique clues for body answers, include a distinctive hint to avoid blanks."
+    ],
+    "oblique_share": 0.5
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-24",
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "expected_solves": {
+      "sports_fan": 5.42,
+      "entertainment_fan": 5.58,
+      "current_affairs_fan": 5.91
+    },
+    "forecast_error": 0.159,
+    "distance_from_target": 0.33,
+    "last_change": "kept (distance 0.0 -> 0.33)",
+    "weight_changes": {
+      "bias": [
+        -0.3096,
+        -0.006
+      ],
+      "sports_fan": [
+        -0.3493,
+        -0.4283
+      ],
+      "current_affairs_fan": [
+        0.146,
+        0.481
+      ],
+      "home_topic": [
+        1.5814,
+        2.0587
+      ],
+      "in_headline": [
+        1.0702,
+        0.882
+      ],
+      "home_and_headline": [
+        0.4822,
+        0.5596
+      ],
+      "oblique_clue": [
+        0.7514,
+        -0.1107
+      ],
+      "everyday_word": [
+        0.1098,
+        -0.5518
+      ],
+      "long_answer": [
+        0.0043,
+        0.5636
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "When crafting oblique clues for headline answers, omit overly specific phrasing that directly hints at the answer.",
+      "oblique_share": -1.0,
+      "evidence": "current_affairs_fan solved 7 of 8, exceeding target; the 8A WINTERING clue was very explicit, leading to an easy solve.",
+      "proof": [
+        {
+          "persona": "current_affairs_fan",
+          "word": "8A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future puzzles will keep current_affairs_fan solves at 5‑6 by making headline oblique clues less revealing."
+    },
+    "playbook_version": 2,
+    "lessons": [
+      "When using oblique clues for body answers, include a distinctive hint to avoid blanks.",
+      "When crafting oblique clues for headline answers, omit overly specific phrasing that directly hints at the answer."
+    ],
+    "oblique_share": 0.5
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-25",
+    "words_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "expected_solves": {
+      "sports_fan": 5.13,
+      "entertainment_fan": 5.23,
+      "current_affairs_fan": 5.78
+    },
+    "forecast_error": 0.173,
+    "distance_from_target": 0.33,
+    "last_change": "kept (distance 0.33 -> 0.33)",
+    "weight_changes": {
+      "bias": [
+        -0.006,
+        -0.1487
+      ],
+      "sports_fan": [
+        -0.4283,
+        -0.2114
+      ],
+      "current_affairs_fan": [
+        0.481,
+        0.13
+      ],
+      "home_topic": [
+        2.0587,
+        2.3787
+      ],
+      "in_headline": [
+        0.882,
+        1.0433
+      ],
+      "oblique_clue": [
+        -0.1107,
+        0.3638
+      ],
+      "everyday_word": [
+        -0.5518,
+        -0.3256
+      ],
+      "long_answer": [
+        0.5636,
+        0.2856
+      ]
+    },
+    "rejected_change": "false evidence: sports_fan 4D was not solved",
+    "change": {
+      "action": "replace_lesson",
+      "lesson_index": 1,
+      "text": "When writing headline clues, avoid phrasing that directly mirrors the headline wording; use more indirect references.",
+      "oblique_share": -1.0,
+      "evidence": "Sports_fan solved 7 of 8, likely aided by the overly direct headline clue for 1D TRIBE.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "2A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "4D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "5A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "6D",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future puzzles will have slightly fewer solves for the sports_fan, bringing them closer to the target range."
+    },
+    "playbook_version": 3,
+    "lessons": [
+      "When using oblique clues for body answers, include a distinctive hint to avoid blanks.",
+      "When crafting oblique clues for headline answers, omit overly specific phrasing that directly hints at the answer."
+    ],
+    "oblique_share": 0.5
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-26",
+    "words_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 5
+    },
+    "expected_solves": {
+      "sports_fan": 5.55,
+      "entertainment_fan": 5.52,
+      "current_affairs_fan": 5.68
+    },
+    "forecast_error": 0.141,
+    "distance_from_target": 1.0,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "entertainment_fan": [
+        -0.0673,
+        0.1992
+      ],
+      "current_affairs_fan": [
+        0.13,
+        -0.2058
+      ],
+      "home_topic": [
+        2.3787,
+        2.4374
+      ],
+      "in_headline": [
+        1.0433,
+        1.1965
+      ],
+      "oblique_clue": [
+        0.3638,
+        0.6696
+      ],
+      "everyday_word": [
+        -0.3256,
+        -0.0194
+      ],
+      "long_answer": [
+        0.2856,
+        0.1315
+      ]
+    },
+    "change": {
+      "action": "replace_lesson",
+      "lesson_index": 1,
+      "text": "When crafting headline clues, avoid phrasing that directly names or strongly alludes to the answer.",
+      "oblique_share": -1.0,
+      "evidence": "Entertainment fan solved all 8 words, likely aided by the overly specific headline clue for SUCHET.",
+      "proof": [
+        {
+          "persona": "entertainment_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "4D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "1A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future headline clues will be less explicit, reducing the number of solves for the entertainment fan to 6‑7."
+    },
+    "playbook_version": 4,
+    "lessons": [
+      "When using oblique clues for body answers, include a distinctive hint to avoid blanks.",
+      "When crafting headline clues, avoid phrasing that directly names or strongly alludes to the answer."
+    ],
+    "oblique_share": 0.5
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-27",
+    "words_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "expected_solves": {
+      "sports_fan": 5.59,
+      "entertainment_fan": 5.85,
+      "current_affairs_fan": 5.46
+    },
+    "forecast_error": 0.129,
+    "distance_from_target": 1.67,
+    "last_change": "reverted (distance 1.0 -> 1.67)",
+    "weight_changes": {
+      "bias": [
+        -0.1761,
+        0.2626
+      ],
+      "entertainment_fan": [
+        0.1992,
+        0.3959
+      ],
+      "current_affairs_fan": [
+        -0.2058,
+        -0.0073
+      ],
+      "home_topic": [
+        2.4374,
+        2.3505
+      ],
+      "in_headline": [
+        1.1965,
+        0.8991
+      ],
+      "oblique_clue": [
+        0.6696,
+        0.3554
+      ],
+      "everyday_word": [
+        -0.0194,
+        -0.0986
+      ],
+      "long_answer": [
+        0.1315,
+        0.2186
+      ]
+    },
+    "change": {
+      "action": "replace_lesson",
+      "lesson_index": 1,
+      "text": "When writing oblique clues for headline answers, use broader references and avoid wording that directly points to the answer.",
+      "oblique_share": -1.0,
+      "evidence": "All three personas solved 7‑8 words, indicating clues were too revealing, especially the oblique headline clues.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "8A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "8A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future puzzles will see each persona solving 5‑6 words, balancing difficulty."
+    },
+    "playbook_version": 5,
+    "lessons": [
+      "When using oblique clues for body answers, include a distinctive hint to avoid blanks.",
+      "When writing oblique clues for headline answers, use broader references and avoid wording that directly points to the answer."
+    ],
+    "oblique_share": 0.5
+  }
+]

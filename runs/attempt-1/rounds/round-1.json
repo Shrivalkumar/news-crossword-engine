@@ -1,0 +1,541 @@
+{
+  "round": 1,
+  "puzzle": {
+    "puzzle_id": "round-1",
+    "news_date": "2026-12-23",
+    "grid": [
+      "#CLIMBER#",
+      "###N#U###",
+      "#C#VAR###",
+      "HOPE#N###",
+      "#N#RAHUL#",
+      "#S#N#A###",
+      "#O#E#M###",
+      "#L#S#####",
+      "WEISHAUPT"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "answer": "CLIMBER",
+        "clue": "Self‑described player who praised the new mountain‑game experience",
+        "topic": "entertainment",
+        "source": {
+          "title": "Hidden gems and unexpected favourites: ​the best games of 2026 according to you",
+          "url": "https://www.theguardian.com/games/2026/dec/22/hidden-gems-and-unexpected-favourites-the-best-games-of-2026-according-to-you",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "INVERNESS",
+        "clue": "Scottish city noted for racing ahead in house‑price gains",
+        "topic": "current_affairs",
+        "source": {
+          "title": "UK’s north-south house price divide ‘narrowest for 15 years’, data shows",
+          "url": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "answer": "BURNHAM",
+        "clue": "Mayor who might water down the plan to halve England’s police forces",
+        "topic": "current_affairs",
+        "source": {
+          "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 2,
+        "answer": "CONSOLE",
+        "clue": "Device that sparked the writer’s lifelong gaming career",
+        "topic": "entertainment",
+        "source": {
+          "title": "The gift that changed me: the video games console that led to a career, a partner and a family",
+          "url": "https://www.theguardian.com/games/2026/dec/23/the-gift-that-changed-me-the-video-games-console-that-led-to-a-career-a-partner-and-a-family",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 3,
+        "col": 4,
+        "answer": "VAR",
+        "clue": "Technology used to review disputed goals and penalties",
+        "topic": "sports",
+        "source": {
+          "title": "After review: a clear and obvious history of football’s first decade with VAR",
+          "url": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 4,
+        "col": 1,
+        "answer": "HOPE",
+        "clue": "Optimistic name of the Kentucky teen home in the debut novel",
+        "topic": "entertainment",
+        "source": {
+          "title": "Hope House by Joe Bond review – an uplifting debut of troubled teens",
+          "url": "https://www.theguardian.com/books/2026/dec/23/hope-house-by-joe-bond-review-an-uplifting-debut-of-troubled-teens",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 5,
+        "col": 4,
+        "answer": "RAHUL",
+        "clue": "Indian batsman who amassed 458 runs in 2026 Tests",
+        "topic": "sports",
+        "source": {
+          "title": "The Spin | The men’s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
+          "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
+          "published_date": "2026-12-23"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "WEISHAUPT",
+        "clue": "Professor who founded the Bavarian secret order in 1776",
+        "topic": "entertainment",
+        "source": {
+          "title": "Illuminati by Michael Taylor review – how did we get so obsessed with this secret society?",
+          "url": "https://www.theguardian.com/books/2026/dec/23/illuminati-by-michael-taylor-review-how-did-we-get-so-obsessed-with-this-secret-society",
+          "published_date": "2026-12-23"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "VAR"
+          },
+          {
+            "word": "7A",
+            "guess": "RAHUL"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": "WEISHAUPT"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "CONSOLE"
+          },
+          {
+            "word": "6A",
+            "guess": "HOPE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "VAR"
+          },
+          {
+            "word": "8A",
+            "guess": "WEISHAUPT"
+          },
+          {
+            "word": "4D",
+            "guess": "CONSOLE"
+          },
+          {
+            "word": "6A",
+            "guess": "HOPE"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "INVERNESS"
+          },
+          {
+            "word": "1A",
+            "guess": "CLIMBER"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "VAR"
+          },
+          {
+            "word": "2D",
+            "guess": "INVERNESS"
+          },
+          {
+            "word": "3D",
+            "guess": "BURNHAM"
+          },
+          {
+            "word": "4D",
+            "guess": "CONSOLE"
+          },
+          {
+            "word": "8A",
+            "guess": "WEISHAUPT"
+          },
+          {
+            "word": "7A",
+            "guess": "ROHIT"
+          },
+          {
+            "word": "6A",
+            "guess": "HOPE"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "ideas": {
+    "1A": {
+      "answer": "CLIMBER",
+      "clue": "Self‑described player who praised the new mountain‑game experience",
+      "article_id": "games/2026/dec/22/hidden-gems-and-unexpected-favourites-the-best-games-of-2026-according-to-you",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": true
+    },
+    "2D": {
+      "answer": "INVERNESS",
+      "clue": "Scottish city noted for racing ahead in house‑price gains",
+      "article_id": "business/2026/dec/23/uk-north-south-house-price-divide-data",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "3D": {
+      "answer": "BURNHAM",
+      "clue": "Mayor who might water down the plan to halve England’s police forces",
+      "article_id": "uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "4D": {
+      "answer": "CONSOLE",
+      "clue": "Device that sparked the writer’s lifelong gaming career",
+      "article_id": "games/2026/dec/23/the-gift-that-changed-me-the-video-games-console-that-led-to-a-career-a-partner-and-a-family",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": true
+    },
+    "5A": {
+      "answer": "VAR",
+      "clue": "Technology used to review disputed goals and penalties",
+      "article_id": "football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "6A": {
+      "answer": "HOPE",
+      "clue": "Optimistic name of the Kentucky teen home in the debut novel",
+      "article_id": "books/2026/dec/23/hope-house-by-joe-bond-review-an-uplifting-debut-of-troubled-teens",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "7A": {
+      "answer": "RAHUL",
+      "clue": "Indian batsman who amassed 458 runs in 2026 Tests",
+      "article_id": "sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "8A": {
+      "answer": "WEISHAUPT",
+      "clue": "Professor who founded the Bavarian secret order in 1776",
+      "article_id": "books/2026/dec/23/illuminati-by-michael-taylor-review-how-did-we-get-so-obsessed-with-this-secret-society",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "VAR",
+          "pattern": "___"
+        },
+        {
+          "word": "7A",
+          "guess": "RAHUL",
+          "pattern": "_____"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "pattern": "__V_R____"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "pattern": "__R_H__"
+        },
+        {
+          "word": "8A",
+          "guess": "WEISHAUPT",
+          "pattern": "_________"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "_______"
+        },
+        {
+          "word": "4D",
+          "guess": "CONSOLE",
+          "pattern": "______E"
+        },
+        {
+          "word": "6A",
+          "guess": "HOPE",
+          "pattern": "_O__"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "VAR",
+          "pattern": "___"
+        },
+        {
+          "word": "8A",
+          "guess": "WEISHAUPT",
+          "pattern": "_________"
+        },
+        {
+          "word": "4D",
+          "guess": "CONSOLE",
+          "pattern": "______E"
+        },
+        {
+          "word": "6A",
+          "guess": "HOPE",
+          "pattern": "_O__"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "pattern": "__R____"
+        },
+        {
+          "word": "2D",
+          "guess": "INVERNESS",
+          "pattern": "__VE____S"
+        },
+        {
+          "word": "1A",
+          "guess": "CLIMBER",
+          "pattern": "__I____"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "pattern": "R____"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "VAR",
+          "pattern": "___"
+        },
+        {
+          "word": "2D",
+          "guess": "INVERNESS",
+          "pattern": "__V______"
+        },
+        {
+          "word": "3D",
+          "guess": "BURNHAM",
+          "pattern": "__R____"
+        },
+        {
+          "word": "4D",
+          "guess": "CONSOLE",
+          "pattern": "_______"
+        },
+        {
+          "word": "8A",
+          "guess": "WEISHAUPT",
+          "pattern": "_E_S_____"
+        },
+        {
+          "word": "7A",
+          "guess": "ROHIT",
+          "pattern": "R_H__"
+        },
+        {
+          "word": "6A",
+          "guess": "HOPE",
+          "pattern": "_O_E"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "__I_B__"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "forecast_error": 0.25,
+    "distance_from_target": 0.0,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "bias": [
+        0.0,
+        -0.3096
+      ],
+      "sports_fan": [
+        0.0,
+        -0.3493
+      ],
+      "entertainment_fan": [
+        0.0,
+        -0.1063
+      ],
+      "current_affairs_fan": [
+        0.0,
+        0.146
+      ],
+      "home_topic": [
+        0.0,
+        1.5814
+      ],
+      "in_headline": [
+        0.0,
+        1.0702
+      ],
+      "home_and_headline": [
+        0.0,
+        0.4822
+      ],
+      "oblique_clue": [
+        0.0,
+        0.7514
+      ],
+      "everyday_word": [
+        0.0,
+        0.1098
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "When using oblique clues for body answers, include a distinctive hint to avoid blanks.",
+      "oblique_share": -1.0,
+      "evidence": "Both sports_fan and current_affairs_fan left 1A blank, indicating the oblique body clue was too vague.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1A",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "1A",
+          "result": "missed"
+        }
+      ],
+      "prediction": "Future puzzles will see fewer blanks on oblique body clues."
+    },
+    "playbook_version": 1,
+    "lessons": [
+      "When using oblique clues for body answers, include a distinctive hint to avoid blanks."
+    ],
+    "oblique_share": 0.5
+  }
+}

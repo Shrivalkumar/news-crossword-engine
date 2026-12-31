@@ -1,0 +1,543 @@
+{
+  "round": 5,
+  "puzzle": {
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-27",
+    "grid": [
+      "#SIEMENS#",
+      "####A###C",
+      "##HARRY#A",
+      "#S##K###N",
+      "#L##R###N",
+      "LAMPARD#A",
+      "#D##M#O#B",
+      "#E####V#I",
+      "##DICKENS"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "answer": "SIEMENS",
+        "clue": "German maker that caused a diplomatic uproar when chosen for new Eurostar trains",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+          "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "MARKRAM",
+        "clue": "South African batter whose angry swing struck a spectator’s shoulder",
+        "topic": "sports",
+        "source": {
+          "title": "South Africa apologise after Aiden Markram’s bat hits fan in ‘freakish accident’",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 9,
+        "answer": "CANNABIS",
+        "clue": "Most common drug detected in drivers stopped on UK roads this winter",
+        "topic": "current_affairs",
+        "source": {
+          "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 3,
+        "answer": "HARRY",
+        "clue": "Wizard whose new series is described as drained of colour",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
+          "url": "https://www.theguardian.com/film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 2,
+        "answer": "SLADE",
+        "clue": "Exeter centre who marked his 200th league appearance with a decisive try",
+        "topic": "sports",
+        "source": {
+          "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "LAMPARD",
+        "clue": "Former player‑turned‑manager whose side hosted the Chelsea‑Coventry clash",
+        "topic": "sports",
+        "source": {
+          "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+          "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "7D",
+        "direction": "down",
+        "row": 6,
+        "col": 7,
+        "answer": "DOVE",
+        "clue": "Bird whose summer song is fading from England’s countryside",
+        "topic": "other",
+        "source": {
+          "title": "‘Turtle doves have become the zeitgeist’: secrets of the rare bird revealed by Kent wildlife volunteers",
+          "url": "https://www.theguardian.com/environment/2026/dec/27/turtle-doves-have-become-the-zeitgeist-secrets-of-the-rare-bird-revealed-by-kent-wildlife-volunteers",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 3,
+        "answer": "DICKENS",
+        "clue": "Author whose name headlines a BBC adaptation of a French‑revolution tale",
+        "topic": "entertainment",
+        "source": {
+          "title": "TV tonight: Mirren Mack and Kit Harington star in a fiery, thrilling Dickens adaptation",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-tonight-mirren-mack-and-kit-harington-star-in-a-fiery-thrilling-dickens-adaptation",
+          "published_date": "2026-12-27"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "MARKRAM"
+          },
+          {
+            "word": "5D",
+            "guess": "SLADE"
+          },
+          {
+            "word": "6A",
+            "guess": "LAMPARD"
+          },
+          {
+            "word": "7D",
+            "guess": "DOVE"
+          },
+          {
+            "word": "1A",
+            "guess": "SIEMENS"
+          },
+          {
+            "word": "4A",
+            "guess": "HARRY"
+          },
+          {
+            "word": "8A",
+            "guess": "DICKENS"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "HARRY"
+          },
+          {
+            "word": "8A",
+            "guess": "DICKENS"
+          },
+          {
+            "word": "7D",
+            "guess": "DOVE"
+          },
+          {
+            "word": "5D",
+            "guess": "SLADE"
+          },
+          {
+            "word": "2D",
+            "guess": "MARKRAM"
+          },
+          {
+            "word": "6A",
+            "guess": "LAMPARD"
+          },
+          {
+            "word": "1A",
+            "guess": "SIEMENS"
+          },
+          {
+            "word": "3D",
+            "guess": "CANNABIS"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "SIEMENS"
+          },
+          {
+            "word": "3D",
+            "guess": "CANNABIS"
+          },
+          {
+            "word": "2D",
+            "guess": "MARKRAM"
+          },
+          {
+            "word": "7D",
+            "guess": "DOVE"
+          },
+          {
+            "word": "5D",
+            "guess": "SLADE"
+          },
+          {
+            "word": "4A",
+            "guess": "HARRY"
+          },
+          {
+            "word": "6A",
+            "guess": "LAMPARD"
+          },
+          {
+            "word": "8A",
+            "guess": "DICKENS"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ]
+  },
+  "ideas": {
+    "1A": {
+      "answer": "SIEMENS",
+      "clue": "German maker that caused a diplomatic uproar when chosen for new Eurostar trains",
+      "article_id": "business/2026/dec/27/eurostar-virgin-share-london-depot",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "2D": {
+      "answer": "MARKRAM",
+      "clue": "South African batter whose angry swing struck a spectator’s shoulder",
+      "article_id": "sport/2026/dec/27/south-africa-apologise-aiden-markram-bat-hits-england-fan-second-test-day-two-cricket",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "3D": {
+      "answer": "CANNABIS",
+      "clue": "Most common drug detected in drivers stopped on UK roads this winter",
+      "article_id": "uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": true
+    },
+    "4A": {
+      "answer": "HARRY",
+      "clue": "Wizard whose new series is described as drained of colour",
+      "article_id": "film/2026/dec/27/drained-of-all-colour-and-magic-why-do-modern-films-and-tv-shows-look-so-washed-out",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "5D": {
+      "answer": "SLADE",
+      "clue": "Exeter centre who marked his 200th league appearance with a decisive try",
+      "article_id": "sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "6A": {
+      "answer": "LAMPARD",
+      "clue": "Former player‑turned‑manager whose side hosted the Chelsea‑Coventry clash",
+      "article_id": "football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+      "topic": "sports",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "7D": {
+      "answer": "DOVE",
+      "clue": "Bird whose summer song is fading from England’s countryside",
+      "article_id": "environment/2026/dec/27/turtle-doves-have-become-the-zeitgeist-secrets-of-the-rare-bird-revealed-by-kent-wildlife-volunteers",
+      "topic": "other",
+      "depth": "body",
+      "style": "direct",
+      "everyday": true
+    },
+    "8A": {
+      "answer": "DICKENS",
+      "clue": "Author whose name headlines a BBC adaptation of a French‑revolution tale",
+      "article_id": "tv-and-radio/2026/dec/27/tv-tonight-mirren-mack-and-kit-harington-star-in-a-fiery-thrilling-dickens-adaptation",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MARKRAM",
+          "pattern": "_______"
+        },
+        {
+          "word": "5D",
+          "guess": "SLADE",
+          "pattern": "_____"
+        },
+        {
+          "word": "6A",
+          "guess": "LAMPARD",
+          "pattern": "_A__A__"
+        },
+        {
+          "word": "7D",
+          "guess": "DOVE",
+          "pattern": "D___"
+        },
+        {
+          "word": "1A",
+          "guess": "SIEMENS",
+          "pattern": "___M___"
+        },
+        {
+          "word": "4A",
+          "guess": "HARRY",
+          "pattern": "__R__"
+        },
+        {
+          "word": "8A",
+          "guess": "DICKENS",
+          "pattern": "____E__"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "pattern": "_______S"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "HARRY",
+          "pattern": "_____"
+        },
+        {
+          "word": "8A",
+          "guess": "DICKENS",
+          "pattern": "_______"
+        },
+        {
+          "word": "7D",
+          "guess": "DOVE",
+          "pattern": "___E"
+        },
+        {
+          "word": "5D",
+          "guess": "SLADE",
+          "pattern": "_____"
+        },
+        {
+          "word": "2D",
+          "guess": "MARKRAM",
+          "pattern": "__R____"
+        },
+        {
+          "word": "6A",
+          "guess": "LAMPARD",
+          "pattern": "_A__A_D"
+        },
+        {
+          "word": "1A",
+          "guess": "SIEMENS",
+          "pattern": "___M___"
+        },
+        {
+          "word": "3D",
+          "guess": "CANNABIS",
+          "pattern": "_______S"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SIEMENS",
+          "pattern": "_______"
+        },
+        {
+          "word": "3D",
+          "guess": "CANNABIS",
+          "pattern": "________"
+        },
+        {
+          "word": "2D",
+          "guess": "MARKRAM",
+          "pattern": "M______"
+        },
+        {
+          "word": "7D",
+          "guess": "DOVE",
+          "pattern": "____"
+        },
+        {
+          "word": "5D",
+          "guess": "SLADE",
+          "pattern": "_____"
+        },
+        {
+          "word": "4A",
+          "guess": "HARRY",
+          "pattern": "__R__"
+        },
+        {
+          "word": "6A",
+          "guess": "LAMPARD",
+          "pattern": "_A__A_D"
+        },
+        {
+          "word": "8A",
+          "guess": "DICKENS",
+          "pattern": "____E_S"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 5.59,
+      "entertainment_fan": 5.85,
+      "current_affairs_fan": 5.46
+    },
+    "forecast_error": 0.129,
+    "distance_from_target": 1.67,
+    "last_change": "reverted (distance 1.0 -> 1.67)",
+    "weight_changes": {
+      "bias": [
+        -0.1761,
+        0.2626
+      ],
+      "entertainment_fan": [
+        0.1992,
+        0.3959
+      ],
+      "current_affairs_fan": [
+        -0.2058,
+        -0.0073
+      ],
+      "home_topic": [
+        2.4374,
+        2.3505
+      ],
+      "in_headline": [
+        1.1965,
+        0.8991
+      ],
+      "oblique_clue": [
+        0.6696,
+        0.3554
+      ],
+      "everyday_word": [
+        -0.0194,
+        -0.0986
+      ],
+      "long_answer": [
+        0.1315,
+        0.2186
+      ]
+    },
+    "change": {
+      "action": "replace_lesson",
+      "lesson_index": 1,
+      "text": "When writing oblique clues for headline answers, use broader references and avoid wording that directly points to the answer.",
+      "oblique_share": -1.0,
+      "evidence": "All three personas solved 7‑8 words, indicating clues were too revealing, especially the oblique headline clues.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "8A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "8A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future puzzles will see each persona solving 5‑6 words, balancing difficulty."
+    },
+    "playbook_version": 5,
+    "lessons": [
+      "When using oblique clues for body answers, include a distinctive hint to avoid blanks.",
+      "When writing oblique clues for headline answers, use broader references and avoid wording that directly points to the answer."
+    ],
+    "oblique_share": 0.5
+  }
+}

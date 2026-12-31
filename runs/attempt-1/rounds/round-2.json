@@ -1,0 +1,537 @@
+{
+  "round": 2,
+  "puzzle": {
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-24",
+    "grid": [
+      "R#OAKES##",
+      "E###A##M#",
+      "N##INDIA#",
+      "S###E##C#",
+      "H####HART",
+      "A###B##O#",
+      "WINTERING",
+      "####A####",
+      "####N####"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 1,
+        "answer": "RENSHAW",
+        "clue": "Australian opener sidelined by a hamstring just before the Boxing Day Test",
+        "topic": "sports",
+        "source": {
+          "title": "Matt Renshaw ruled out of Boxing Day Test as Cummins and Hazlewood near return",
+          "url": "https://www.theguardian.com/sport/2026/dec/24/cummins-hazlewood-return-australia-boxing-day-test-cricket",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 1,
+        "col": 3,
+        "answer": "OAKES",
+        "clue": "British foosball champion freed after ICE detention",
+        "topic": "current_affairs",
+        "source": {
+          "title": "‘A weight has lifted,’ says British table football champion back home after detention by ICE",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "answer": "KANE",
+        "clue": "England striker whose Bayern move sparked global debate over the best forward",
+        "topic": "sports",
+        "source": {
+          "title": "Harry Kane and the gamble that paid off to make him the best in the world",
+          "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 8,
+        "answer": "MACRON",
+        "clue": "French president’s spouse who made a cameo in the Parisian series finale",
+        "topic": "entertainment",
+        "source": {
+          "title": "Emily in Paris final season review – watching this is an absolute chore",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 3,
+        "col": 4,
+        "answer": "INDIA",
+        "clue": "Host nation that suffered a 4‑0 defeat in a high‑profile friendly against Brazil",
+        "topic": "sports",
+        "source": {
+          "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+          "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 6,
+        "answer": "HART",
+        "clue": "Comedian hosts a festive game night in a Victorian‑styled mansion",
+        "topic": "entertainment",
+        "source": {
+          "title": "Christmas Eve TV: Miranda Hart’s games night is such fun",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "7D",
+        "direction": "down",
+        "row": 6,
+        "col": 5,
+        "answer": "BEAN",
+        "clue": "Former BoE deputy warns of a wage squeeze",
+        "topic": "current_affairs",
+        "source": {
+          "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
+          "url": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "WINTERING",
+        "clue": "Concept that turns the cold months into a period of purposeful rest",
+        "topic": "entertainment",
+        "source": {
+          "title": "Wintering by Katherine May audiobook review – finding joy in the season",
+          "url": "https://www.theguardian.com/books/2026/dec/24/wintering-by-katherine-may-audiobook-review-finding-joy-in-the-season",
+          "published_date": "2026-12-24"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "KANE"
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": "INDIA"
+          },
+          {
+            "word": "6A",
+            "guess": "MIRI"
+          },
+          {
+            "word": "1D",
+            "guess": "RENSHAW"
+          },
+          {
+            "word": "8A",
+            "guess": "WINTERING"
+          },
+          {
+            "word": "7D",
+            "guess": "BEER"
+          },
+          {
+            "word": "4D",
+            "guess": "MACRON"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "HART"
+          },
+          {
+            "word": "3D",
+            "guess": "KANE"
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": "INDIA"
+          },
+          {
+            "word": "4D",
+            "guess": "MACRON"
+          },
+          {
+            "word": "8A",
+            "guess": "WINTERING"
+          },
+          {
+            "word": "1D",
+            "guess": "RENSHAW"
+          },
+          {
+            "word": "7D",
+            "guess": "DEAN"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2A",
+            "guess": "OAKES"
+          },
+          {
+            "word": "3D",
+            "guess": "KANE"
+          },
+          {
+            "word": "7D",
+            "guess": "BEAN"
+          },
+          {
+            "word": "1D",
+            "guess": "RENSHAW"
+          },
+          {
+            "word": "8A",
+            "guess": "WINTERING"
+          },
+          {
+            "word": "6A",
+            "guess": "MIRA"
+          },
+          {
+            "word": "5A",
+            "guess": "INDIA"
+          },
+          {
+            "word": "4D",
+            "guess": "MACRON"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  },
+  "ideas": {
+    "1D": {
+      "answer": "RENSHAW",
+      "clue": "Australian opener sidelined by a hamstring just before the Boxing Day Test",
+      "article_id": "sport/2026/dec/24/cummins-hazlewood-return-australia-boxing-day-test-cricket",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "2A": {
+      "answer": "OAKES",
+      "clue": "British foosball champion freed after ICE detention",
+      "article_id": "us-news/2026/dec/24/callum-oakes-interview-ice-deportation",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "3D": {
+      "answer": "KANE",
+      "clue": "England striker whose Bayern move sparked global debate over the best forward",
+      "article_id": "football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "4D": {
+      "answer": "MACRON",
+      "clue": "French president’s spouse who made a cameo in the Parisian series finale",
+      "article_id": "tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "5A": {
+      "answer": "INDIA",
+      "clue": "Host nation that suffered a 4‑0 defeat in a high‑profile friendly against Brazil",
+      "article_id": "football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "6A": {
+      "answer": "HART",
+      "clue": "Comedian hosts a festive game night in a Victorian‑styled mansion",
+      "article_id": "tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "7D": {
+      "answer": "BEAN",
+      "clue": "Former BoE deputy warns of a wage squeeze",
+      "article_id": "money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "8A": {
+      "answer": "WINTERING",
+      "clue": "Concept that turns the cold months into a period of purposeful rest",
+      "article_id": "books/2026/dec/24/wintering-by-katherine-may-audiobook-review-finding-joy-in-the-season",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KANE",
+          "pattern": "____"
+        },
+        {
+          "word": "2A",
+          "guess": "",
+          "pattern": "__K__"
+        },
+        {
+          "word": "5A",
+          "guess": "INDIA",
+          "pattern": "_N___"
+        },
+        {
+          "word": "6A",
+          "guess": "MIRI",
+          "pattern": "____"
+        },
+        {
+          "word": "1D",
+          "guess": "RENSHAW",
+          "pattern": "_______"
+        },
+        {
+          "word": "8A",
+          "guess": "WINTERING",
+          "pattern": "W________"
+        },
+        {
+          "word": "7D",
+          "guess": "BEER",
+          "pattern": "_E__"
+        },
+        {
+          "word": "4D",
+          "guess": "MACRON",
+          "pattern": "_A___N"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "HART",
+          "pattern": "____"
+        },
+        {
+          "word": "3D",
+          "guess": "KANE",
+          "pattern": "____"
+        },
+        {
+          "word": "2A",
+          "guess": "",
+          "pattern": "__K__"
+        },
+        {
+          "word": "5A",
+          "guess": "INDIA",
+          "pattern": "_N___"
+        },
+        {
+          "word": "4D",
+          "guess": "MACRON",
+          "pattern": "_A_R__"
+        },
+        {
+          "word": "8A",
+          "guess": "WINTERING",
+          "pattern": "_______N_"
+        },
+        {
+          "word": "1D",
+          "guess": "RENSHAW",
+          "pattern": "______W"
+        },
+        {
+          "word": "7D",
+          "guess": "DEAN",
+          "pattern": "_E__"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "OAKES",
+          "pattern": "_____"
+        },
+        {
+          "word": "3D",
+          "guess": "KANE",
+          "pattern": "K___"
+        },
+        {
+          "word": "7D",
+          "guess": "BEAN",
+          "pattern": "____"
+        },
+        {
+          "word": "1D",
+          "guess": "RENSHAW",
+          "pattern": "_______"
+        },
+        {
+          "word": "8A",
+          "guess": "WINTERING",
+          "pattern": "W___E____"
+        },
+        {
+          "word": "6A",
+          "guess": "MIRA",
+          "pattern": "____"
+        },
+        {
+          "word": "5A",
+          "guess": "INDIA",
+          "pattern": "_N___"
+        },
+        {
+          "word": "4D",
+          "guess": "MACRON",
+          "pattern": "_A___N"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 5.42,
+      "entertainment_fan": 5.58,
+      "current_affairs_fan": 5.91
+    },
+    "forecast_error": 0.159,
+    "distance_from_target": 0.33,
+    "last_change": "kept (distance 0.0 -> 0.33)",
+    "weight_changes": {
+      "bias": [
+        -0.3096,
+        -0.006
+      ],
+      "sports_fan": [
+        -0.3493,
+        -0.4283
+      ],
+      "current_affairs_fan": [
+        0.146,
+        0.481
+      ],
+      "home_topic": [
+        1.5814,
+        2.0587
+      ],
+      "in_headline": [
+        1.0702,
+        0.882
+      ],
+      "home_and_headline": [
+        0.4822,
+        0.5596
+      ],
+      "oblique_clue": [
+        0.7514,
+        -0.1107
+      ],
+      "everyday_word": [
+        0.1098,
+        -0.5518
+      ],
+      "long_answer": [
+        0.0043,
+        0.5636
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "When crafting oblique clues for headline answers, omit overly specific phrasing that directly hints at the answer.",
+      "oblique_share": -1.0,
+      "evidence": "current_affairs_fan solved 7 of 8, exceeding target; the 8A WINTERING clue was very explicit, leading to an easy solve.",
+      "proof": [
+        {
+          "persona": "current_affairs_fan",
+          "word": "8A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future puzzles will keep current_affairs_fan solves at 5‑6 by making headline oblique clues less revealing."
+    },
+    "playbook_version": 2,
+    "lessons": [
+      "When using oblique clues for body answers, include a distinctive hint to avoid blanks.",
+      "When crafting oblique clues for headline answers, omit overly specific phrasing that directly hints at the answer."
+    ],
+    "oblique_share": 0.5
+  }
+}

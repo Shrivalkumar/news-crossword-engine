@@ -16,6 +16,7 @@ from .models import HOME_TOPIC, PERSONAS, WORDS, Candidate, Play
 FEATURES = (
     "bias", "sports_fan", "entertainment_fan", "current_affairs_fan",
     "home_topic", "in_headline", "home_and_headline", "oblique_clue", "everyday_word", "long_answer",
+    "guessable",
 )
 PRIOR_PRECISION = 0.5  # pull towards zero; stops one odd game dominating
 UNTRIED_WEIGHT = 0.5  # words left after giving up are weaker evidence than real misses
@@ -23,8 +24,9 @@ BAND = (5, 6)
 
 
 class Idea(Candidate):
-    """A candidate plus the code-computed facts the learner uses."""
+    """A candidate plus the facts the learner uses."""
     everyday: bool = False  # appears in lower case in the article, so not a name
+    guessable: bool = False  # rated by the creator: gettable from general knowledge, without the news
 
 
 class Observation(BaseModel):
@@ -40,6 +42,7 @@ def features(idea: Idea, persona: str) -> list[float]:
     return [
         1.0, *(float(persona == p) for p in PERSONAS), home, headline, home * headline,
         float(idea.style == "oblique"), float(idea.everyday), float(len(idea.answer) >= 7),
+        float(idea.guessable),
     ]
 
 

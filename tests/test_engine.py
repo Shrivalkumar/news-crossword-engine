@@ -7,7 +7,7 @@ import pytest
 
 import check_puzzle
 from crossword import engine
-from crossword.creator import Change, ClueEdits, Playbook, RawIdeas
+from crossword.creator import Change, ClueEdits, Playbook, Ratings, RawIdeas
 from crossword.models import Article
 from crossword.player import Player
 
@@ -27,6 +27,8 @@ class FakeCreatorLLM:
         if schema is RawIdeas:
             found = re.findall(r"\[(\d+)\] .*\nPeople spoke about (\w+) today", user)
             return RawIdeas(ideas=[{"article": int(i), "answer": n, "clue": CLUE, "style": "direct"} for i, n in found])
+        if schema is Ratings:
+            return Ratings(ratings=[{"answer": a, "guessable": i % 3 == 0} for i, a in enumerate(re.findall(r"^(\w+) \(", user, re.M))])
         if schema is ClueEdits:
             return ClueEdits(edits=[{"answer": a, "supported": True, "clue": CLUE} for a in re.findall(r"ANSWER (\w+)", user)])
         return Change(action="no_change", evidence="none", prediction="none")

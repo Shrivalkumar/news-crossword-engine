@@ -1,0 +1,564 @@
+{
+  "round": 3,
+  "puzzle": {
+    "puzzle_id": "round-3",
+    "news_date": "2026-12-25",
+    "grid": [
+      "#T#SHARKS",
+      "#R#C##O#P",
+      "#I#O##O#I",
+      "#B#T##T#D",
+      "SEALS###E",
+      "###A##S#R",
+      "###N##U##",
+      "WILDCARD#",
+      "######F##"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "TRIBE",
+        "clue": "England batsman sidelined after successful eye operation",
+        "topic": "sports",
+        "source": {
+          "title": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 1,
+        "col": 4,
+        "answer": "SHARKS",
+        "clue": "Sale’s nickname as they bite back from a bleak start",
+        "topic": "sports",
+        "source": {
+          "title": "‘We don’t mind being underdogs up north’: Alex Sanderson smiling again as Sale Sharks bite back",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/rugby-union-prem-sale-gloucester-alex-sanderson",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "SCOTLAND",
+        "clue": "Northern nation where house prices are still rising",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+          "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "ROOT",
+        "clue": "England captain urges fluid play after dominant Johannesburg win",
+        "topic": "sports",
+        "source": {
+          "title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "SPIDER",
+        "clue": "Unimpressed arachnid with high standards that eats the penguin’s first date",
+        "topic": "entertainment",
+        "source": {
+          "title": "Christmas Day TV: Richard Curtis returns with a new romcom – and the leading lady is a penguin",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/christmas-day-tv-richard-curtis-new-romcom",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 1,
+        "answer": "SEALS",
+        "clue": "Marine mammals that slam together like angry blanc‑manges",
+        "topic": "entertainment",
+        "source": {
+          "title": "Love Naturally review – Richard Curtis’s animal documentary is tawdry and irritating",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 6,
+        "col": 7,
+        "answer": "SURF",
+        "clue": "Ocean condition that sparked beach warnings on a wet Christmas",
+        "topic": "current_affairs",
+        "source": {
+          "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 1,
+        "answer": "WILDCARD",
+        "clue": "Playoff ticket both Seattle and LA chase on Christmas Day",
+        "topic": "sports",
+        "source": {
+          "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+          "published_date": "2026-12-25"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "TRIBE"
+          },
+          {
+            "word": "2A",
+            "guess": "SHARKS"
+          },
+          {
+            "word": "3D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "7A",
+            "guess": "WILDCARD"
+          },
+          {
+            "word": "6D",
+            "guess": "SURF"
+          },
+          {
+            "word": "5A",
+            "guess": "SEALS"
+          },
+          {
+            "word": "2D",
+            "guess": "SCOTLAND"
+          },
+          {
+            "word": "4D",
+            "guess": "SNOOTY"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "SEALS"
+          },
+          {
+            "word": "3D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "2A",
+            "guess": "SHARKS"
+          },
+          {
+            "word": "4D",
+            "guess": "SPIDER"
+          },
+          {
+            "word": "1D",
+            "guess": "ASATE"
+          },
+          {
+            "word": "6D",
+            "guess": "SURF"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "SCOTLAND"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "SCOTLAND"
+          },
+          {
+            "word": "2A",
+            "guess": "SHARKS"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": "SURF"
+          },
+          {
+            "word": "3D",
+            "guess": "ROOT"
+          },
+          {
+            "word": "5A",
+            "guess": "SEALS"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  "ideas": {
+    "1D": {
+      "answer": "TRIBE",
+      "clue": "England batsman sidelined after successful eye operation",
+      "article_id": "sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "2A": {
+      "answer": "SHARKS",
+      "clue": "Sale’s nickname as they bite back from a bleak start",
+      "article_id": "sport/2026/dec/25/rugby-union-prem-sale-gloucester-alex-sanderson",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "2D": {
+      "answer": "SCOTLAND",
+      "clue": "Northern nation where house prices are still rising",
+      "article_id": "business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "3D": {
+      "answer": "ROOT",
+      "clue": "England captain urges fluid play after dominant Johannesburg win",
+      "article_id": "sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "4D": {
+      "answer": "SPIDER",
+      "clue": "Unimpressed arachnid with high standards that eats the penguin’s first date",
+      "article_id": "tv-and-radio/2026/dec/25/christmas-day-tv-richard-curtis-new-romcom",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "5A": {
+      "answer": "SEALS",
+      "clue": "Marine mammals that slam together like angry blanc‑manges",
+      "article_id": "tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "6D": {
+      "answer": "SURF",
+      "clue": "Ocean condition that sparked beach warnings on a wet Christmas",
+      "article_id": "australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": true
+    },
+    "7A": {
+      "answer": "WILDCARD",
+      "clue": "Playoff ticket both Seattle and LA chase on Christmas Day",
+      "article_id": "sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TRIBE",
+          "pattern": "_____"
+        },
+        {
+          "word": "2A",
+          "guess": "SHARKS",
+          "pattern": "______"
+        },
+        {
+          "word": "3D",
+          "guess": "ROOT",
+          "pattern": "R___"
+        },
+        {
+          "word": "7A",
+          "guess": "WILDCARD",
+          "pattern": "________"
+        },
+        {
+          "word": "6D",
+          "guess": "SURF",
+          "pattern": "__R_"
+        },
+        {
+          "word": "5A",
+          "guess": "SEALS",
+          "pattern": "_E___"
+        },
+        {
+          "word": "2D",
+          "guess": "SCOTLAND",
+          "pattern": "S___L__D"
+        },
+        {
+          "word": "4D",
+          "guess": "SNOOTY",
+          "pattern": "S_____"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SEALS",
+          "pattern": "_____"
+        },
+        {
+          "word": "3D",
+          "guess": "ROOT",
+          "pattern": "____"
+        },
+        {
+          "word": "2A",
+          "guess": "SHARKS",
+          "pattern": "___R__"
+        },
+        {
+          "word": "4D",
+          "guess": "SPIDER",
+          "pattern": "S_____"
+        },
+        {
+          "word": "1D",
+          "guess": "ASATE",
+          "pattern": "____E"
+        },
+        {
+          "word": "6D",
+          "guess": "SURF",
+          "pattern": "____"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "pattern": "______R_"
+        },
+        {
+          "word": "2D",
+          "guess": "SCOTLAND",
+          "pattern": "S___L___"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "_____"
+        },
+        {
+          "word": "2D",
+          "guess": "SCOTLAND",
+          "pattern": "________"
+        },
+        {
+          "word": "2A",
+          "guess": "SHARKS",
+          "pattern": "S_____"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "pattern": "___D____"
+        },
+        {
+          "word": "6D",
+          "guess": "SURF",
+          "pattern": "____"
+        },
+        {
+          "word": "3D",
+          "guess": "ROOT",
+          "pattern": "R___"
+        },
+        {
+          "word": "5A",
+          "guess": "SEALS",
+          "pattern": "___L_"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "S_____"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 5.13,
+      "entertainment_fan": 5.23,
+      "current_affairs_fan": 5.78
+    },
+    "forecast_error": 0.173,
+    "distance_from_target": 0.33,
+    "last_change": "kept (distance 0.33 -> 0.33)",
+    "weight_changes": {
+      "bias": [
+        -0.006,
+        -0.1487
+      ],
+      "sports_fan": [
+        -0.4283,
+        -0.2114
+      ],
+      "current_affairs_fan": [
+        0.481,
+        0.13
+      ],
+      "home_topic": [
+        2.0587,
+        2.3787
+      ],
+      "in_headline": [
+        0.882,
+        1.0433
+      ],
+      "oblique_clue": [
+        -0.1107,
+        0.3638
+      ],
+      "everyday_word": [
+        -0.5518,
+        -0.3256
+      ],
+      "long_answer": [
+        0.5636,
+        0.2856
+      ]
+    },
+    "rejected_change": "false evidence: sports_fan 4D was not solved",
+    "change": {
+      "action": "replace_lesson",
+      "lesson_index": 1,
+      "text": "When writing headline clues, avoid phrasing that directly mirrors the headline wording; use more indirect references.",
+      "oblique_share": -1.0,
+      "evidence": "Sports_fan solved 7 of 8, likely aided by the overly direct headline clue for 1D TRIBE.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "2A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "4D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "5A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "6D",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future puzzles will have slightly fewer solves for the sports_fan, bringing them closer to the target range."
+    },
+    "playbook_version": 3,
+    "lessons": [
+      "When using oblique clues for body answers, include a distinctive hint to avoid blanks.",
+      "When crafting oblique clues for headline answers, omit overly specific phrasing that directly hints at the answer."
+    ],
+    "oblique_share": 0.5
+  }
+}

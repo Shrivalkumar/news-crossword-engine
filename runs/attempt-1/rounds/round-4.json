@@ -1,0 +1,564 @@
+{
+  "round": 4,
+  "puzzle": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-26",
+    "grid": [
+      "BUSITO###",
+      "A#T###P##",
+      "V#A#I#O##",
+      "U#D#N#R#S",
+      "M#I#J#V#U",
+      "A#U#U#O#C",
+      "##MURDOCH",
+      "####Y###E",
+      "#####TENT"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "BUSITO",
+        "clue": "Spanish‑titled track follows a red city bus through everyday scenes",
+        "topic": "entertainment",
+        "source": {
+          "title": "The best songs of 2026 … you might not have heard",
+          "url": "https://www.theguardian.com/culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 1,
+        "answer": "BAVUMA",
+        "clue": "South African captain who turned a fog‑laden innings into a slow‑cooked resistance",
+        "topic": "sports",
+        "source": {
+          "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "answer": "STADIUM",
+        "clue": "Venue where fans might someday see a statue of a certain manager",
+        "topic": "sports",
+        "source": {
+          "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+          "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 7,
+        "answer": "PORVOO",
+        "clue": "Southern Finnish town near the Gulf where a suspect plane passed",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace",
+          "url": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 5,
+        "answer": "INJURY",
+        "clue": "Setback that forced a Test player to leave the field after a tumble on a stake",
+        "topic": "sports",
+        "source": {
+          "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 9,
+        "answer": "SUCHET",
+        "clue": "Veteran British actor leads the Christmas murder mystery cast",
+        "topic": "entertainment",
+        "source": {
+          "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 3,
+        "answer": "MURDOCH",
+        "clue": "Media magnate whose chess‑like moves shape party politics",
+        "topic": "current_affairs",
+        "source": {
+          "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 6,
+        "answer": "TENT",
+        "clue": "Temporary shelter where Shane now lives after the storm",
+        "topic": "other",
+        "source": {
+          "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+          "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+          "published_date": "2026-12-26"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "6A",
+            "guess": "MURDOCH"
+          },
+          {
+            "word": "4D",
+            "guess": "INJURY"
+          },
+          {
+            "word": "5D",
+            "guess": "SUCHET"
+          },
+          {
+            "word": "2D",
+            "guess": "STADIUM"
+          },
+          {
+            "word": "3D",
+            "guess": "PORVOO"
+          },
+          {
+            "word": "7A",
+            "guess": "TENT"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "SUCHET"
+          },
+          {
+            "word": "1A",
+            "guess": "BUSITO"
+          },
+          {
+            "word": "6A",
+            "guess": "MURDOCH"
+          },
+          {
+            "word": "1D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "4D",
+            "guess": "INJURY"
+          },
+          {
+            "word": "3D",
+            "guess": "PORVOO"
+          },
+          {
+            "word": "7A",
+            "guess": "TENT"
+          },
+          {
+            "word": "2D",
+            "guess": "STADIUM"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "MURDOCH"
+          },
+          {
+            "word": "3D",
+            "guess": "PORVOO"
+          },
+          {
+            "word": "5D",
+            "guess": "SUCHET"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "7A",
+            "guess": "TENT"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  "ideas": {
+    "1A": {
+      "answer": "BUSITO",
+      "clue": "Spanish‑titled track follows a red city bus through everyday scenes",
+      "article_id": "culture/2026/dec/26/best-songs-2026-you-might-not-have-heard",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "1D": {
+      "answer": "BAVUMA",
+      "clue": "South African captain who turned a fog‑laden innings into a slow‑cooked resistance",
+      "article_id": "sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "2D": {
+      "answer": "STADIUM",
+      "clue": "Venue where fans might someday see a statue of a certain manager",
+      "article_id": "football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+      "topic": "sports",
+      "depth": "body",
+      "style": "direct",
+      "everyday": true
+    },
+    "3D": {
+      "answer": "PORVOO",
+      "clue": "Southern Finnish town near the Gulf where a suspect plane passed",
+      "article_id": "world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "4D": {
+      "answer": "INJURY",
+      "clue": "Setback that forced a Test player to leave the field after a tumble on a stake",
+      "article_id": "sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "5D": {
+      "answer": "SUCHET",
+      "clue": "Veteran British actor leads the Christmas murder mystery cast",
+      "article_id": "tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "6A": {
+      "answer": "MURDOCH",
+      "clue": "Media magnate whose chess‑like moves shape party politics",
+      "article_id": "us-news/2026/dec/26/rupert-murdoch-vance-trump",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "7A": {
+      "answer": "TENT",
+      "clue": "Temporary shelter where Shane now lives after the storm",
+      "article_id": "society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BAVUMA",
+          "pattern": "______"
+        },
+        {
+          "word": "6A",
+          "guess": "MURDOCH",
+          "pattern": "_______"
+        },
+        {
+          "word": "4D",
+          "guess": "INJURY",
+          "pattern": "____R_"
+        },
+        {
+          "word": "5D",
+          "guess": "SUCHET",
+          "pattern": "___H__"
+        },
+        {
+          "word": "2D",
+          "guess": "STADIUM",
+          "pattern": "______M"
+        },
+        {
+          "word": "3D",
+          "guess": "PORVOO",
+          "pattern": "_____O"
+        },
+        {
+          "word": "7A",
+          "guess": "TENT",
+          "pattern": "___T"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "B_S___"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SUCHET",
+          "pattern": "______"
+        },
+        {
+          "word": "1A",
+          "guess": "BUSITO",
+          "pattern": "______"
+        },
+        {
+          "word": "6A",
+          "guess": "MURDOCH",
+          "pattern": "______H"
+        },
+        {
+          "word": "1D",
+          "guess": "BAVUMA",
+          "pattern": "B_____"
+        },
+        {
+          "word": "4D",
+          "guess": "INJURY",
+          "pattern": "____R_"
+        },
+        {
+          "word": "3D",
+          "guess": "PORVOO",
+          "pattern": "_____O"
+        },
+        {
+          "word": "7A",
+          "guess": "TENT",
+          "pattern": "___T"
+        },
+        {
+          "word": "2D",
+          "guess": "STADIUM",
+          "pattern": "S_____M"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MURDOCH",
+          "pattern": "_______"
+        },
+        {
+          "word": "3D",
+          "guess": "PORVOO",
+          "pattern": "_____O"
+        },
+        {
+          "word": "5D",
+          "guess": "SUCHET",
+          "pattern": "___H__"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "____R_"
+        },
+        {
+          "word": "1D",
+          "guess": "BAVUMA",
+          "pattern": "______"
+        },
+        {
+          "word": "7A",
+          "guess": "TENT",
+          "pattern": "___T"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "pattern": "______M"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "B_____"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 5.55,
+      "entertainment_fan": 5.52,
+      "current_affairs_fan": 5.68
+    },
+    "forecast_error": 0.141,
+    "distance_from_target": 1.0,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "entertainment_fan": [
+        -0.0673,
+        0.1992
+      ],
+      "current_affairs_fan": [
+        0.13,
+        -0.2058
+      ],
+      "home_topic": [
+        2.3787,
+        2.4374
+      ],
+      "in_headline": [
+        1.0433,
+        1.1965
+      ],
+      "oblique_clue": [
+        0.3638,
+        0.6696
+      ],
+      "everyday_word": [
+        -0.3256,
+        -0.0194
+      ],
+      "long_answer": [
+        0.2856,
+        0.1315
+      ]
+    },
+    "change": {
+      "action": "replace_lesson",
+      "lesson_index": 1,
+      "text": "When crafting headline clues, avoid phrasing that directly names or strongly alludes to the answer.",
+      "oblique_share": -1.0,
+      "evidence": "Entertainment fan solved all 8 words, likely aided by the overly specific headline clue for SUCHET.",
+      "proof": [
+        {
+          "persona": "entertainment_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "4D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "1A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future headline clues will be less explicit, reducing the number of solves for the entertainment fan to 6‑7."
+    },
+    "playbook_version": 4,
+    "lessons": [
+      "When using oblique clues for body answers, include a distinctive hint to avoid blanks.",
+      "When crafting headline clues, avoid phrasing that directly names or strongly alludes to the answer."
+    ],
+    "oblique_share": 0.5
+  }
+}

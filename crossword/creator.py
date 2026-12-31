@@ -61,6 +61,15 @@ class RawIdeas(BaseModel):
     ideas: list[RawIdea]
 
 
+class Rating(BaseModel):
+    answer: str
+    guessable: bool
+
+
+class Ratings(BaseModel):
+    ratings: list[Rating]
+
+
 class ClueEdit(BaseModel):
     answer: str
     supported: bool = Field(description="false if the article does not back up the clue and answer")
@@ -81,6 +90,10 @@ Rules:
 - Never reuse a run of four or more words from the headline; say it a new way.
 - style "direct" plainly describes the answer using the news. style "oblique" is a wittier or less obvious angle that is still fair.
 - Skip stories about sexual violence, abuse, killings, war casualties or disasters completely. This is a pleasant daily puzzle."""
+
+RATER = """You judge crossword clues. For each, set guessable=true if a well-read adult who has NOT seen today's news could still
+get the answer from the clue, its length and general knowledge (a famous person or character, a well-known place, an ordinary word
+the clue defines). Set false if it needs today's news. Rate every answer."""
 
 EDITOR = """You are the final editor of a news crossword. For each entry, compare the clue with its article text.
 Set supported=false if the clue or answer is not backed by the text. Otherwise return the clue, improved only if it is
@@ -181,15 +194,25 @@ class Creator:
                     found.setdefault(idea.answer, idea)
         return found
 
+    def _rate(self, ideas: list[Idea]) -> None:
+        """Mark ideas that general knowledge alone could solve. What that does to difficulty is left to the learner."""
+        if not ideas:
+            return
+        text = "\n".join(f"{i.answer} ({len(i.answer)}) | {i.clue}" for i in ideas)
+        rated = {r.answer.strip().upper(): r.guessable for r in self.llm.json(RATER, text, Ratings, 0.0).ratings}
+        for idea in ideas:
+            idea.guessable = rated.get(idea.answer, False)
+
     def create(self, articles: list[Article]) -> tuple[Layout, dict[str, Idea]]:
         """Return a layout and its ideas keyed by crossword id."""
         by_id = {a.id: a for a in articles}
         seed = zlib.crc32(articles[0].published_date.encode())
         pool, approved, banned = {}, set(), set()
         for batch in range(3):  # a second or third batch only if the first cannot fill a grid
-            for answer, idea in self.suggest(articles, f"batch-{batch}" if batch else "").items():
-                if answer not in banned:
-                    pool.setdefault(answer, idea)
+            fresh = {a: i for a, i in self.suggest(articles, f"batch-{batch}" if batch else "").items()
+                     if a not in banned and a not in pool}
+            self._rate(list(fresh.values()))
+            pool |= fresh
             while len(pool) >= WORDS:
                 table = solve_table(list(pool.values()), self.book.learner)
                 layout = build(sorted(pool), lambda s: set_score([pool[a] for a in s], table), 20.0, seed)
@@ -296,7 +319,7 @@ class Creator:
             lines.append(f"{play.persona}: solved {play.words_solved} of 8{', gave up' if play.gave_up else ''}")
         by_persona = {p.persona: ({a.word: a for a in p.attempts}, solved_words(p, ideas)) for p in plays}
         for word_id, idea in ideas.items():
-            lines.append(f"\n{word_id} {idea.answer} | {idea.topic} | answer in {idea.depth} | {idea.style} | clue: {idea.clue}")
+            lines.append(f"\n{word_id} {idea.answer} | {idea.topic} | answer in {idea.depth} | {idea.style}{' | guessable without the news' if idea.guessable else ''} | clue: {idea.clue}")
             for persona in PERSONAS:
                 tried, solved = by_persona[persona]
                 a = tried.get(word_id)
