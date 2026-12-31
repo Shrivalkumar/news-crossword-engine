@@ -41,4 +41,4 @@ The creator learns only from finished plays. It never test-plays a puzzle before
 ## Where to look
 `runs/main/improvement_log.md`, `runs/main/final/`, `runs/main/comparison.json` (trained against untrained on the same days),
 `runs/main/playbooks/` (the creator after every round),
-and `runs/attempt-1/` (an earlier design that drifted too easy, and what fixed it).
+and `runs/attempt-1/` (an earlier design that drifted too easy, and a fix that did not hold up).
