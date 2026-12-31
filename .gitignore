@@ -1,0 +1,12 @@
+.env
+private/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store
+data/cache/
+data/llm_cache/
+dubdub AI intern assignment*.pdf
+# Full article text belongs to the Guardian; fetch_day downloads it again when needed
+data/news/

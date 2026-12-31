@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Nine</title>
+<style>
+:root{--ink:#17251f;--soft:#5b6a62;--paper:#f3f6f1;--cell:#fff;--line:#c3cec5;--word:#d3ebdc;--now:#ffd25e;--good:#1c7a4b;--bad:#b3322b}
+@media(prefers-color-scheme:dark){:root{--ink:#e9f0ea;--soft:#9fb0a5;--paper:#121a16;--cell:#1f2b25;--line:#3b4b42;--word:#2b4b3a;--now:#8d6b10;--good:#6fd39d;--bad:#ff8f86}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:24px 16px 48px}
+header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:20px}
+h1{font:700 clamp(28px,5vw,42px)/1 Georgia,serif;margin:0}
+h2{font:700 18px Georgia,serif;margin:0 0 6px}
+.tabs,.tools{display:flex;flex-wrap:wrap;gap:8px}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:7px 12px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--good);outline-offset:2px}
+.play{display:grid;grid-template-columns:minmax(0,470px) minmax(0,1fr);gap:28px}
+@media(max-width:760px){.play{grid-template-columns:minmax(0,1fr)}}
+.grid{display:grid;grid-template-columns:repeat(9,1fr);gap:2px}
+.cell{position:relative;aspect-ratio:1;background:var(--cell);border:1px solid var(--line);border-radius:3px}
+.cell.in{background:var(--word)}.cell.at{background:var(--now)}
+.cell input{position:absolute;inset:0;width:100%;height:100%;border:0;background:none;color:inherit;text-align:center;font:600 clamp(16px,4.4vw,24px) system-ui;text-transform:uppercase;padding:8px 0 0;caret-color:transparent}
+.cell input:focus{outline:none}
+.cell.at{box-shadow:0 0 0 2px var(--ink)}
+.cell b{position:absolute;left:3px;top:1px;font:600 10px system-ui;color:var(--soft)}
+.cell.ok input{color:var(--good)}.cell.no input{color:var(--bad);text-decoration:line-through}
+#status{min-height:3em;margin:12px 0;font-weight:600}
+.clues{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+ol{list-style:none;margin:0;padding:0}
+.clue{display:block;width:100%;text-align:left;border:0;border-radius:4px;padding:6px 8px}
+.clue.in{background:var(--word)}.clue.done{color:var(--soft)}
+section.watch{margin-top:28px;border-top:1px solid var(--line);padding-top:18px}
+#log{margin-top:10px;color:var(--soft)}#log li.ok{color:var(--good)}#log li.no{color:var(--bad)}
+.src a{color:inherit}
+</style>
+</head>
+<body><main>
+<header><div><h1>The Daily Nine</h1><span id="date"></span></div><nav class="tabs" id="tabs" aria-label="Puzzles"></nav></header>
+<div class="play">
+ <div><div class="grid" id="grid"></div><p id="status" role="status"></p>
+ <div class="tools"><button id="check">Check</button><button id="reveal">Reveal word</button><button id="clear">Clear</button></div></div>
+ <div class="clues"><div><h2>Across</h2><ol id="across"></ol></div><div><h2>Down</h2><ol id="down"></ol></div></div>
+</div>
+<section class="watch"><h2>Watch a persona play</h2><div class="tools" id="personas"></div><ol id="log"></ol></section>
+</main>
+<script>
+const P=__PUZZLES__, $=id=>document.getElementById(id), el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let puz,cur,at,box,timer;
+const key=(r,c)=>r+','+c;
+const cells=w=>[...w.answer].map((_,i)=>w.direction==='across'?key(w.row,w.col+i):key(w.row+i,w.col));
+const val=k=>box[k].inp.value;
+const solved=w=>cells(w).every((k,i)=>val(k)===w.answer[i]);
+function load(i){
+ stop();puz=P[i];cur=null;box={};
+ $('date').textContent='News of '+new Date(puz.news_date+'T12:00').toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+ [...$('tabs').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ $('grid').replaceChildren();$('log').replaceChildren();$('across').replaceChildren();$('down').replaceChildren();
+ for(let r=1;r<=9;r++)for(let c=1;c<=9;c++){
+  if(puz.grid[r-1][c-1]==='#'){$('grid').append(el('div'));continue}
+  const k=key(r,c),d=el('div','cell'),inp=el('input');
+  const start=puz.words.find(w=>w.row===r&&w.col===c);if(start)d.append(el('b','',parseInt(start.id)));
+  inp.setAttribute('aria-label',`Row ${r}, column ${c}`);inp.autocomplete='off';inp.autocapitalize='characters';
+  inp.onpointerdown=()=>{if(at===k)flip(k)};
+  inp.onfocus=()=>{at=k;if(!cur||!cells(cur).includes(k))cur=puz.words.find(w=>cells(w).includes(k));paint()};
+  inp.oninput=()=>{stop();const ch=inp.value.toUpperCase().replace(/[^A-Z]/g,'').slice(-1);inp.value=ch;d.classList.remove('ok','no');if(ch)step(1);paint();won()};
+  inp.onkeydown=e=>nav(e,r,c);d.append(inp);$('grid').append(d);box[k]={d,inp};
+ }
+ for(const w of puz.words){const li=el('li'),b=el('button','clue',`${parseInt(w.id)}. ${w.clue} (${w.answer.length})`);b.dataset.id=w.id;b.onclick=()=>go(w);li.append(b);$(w.direction).append(li)}
+ for(const id of ['across','down'])[...$(id).children].sort((a,b)=>parseInt(a.textContent)-parseInt(b.textContent)).forEach(x=>$(id).append(x));
+ say('Pick a clue or a square to begin.');
+}
+function flip(k){const o=puz.words.find(w=>w!==cur&&cells(w).includes(k));if(o){cur=o;paint()}}
+function go(w){cur=w;const c=cells(w);box[c.find(k=>!val(k))||c[0]].inp.focus();paint()}
+function step(n){const c=cells(cur),k=c[c.indexOf(at)+n];if(k)box[k].inp.focus()}
+function nav(e,r,c){
+ const m={ArrowRight:[0,1],ArrowLeft:[0,-1],ArrowDown:[1,0],ArrowUp:[-1,0]}[e.key];
+ if(m){e.preventDefault();const k=key(r+m[0],c+m[1]);if(box[k]){const dir=m[0]?'down':'across',w=puz.words.find(w=>w.direction===dir&&cells(w).includes(k)&&cells(w).includes(key(r,c)));if(w)cur=w;box[k].inp.focus();paint()}}
+ else if(e.key==='Backspace'&&!e.target.value){e.preventDefault();step(-1);box[at].inp.value='';box[at].d.classList.remove('ok','no');paint()}
+ else if(e.key===' '){e.preventDefault();flip(at)}
+}
+function paint(){
+ const inWord=cur?cells(cur):[];
+ for(const k in box){box[k].d.classList.toggle('in',inWord.includes(k));box[k].d.classList.toggle('at',k===at)}
+ document.querySelectorAll('.clue').forEach(b=>{b.classList.toggle('in',cur&&b.dataset.id===cur.id);b.classList.toggle('done',solved(puz.words.find(w=>w.id===b.dataset.id)))});
+}
+function say(t){$('status').replaceChildren(document.createTextNode(t))}
+function mark(){for(const w of puz.words)cells(w).forEach((k,i)=>{if(val(k)){const ok=val(k)===w.answer[i];box[k].d.classList.toggle('ok',ok);box[k].d.classList.toggle('no',!ok)}})}
+function won(){if(puz.words.every(solved)){mark();say('Solved! All 8 words are right.')}}
+$('check').onclick=()=>{mark();say(`${puz.words.filter(solved).length} of 8 words are right.`)};
+$('reveal').onclick=()=>{if(!cur)return say('Pick a word first.');cells(cur).forEach((k,i)=>box[k].inp.value=cur.answer[i]);mark();paint();
+ const s=el('span','src',`${cur.answer}. From: `),a=el('a','',cur.source.title);a.href=cur.source.url;a.target='_blank';a.rel='noopener';s.append(a);$('status').replaceChildren(s)};
+$('clear').onclick=()=>{stop();wipe();$('log').replaceChildren();say('Cleared.')};
+function wipe(){for(const k in box){box[k].inp.value='';box[k].d.classList.remove('ok','no')}paint()}
+function stop(){clearTimeout(timer)}
+const NAME={sports_fan:'Sports fan',entertainment_fan:'Entertainment fan',current_affairs_fan:'Current affairs fan'};
+function replay(who){
+ stop();wipe();$('log').replaceChildren();at=null;const play=puz.plays.find(p=>p.persona===who);let i=0;
+ (function next(){
+  if(i>=play.attempts.length){say(`${NAME[who]} solved ${play.words_solved} of 8${play.gave_up?' and gave up':''}.`);return}
+  const t=play.attempts[i++],w=puz.words.find(w=>w.id===t.word),ok=t.guess===w.answer;cur=w;
+  if(ok)cells(w).forEach((k,j)=>{box[k].inp.value=w.answer[j];box[k].d.classList.add('ok')});
+  paint();say(w.clue);$('log').append(el('li',ok?'ok':'no',`${w.id}: ${t.guess||'no answer'} ${ok?'(right)':'(miss)'}`));timer=setTimeout(next,1300);
+ })();
+}
+for(const who in NAME){const b=el('button','',NAME[who]);b.onclick=()=>replay(who);$('personas').append(b)}
+P.forEach((p,i)=>{const b=el('button','',new Date(p.news_date+'T12:00').toLocaleDateString('en-IN',{day:'numeric',month:'short'}));b.onclick=()=>load(i);$('tabs').append(b)});
+load(0);
+</script>
+</body></html>
