@@ -1,0 +1,653 @@
+{
+  "round": 1,
+  "puzzle": {
+    "puzzle_id": "round-1",
+    "news_date": "2026-12-24",
+    "grid": [
+      "#####B###",
+      "#####O###",
+      "#T###Q##C",
+      "#O#CRUNCH",
+      "#N#H#I##I",
+      "KANE#L##P",
+      "#L#FOLK##",
+      "#I###A###",
+      "##TRUSS##"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "answer": "BOQUILLAS",
+        "clue": "Mexican village where residents sleep on porches to escape the desert heat",
+        "topic": "other",
+        "source": {
+          "title": "How Trump’s wall could flood the darkest skies on the US-Mexico border with light",
+          "url": "https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 3,
+        "col": 2,
+        "answer": "TONALI",
+        "clue": "Midfielder who earned the 2026 wooden spoon for most shots without a goal",
+        "topic": "sports",
+        "source": {
+          "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+          "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 9,
+        "answer": "CHIP",
+        "clue": "Tech component at the centre of the US‑China export standoff",
+        "topic": "current_affairs",
+        "source": {
+          "title": "US-China trade ‘truce’ extended amid chip law tension",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 4,
+        "col": 4,
+        "answer": "CRUNCH",
+        "clue": "Year‑end newsletter that pauses before returning in early 2027",
+        "topic": "other",
+        "source": {
+          "title": "The Crunch: Drab couches, moon shadows, and some cheer to end the year",
+          "url": "https://www.theguardian.com/news/2026/dec/21/the-crunch-drab-couches-moon-shadows-and-some-cheer-to-end-the-year",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 4,
+        "col": 4,
+        "answer": "CHEF",
+        "clue": "Profession under timing pressure in a festive cooking competition",
+        "topic": "entertainment",
+        "source": {
+          "title": "Christmas Eve TV: Miranda Hart’s games night is such fun",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "KANE",
+        "clue": "England striker who topped the Guardian’s 2026 top‑100 footballers list",
+        "topic": "sports",
+        "source": {
+          "title": "Harry Kane and the gamble that paid off to make him the best in the world",
+          "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 4,
+        "answer": "FOLK",
+        "clue": "Genre blending traditional strings with modern storytelling on this year’s best‑album list",
+        "topic": "entertainment",
+        "source": {
+          "title": "The 10 best folk albums of 2026",
+          "url": "https://www.theguardian.com/music/2026/dec/24/the-10-best-folk-albums-of-2026",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 3,
+        "answer": "TRUSS",
+        "clue": "Former prime minister whose tenure saw the last comparable fall in real wages",
+        "topic": "current_affairs",
+        "source": {
+          "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
+          "url": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
+          "published_date": "2026-12-24"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "KANE"
+          },
+          {
+            "word": "2D",
+            "guess": "TONALI"
+          },
+          {
+            "word": "3D",
+            "guess": "CHIP"
+          },
+          {
+            "word": "7A",
+            "guess": "TRUSS"
+          },
+          {
+            "word": "6A",
+            "guess": "FOLK"
+          },
+          {
+            "word": "4D",
+            "guess": "CHEF"
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "KANE"
+          },
+          {
+            "word": "7A",
+            "guess": "TRUSS"
+          },
+          {
+            "word": "6A",
+            "guess": "FOLK"
+          },
+          {
+            "word": "4D",
+            "guess": "CHEF"
+          },
+          {
+            "word": "3D",
+            "guess": "CHIP"
+          },
+          {
+            "word": "2D",
+            "guess": "ERRANT"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": "CRUNCH"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "KANE"
+          },
+          {
+            "word": "7A",
+            "guess": "TRUSS"
+          },
+          {
+            "word": "3D",
+            "guess": "CHIP"
+          },
+          {
+            "word": "6A",
+            "guess": "FOLK"
+          },
+          {
+            "word": "4D",
+            "guess": "CHEF"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": "CRUNCH"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "ideas": {
+    "1D": {
+      "answer": "BOQUILLAS",
+      "clue": "Mexican village where residents sleep on porches to escape the desert heat",
+      "article_id": "global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
+      "topic": "other",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false,
+      "guessable": true
+    },
+    "2D": {
+      "answer": "TONALI",
+      "clue": "Midfielder who earned the 2026 wooden spoon for most shots without a goal",
+      "article_id": "football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    },
+    "3D": {
+      "answer": "CHIP",
+      "clue": "Tech component at the centre of the US‑China export standoff",
+      "article_id": "us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "4A": {
+      "answer": "CRUNCH",
+      "clue": "Year‑end newsletter that pauses before returning in early 2027",
+      "article_id": "news/2026/dec/21/the-crunch-drab-couches-moon-shadows-and-some-cheer-to-end-the-year",
+      "topic": "other",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": true
+    },
+    "4D": {
+      "answer": "CHEF",
+      "clue": "Profession under timing pressure in a festive cooking competition",
+      "article_id": "tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": true
+    },
+    "5A": {
+      "answer": "KANE",
+      "clue": "England striker who topped the Guardian’s 2026 top‑100 footballers list",
+      "article_id": "football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "6A": {
+      "answer": "FOLK",
+      "clue": "Genre blending traditional strings with modern storytelling on this year’s best‑album list",
+      "article_id": "music/2026/dec/24/the-10-best-folk-albums-of-2026",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": true
+    },
+    "7A": {
+      "answer": "TRUSS",
+      "clue": "Former prime minister whose tenure saw the last comparable fall in real wages",
+      "article_id": "money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "KANE",
+          "pattern": "____"
+        },
+        {
+          "word": "2D",
+          "guess": "TONALI",
+          "pattern": "___A__"
+        },
+        {
+          "word": "3D",
+          "guess": "CHIP",
+          "pattern": "____"
+        },
+        {
+          "word": "7A",
+          "guess": "TRUSS",
+          "pattern": "_____"
+        },
+        {
+          "word": "6A",
+          "guess": "FOLK",
+          "pattern": "____"
+        },
+        {
+          "word": "4D",
+          "guess": "CHEF",
+          "pattern": "__EF"
+        },
+        {
+          "word": "4A",
+          "guess": "",
+          "pattern": "C____H"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "______L_S"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "KANE",
+          "pattern": "____"
+        },
+        {
+          "word": "7A",
+          "guess": "TRUSS",
+          "pattern": "_____"
+        },
+        {
+          "word": "6A",
+          "guess": "FOLK",
+          "pattern": "____"
+        },
+        {
+          "word": "4D",
+          "guess": "CHEF",
+          "pattern": "__EF"
+        },
+        {
+          "word": "3D",
+          "guess": "CHIP",
+          "pattern": "____"
+        },
+        {
+          "word": "2D",
+          "guess": "ERRANT",
+          "pattern": "___A__"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "______L_S"
+        },
+        {
+          "word": "4A",
+          "guess": "CRUNCH",
+          "pattern": "C____H"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "KANE",
+          "pattern": "____"
+        },
+        {
+          "word": "7A",
+          "guess": "TRUSS",
+          "pattern": "_____"
+        },
+        {
+          "word": "3D",
+          "guess": "CHIP",
+          "pattern": "____"
+        },
+        {
+          "word": "6A",
+          "guess": "FOLK",
+          "pattern": "____"
+        },
+        {
+          "word": "4D",
+          "guess": "CHEF",
+          "pattern": "__EF"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "pattern": "___A__"
+        },
+        {
+          "word": "4A",
+          "guess": "CRUNCH",
+          "pattern": "C____H"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "___U__L_S"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "forecast_error": 0.25,
+    "distance_from_target": 0.0,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "bias": [
+        0.0,
+        0.1649
+      ],
+      "current_affairs_fan": [
+        0.0,
+        0.0963
+      ],
+      "home_topic": [
+        0.0,
+        1.0966
+      ],
+      "in_headline": [
+        0.0,
+        1.4436
+      ],
+      "home_and_headline": [
+        0.0,
+        0.307
+      ],
+      "oblique_clue": [
+        0.0,
+        0.1114
+      ],
+      "everyday_word": [
+        0.0,
+        0.4462
+      ],
+      "long_answer": [
+        0.0,
+        -1.4004
+      ]
+    },
+    "change": {
+      "action": "no_change",
+      "lesson_index": -1,
+      "text": "",
+      "oblique_share": -1.0,
+      "evidence": "All three personas solved exactly 6 of 8 words, which is within the target range.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1D",
+          "result": "missed"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "4A",
+          "result": "missed"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "4D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "5A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "1D",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "2D",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "4A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "4D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "5A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "1D",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "2D",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "4A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "4D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "5A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "7A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "No adjustments needed; future puzzles should maintain similar difficulty."
+    },
+    "playbook_version": 1,
+    "lessons": [],
+    "oblique_share": 0.5
+  }
+}

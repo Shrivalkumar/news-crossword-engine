@@ -1,0 +1,633 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-24",
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "expected_solves": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "forecast_error": 0.25,
+    "distance_from_target": 0.0,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "bias": [
+        0.0,
+        0.1649
+      ],
+      "current_affairs_fan": [
+        0.0,
+        0.0963
+      ],
+      "home_topic": [
+        0.0,
+        1.0966
+      ],
+      "in_headline": [
+        0.0,
+        1.4436
+      ],
+      "home_and_headline": [
+        0.0,
+        0.307
+      ],
+      "oblique_clue": [
+        0.0,
+        0.1114
+      ],
+      "everyday_word": [
+        0.0,
+        0.4462
+      ],
+      "long_answer": [
+        0.0,
+        -1.4004
+      ]
+    },
+    "change": {
+      "action": "no_change",
+      "lesson_index": -1,
+      "text": "",
+      "oblique_share": -1.0,
+      "evidence": "All three personas solved exactly 6 of 8 words, which is within the target range.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1D",
+          "result": "missed"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "4A",
+          "result": "missed"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "4D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "5A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "1D",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "2D",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "4A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "4D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "5A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "1D",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "2D",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "4A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "4D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "5A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "7A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "No adjustments needed; future puzzles should maintain similar difficulty."
+    },
+    "playbook_version": 1,
+    "lessons": [],
+    "oblique_share": 0.5
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-25",
+    "words_solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "expected_solves": {
+      "sports_fan": 5.27,
+      "entertainment_fan": 5.26,
+      "current_affairs_fan": 5.64
+    },
+    "forecast_error": 0.339,
+    "distance_from_target": 0.33,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "bias": [
+        0.1649,
+        0.6334
+      ],
+      "entertainment_fan": [
+        0.0474,
+        0.1431
+      ],
+      "current_affairs_fan": [
+        0.0963,
+        0.4819
+      ],
+      "home_topic": [
+        1.0966,
+        1.4262
+      ],
+      "in_headline": [
+        1.4436,
+        1.1731
+      ],
+      "home_and_headline": [
+        0.307,
+        -0.1209
+      ],
+      "oblique_clue": [
+        0.1114,
+        -0.6494
+      ],
+      "everyday_word": [
+        0.4462,
+        -1.9688
+      ],
+      "long_answer": [
+        -1.4004,
+        -0.6215
+      ],
+      "guessable": [
+        -0.0089,
+        0.1123
+      ]
+    },
+    "change": {
+      "action": "no_change",
+      "lesson_index": -1,
+      "text": "",
+      "oblique_share": -1.0,
+      "evidence": "All personas solved between 4 and 6 words, matching the target difficulty.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "overall",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "overall",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "overall",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Next round will maintain similar difficulty without adjustments."
+    },
+    "playbook_version": 2,
+    "lessons": [],
+    "oblique_share": 0.5
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-26",
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+    },
+    "expected_solves": {
+      "sports_fan": 5.35,
+      "entertainment_fan": 5.52,
+      "current_affairs_fan": 5.74
+    },
+    "forecast_error": 0.23,
+    "distance_from_target": 0.33,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "bias": [
+        0.6334,
+        0.2877
+      ],
+      "entertainment_fan": [
+        0.1431,
+        -0.0716
+      ],
+      "current_affairs_fan": [
+        0.4819,
+        0.3497
+      ],
+      "home_topic": [
+        1.4262,
+        1.5371
+      ],
+      "in_headline": [
+        1.1731,
+        0.9634
+      ],
+      "home_and_headline": [
+        -0.1209,
+        -0.4691
+      ],
+      "oblique_clue": [
+        -0.6494,
+        -0.4264
+      ],
+      "everyday_word": [
+        -1.9688,
+        -1.4714
+      ],
+      "long_answer": [
+        -0.6215,
+        -0.38
+      ],
+      "guessable": [
+        0.1123,
+        0.2583
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "For entertainment‑fan clues, include a unique keyword or context that doesn’t overlap with sports or current‑affairs terms.",
+      "oblique_share": -1.0,
+      "evidence": "Entertainment fan missed 1A (ASTON), 3D (TOTNES) and 8A (GOLD), indicating clues were too ambiguous with other domains.",
+      "proof": [
+        {
+          "persona": "entertainment_fan",
+          "word": "1A",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "3D",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "8A",
+          "result": "missed"
+        }
+      ],
+      "prediction": "Entertainment fan will solve 5‑6 of 8 words in the next round."
+    },
+    "playbook_version": 3,
+    "lessons": [
+      "For entertainment‑fan clues, include a unique keyword or context that doesn’t overlap with sports or current‑affairs terms."
+    ],
+    "oblique_share": 0.5
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-27",
+    "words_solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 8
+    },
+    "expected_solves": {
+      "sports_fan": 5.35,
+      "entertainment_fan": 5.11,
+      "current_affairs_fan": 5.79
+    },
+    "forecast_error": 0.168,
+    "distance_from_target": 2.0,
+    "last_change": "reverted (distance 0.33 -> 2.0)",
+    "weight_changes": {
+      "bias": [
+        0.2877,
+        0.3436
+      ],
+      "home_topic": [
+        1.5371,
+        1.2219
+      ],
+      "in_headline": [
+        0.9634,
+        1.2781
+      ],
+      "home_and_headline": [
+        -0.4691,
+        -0.3061
+      ],
+      "oblique_clue": [
+        -0.4264,
+        -0.3104
+      ],
+      "everyday_word": [
+        -1.4714,
+        -0.888
+      ],
+      "long_answer": [
+        -0.38,
+        0.2241
+      ],
+      "guessable": [
+        0.2583,
+        -0.3455
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "Avoid embedding obvious letter patterns of the answer in the clue text; keep clues more abstract.",
+      "oblique_share": -1.0,
+      "evidence": "All three personas solved every word (8/8), indicating clues were too revealing.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "4A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "4A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "4A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "8A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "8A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "8A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future puzzles will have fewer than 8/8 solves per persona, targeting 5‑6 solves."
+    },
+    "playbook_version": 4,
+    "lessons": [
+      "Avoid embedding obvious letter patterns of the answer in the clue text; keep clues more abstract."
+    ],
+    "oblique_share": 0.5
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-28",
+    "words_solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "expected_solves": {
+      "sports_fan": 5.65,
+      "entertainment_fan": 5.55,
+      "current_affairs_fan": 5.9
+    },
+    "forecast_error": 0.21,
+    "distance_from_target": 0.33,
+    "last_change": "kept (distance 0.33 -> 0.33)",
+    "weight_changes": {
+      "bias": [
+        0.3436,
+        0.6245
+      ],
+      "sports_fan": [
+        0.0535,
+        0.2314
+      ],
+      "entertainment_fan": [
+        -0.0441,
+        0.0481
+      ],
+      "home_topic": [
+        1.2219,
+        0.946
+      ],
+      "in_headline": [
+        1.2781,
+        0.9204
+      ],
+      "home_and_headline": [
+        -0.3061,
+        0.074
+      ],
+      "oblique_clue": [
+        -0.3104,
+        -0.6986
+      ],
+      "everyday_word": [
+        -0.888,
+        -0.1504
+      ],
+      "long_answer": [
+        0.2241,
+        -0.1396
+      ],
+      "guessable": [
+        -0.3455,
+        -0.1843
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "Limit clue specificity; avoid giving the answer's exact length or unique letter pattern in the clue.",
+      "oblique_share": -1.0,
+      "evidence": "Sports_fan solved 7/8, likely aided by overly specific clues like 1A and 5A.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1A",
+          "result": "missed"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "5A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future puzzles will see sports_fan solving 5‑6 words, balancing difficulty."
+    },
+    "playbook_version": 5,
+    "lessons": [
+      "Avoid embedding obvious letter patterns of the answer in the clue text; keep clues more abstract.",
+      "Limit clue specificity; avoid giving the answer's exact length or unique letter pattern in the clue."
+    ],
+    "oblique_share": 0.5
+  }
+]

@@ -1,0 +1,655 @@
+{
+  "round": 4,
+  "puzzle": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-27",
+    "grid": [
+      "########B",
+      "####J#D#A",
+      "##SLADE#Y",
+      "#D##Z#S#E",
+      "#I##Z#A#R",
+      "#S####NUN",
+      "HABITAT##",
+      "#S####I##",
+      "DICKENS##"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "BAYERN",
+        "clue": "German giants linked with a “special” Manchester United forward",
+        "topic": "sports",
+        "source": {
+          "title": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+          "url": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 5,
+        "answer": "JAZZ",
+        "clue": "Music genre the playlist host confesses she can’t quite decipher",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
+          "url": "https://www.theguardian.com/music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 7,
+        "answer": "DESANTIS",
+        "clue": "Florida governor who resurfaces as the ultra‑conservative flag‑bearer",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Ron DeSantis pushed the extremes of the Republican agenda. Is he the true heir of the Maga movement?",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 3,
+        "answer": "SLADE",
+        "clue": "Exeter centre who marked his 200th league game with a festive victory",
+        "topic": "sports",
+        "source": {
+          "title": "Slade delivers another Christmas hit for Exeter with tense win against Saracens",
+          "url": "https://www.theguardian.com/sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 2,
+        "answer": "DISASI",
+        "clue": "Crystal Palace defender who salvaged a point versus Arsenal",
+        "topic": "sports",
+        "source": {
+          "title": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+          "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 7,
+        "answer": "NUN",
+        "clue": "Sister who transformed her convent’s sewing room into a livelihood venture",
+        "topic": "current_affairs",
+        "source": {
+          "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
+          "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "HABITAT",
+        "clue": "Dense scrub and water needed for the rare dove's nesting",
+        "topic": "other",
+        "source": {
+          "title": "‘Turtle doves have become the zeitgeist’: secrets of the rare bird revealed by Kent wildlife volunteers",
+          "url": "https://www.theguardian.com/environment/2026/dec/27/turtle-doves-have-become-the-zeitgeist-secrets-of-the-rare-bird-revealed-by-kent-wildlife-volunteers",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "DICKENS",
+        "clue": "Author whose classic novel receives a thriller‑style BBC One adaptation",
+        "topic": "entertainment",
+        "source": {
+          "title": "TV tonight: Mirren Mack and Kit Harington star in a fiery, thrilling Dickens adaptation",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-tonight-mirren-mack-and-kit-harington-star-in-a-fiery-thrilling-dickens-adaptation",
+          "published_date": "2026-12-27"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "SLADE"
+          },
+          {
+            "word": "1D",
+            "guess": "BAYERN"
+          },
+          {
+            "word": "5D",
+            "guess": "DISASI"
+          },
+          {
+            "word": "2D",
+            "guess": "JAZZ"
+          },
+          {
+            "word": "3D",
+            "guess": "DESANTIS"
+          },
+          {
+            "word": "8A",
+            "guess": "DICKENS"
+          },
+          {
+            "word": "7A",
+            "guess": "HABITAT"
+          },
+          {
+            "word": "6A",
+            "guess": "NUN"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "JAZZ"
+          },
+          {
+            "word": "4A",
+            "guess": "SLADE"
+          },
+          {
+            "word": "3D",
+            "guess": "DESANTIS"
+          },
+          {
+            "word": "8A",
+            "guess": "DICKENS"
+          },
+          {
+            "word": "5D",
+            "guess": "DISASI"
+          },
+          {
+            "word": "1D",
+            "guess": "BAYERN"
+          },
+          {
+            "word": "6A",
+            "guess": "NUN"
+          },
+          {
+            "word": "7A",
+            "guess": "HABITAT"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "4A",
+            "guess": "SLADE"
+          },
+          {
+            "word": "3D",
+            "guess": "DESANTIS"
+          },
+          {
+            "word": "6A",
+            "guess": "NUN"
+          },
+          {
+            "word": "2D",
+            "guess": "JAZZ"
+          },
+          {
+            "word": "1D",
+            "guess": "BAYERN"
+          },
+          {
+            "word": "8A",
+            "guess": "DICKENS"
+          },
+          {
+            "word": "5D",
+            "guess": "DISASI"
+          },
+          {
+            "word": "7A",
+            "guess": "HABITAT"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      }
+    ]
+  },
+  "ideas": {
+    "1D": {
+      "answer": "BAYERN",
+      "clue": "German giants linked with a “special” Manchester United forward",
+      "article_id": "football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "2D": {
+      "answer": "JAZZ",
+      "clue": "Music genre the playlist host confesses she can’t quite decipher",
+      "article_id": "music/2026/dec/27/jodie-whittaker-honest-playlist-kylie-minogue-alanis-morissette-rihanna",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "3D": {
+      "answer": "DESANTIS",
+      "clue": "Florida governor who resurfaces as the ultra‑conservative flag‑bearer",
+      "article_id": "us-news/2026/dec/27/ron-desantis-maga-heir",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "4A": {
+      "answer": "SLADE",
+      "clue": "Exeter centre who marked his 200th league game with a festive victory",
+      "article_id": "sport/2026/dec/27/exeter-saracens-prem-rugby-union-match-report",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    },
+    "5D": {
+      "answer": "DISASI",
+      "clue": "Crystal Palace defender who salvaged a point versus Arsenal",
+      "article_id": "football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "6A": {
+      "answer": "NUN",
+      "clue": "Sister who transformed her convent’s sewing room into a livelihood venture",
+      "article_id": "world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": false
+    },
+    "7A": {
+      "answer": "HABITAT",
+      "clue": "Dense scrub and water needed for the rare dove's nesting",
+      "article_id": "environment/2026/dec/27/turtle-doves-have-become-the-zeitgeist-secrets-of-the-rare-bird-revealed-by-kent-wildlife-volunteers",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": false
+    },
+    "8A": {
+      "answer": "DICKENS",
+      "clue": "Author whose classic novel receives a thriller‑style BBC One adaptation",
+      "article_id": "tv-and-radio/2026/dec/27/tv-tonight-mirren-mack-and-kit-harington-star-in-a-fiery-thrilling-dickens-adaptation",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SLADE",
+          "pattern": "_____"
+        },
+        {
+          "word": "1D",
+          "guess": "BAYERN",
+          "pattern": "______"
+        },
+        {
+          "word": "5D",
+          "guess": "DISASI",
+          "pattern": "______"
+        },
+        {
+          "word": "2D",
+          "guess": "JAZZ",
+          "pattern": "_A__"
+        },
+        {
+          "word": "3D",
+          "guess": "DESANTIS",
+          "pattern": "_E______"
+        },
+        {
+          "word": "8A",
+          "guess": "DICKENS",
+          "pattern": "_I____S"
+        },
+        {
+          "word": "7A",
+          "guess": "HABITAT",
+          "pattern": "_A____T"
+        },
+        {
+          "word": "6A",
+          "guess": "NUN",
+          "pattern": "N_N"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "JAZZ",
+          "pattern": "____"
+        },
+        {
+          "word": "4A",
+          "guess": "SLADE",
+          "pattern": "__A__"
+        },
+        {
+          "word": "3D",
+          "guess": "DESANTIS",
+          "pattern": "_E______"
+        },
+        {
+          "word": "8A",
+          "guess": "DICKENS",
+          "pattern": "______S"
+        },
+        {
+          "word": "5D",
+          "guess": "DISASI",
+          "pattern": "_____I"
+        },
+        {
+          "word": "1D",
+          "guess": "BAYERN",
+          "pattern": "______"
+        },
+        {
+          "word": "6A",
+          "guess": "NUN",
+          "pattern": "N_N"
+        },
+        {
+          "word": "7A",
+          "guess": "HABITAT",
+          "pattern": "_A____T"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SLADE",
+          "pattern": "_____"
+        },
+        {
+          "word": "3D",
+          "guess": "DESANTIS",
+          "pattern": "_E______"
+        },
+        {
+          "word": "6A",
+          "guess": "NUN",
+          "pattern": "N__"
+        },
+        {
+          "word": "2D",
+          "guess": "JAZZ",
+          "pattern": "_A__"
+        },
+        {
+          "word": "1D",
+          "guess": "BAYERN",
+          "pattern": "_____N"
+        },
+        {
+          "word": "8A",
+          "guess": "DICKENS",
+          "pattern": "______S"
+        },
+        {
+          "word": "5D",
+          "guess": "DISASI",
+          "pattern": "_____I"
+        },
+        {
+          "word": "7A",
+          "guess": "HABITAT",
+          "pattern": "_A____T"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 5.35,
+      "entertainment_fan": 5.11,
+      "current_affairs_fan": 5.79
+    },
+    "forecast_error": 0.168,
+    "distance_from_target": 2.0,
+    "last_change": "reverted (distance 0.33 -> 2.0)",
+    "weight_changes": {
+      "bias": [
+        0.2877,
+        0.3436
+      ],
+      "home_topic": [
+        1.5371,
+        1.2219
+      ],
+      "in_headline": [
+        0.9634,
+        1.2781
+      ],
+      "home_and_headline": [
+        -0.4691,
+        -0.3061
+      ],
+      "oblique_clue": [
+        -0.4264,
+        -0.3104
+      ],
+      "everyday_word": [
+        -1.4714,
+        -0.888
+      ],
+      "long_answer": [
+        -0.38,
+        0.2241
+      ],
+      "guessable": [
+        0.2583,
+        -0.3455
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "Avoid embedding obvious letter patterns of the answer in the clue text; keep clues more abstract.",
+      "oblique_share": -1.0,
+      "evidence": "All three personas solved every word (8/8), indicating clues were too revealing.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "4A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "4A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "4A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "8A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "8A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "8A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future puzzles will have fewer than 8/8 solves per persona, targeting 5‑6 solves."
+    },
+    "playbook_version": 4,
+    "lessons": [
+      "Avoid embedding obvious letter patterns of the answer in the clue text; keep clues more abstract."
+    ],
+    "oblique_share": 0.5
+  }
+}

@@ -1,0 +1,547 @@
+{
+  "round": 2,
+  "puzzle": {
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-25",
+    "grid": [
+      "SCOTLAND#",
+      "T####L###",
+      "A###FLOP#",
+      "ROOT#E#O#",
+      "L####N#T#",
+      "I#W##B#T#",
+      "N#H##Y#E#",
+      "E#A####R#",
+      "RAMS#####"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "SCOTLAND",
+        "clue": "Northern nation where house prices keep rising",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+          "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 1,
+        "answer": "STARLINER",
+        "clue": "Boeing capsule hoping to fly again after a costly 2024 test failure",
+        "topic": "other",
+        "source": {
+          "title": "Problematic capsules to next-gen moon landers: Nasa looks to bigger horizons in 2027",
+          "url": "https://www.theguardian.com/science/2026/dec/25/nasa-2027-plans",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "answer": "ALLENBY",
+        "clue": "Historic British barracks cleared for a new embassy",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 5,
+        "answer": "FLOP",
+        "clue": "The motion that sends a trimmed trunk sprawling across the soil bank",
+        "topic": "other",
+        "source": {
+          "title": "‘They call us cut and flop merchants’: into the groove with the ancient craft of hedgelaying",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 8,
+        "answer": "POTTER",
+        "clue": "Apprentice craft that de Waal was warned would start with thousands of failures",
+        "topic": "entertainment",
+        "source": {
+          "title": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
+          "url": "https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 4,
+        "col": 1,
+        "answer": "ROOT",
+        "clue": "England captain urging his side to stay adaptable after a dominant win in Johannesburg",
+        "topic": "sports",
+        "source": {
+          "title": "Joe Root asks for England to be ‘fluid’ as South Africa eye Centurion fightback",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 6,
+        "col": 3,
+        "answer": "WHAM",
+        "clue": "80s pop duo that reclaimed the Christmas chart throne for a third time",
+        "topic": "entertainment",
+        "source": {
+          "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+          "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "RAMS",
+        "clue": "LA team fighting for a wildcard spot on Christmas Day in Seattle",
+        "topic": "sports",
+        "source": {
+          "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+          "published_date": "2026-12-25"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "7A",
+            "guess": "RAMS"
+          },
+          {
+            "word": "6D",
+            "guess": "WHAM"
+          },
+          {
+            "word": "1D",
+            "guess": "STARLINER"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "TACKLEY"
+          },
+          {
+            "word": "3A",
+            "guess": "FELL"
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "6D",
+            "guess": "WHAM"
+          },
+          {
+            "word": "5A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "4D",
+            "guess": "POTTRY"
+          },
+          {
+            "word": "7A",
+            "guess": "RAMS"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "1D",
+            "guess": "STARLINER"
+          },
+          {
+            "word": "1A",
+            "guess": "SCOTLAND"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "SCOTLAND"
+          },
+          {
+            "word": "7A",
+            "guess": "RAMS"
+          },
+          {
+            "word": "5A",
+            "guess": "ROOT"
+          },
+          {
+            "word": "6D",
+            "guess": "WHAM"
+          },
+          {
+            "word": "2D",
+            "guess": "ALLENBY"
+          },
+          {
+            "word": "1D",
+            "guess": "STARLINER"
+          },
+          {
+            "word": "4D",
+            "guess": "POTTRY"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "ideas": {
+    "1A": {
+      "answer": "SCOTLAND",
+      "clue": "Northern nation where house prices keep rising",
+      "article_id": "business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": true
+    },
+    "1D": {
+      "answer": "STARLINER",
+      "clue": "Boeing capsule hoping to fly again after a costly 2024 test failure",
+      "article_id": "science/2026/dec/25/nasa-2027-plans",
+      "topic": "other",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "2D": {
+      "answer": "ALLENBY",
+      "clue": "Historic British barracks cleared for a new embassy",
+      "article_id": "us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    },
+    "3A": {
+      "answer": "FLOP",
+      "clue": "The motion that sends a trimmed trunk sprawling across the soil bank",
+      "article_id": "environment/2026/dec/25/hedgelaying-course-ancient-craft-conservation",
+      "topic": "other",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": true
+    },
+    "4D": {
+      "answer": "POTTER",
+      "clue": "Apprentice craft that de Waal was warned would start with thousands of failures",
+      "article_id": "books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": false
+    },
+    "5A": {
+      "answer": "ROOT",
+      "clue": "England captain urging his side to stay adaptable after a dominant win in Johannesburg",
+      "article_id": "sport/2026/dec/25/joe-root-asks-for-england-to-be-fluid-as-south-africa-eye-centurion-fightback",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    },
+    "6D": {
+      "answer": "WHAM",
+      "clue": "80s pop duo that reclaimed the Christmas chart throne for a third time",
+      "article_id": "music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": true
+    },
+    "7A": {
+      "answer": "RAMS",
+      "clue": "LA team fighting for a wildcard spot on Christmas Day in Seattle",
+      "article_id": "sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "ROOT",
+          "pattern": "____"
+        },
+        {
+          "word": "7A",
+          "guess": "RAMS",
+          "pattern": "____"
+        },
+        {
+          "word": "6D",
+          "guess": "WHAM",
+          "pattern": "___M"
+        },
+        {
+          "word": "1D",
+          "guess": "STARLINER",
+          "pattern": "___R____R"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "______"
+        },
+        {
+          "word": "2D",
+          "guess": "TACKLEY",
+          "pattern": "_______"
+        },
+        {
+          "word": "3A",
+          "guess": "FELL",
+          "pattern": "____"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "WHAM",
+          "pattern": "____"
+        },
+        {
+          "word": "5A",
+          "guess": "ROOT",
+          "pattern": "____"
+        },
+        {
+          "word": "4D",
+          "guess": "POTTRY",
+          "pattern": "______"
+        },
+        {
+          "word": "7A",
+          "guess": "RAMS",
+          "pattern": "__M_"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "pattern": "_______"
+        },
+        {
+          "word": "1D",
+          "guess": "STARLINER",
+          "pattern": "___R____R"
+        },
+        {
+          "word": "1A",
+          "guess": "SCOTLAND",
+          "pattern": "S_______"
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "pattern": "____"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SCOTLAND",
+          "pattern": "________"
+        },
+        {
+          "word": "7A",
+          "guess": "RAMS",
+          "pattern": "____"
+        },
+        {
+          "word": "5A",
+          "guess": "ROOT",
+          "pattern": "____"
+        },
+        {
+          "word": "6D",
+          "guess": "WHAM",
+          "pattern": "___M"
+        },
+        {
+          "word": "2D",
+          "guess": "ALLENBY",
+          "pattern": "A______"
+        },
+        {
+          "word": "1D",
+          "guess": "STARLINER",
+          "pattern": "S__R____R"
+        },
+        {
+          "word": "4D",
+          "guess": "POTTRY",
+          "pattern": "______"
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "pattern": "_L__"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 5.27,
+      "entertainment_fan": 5.26,
+      "current_affairs_fan": 5.64
+    },
+    "forecast_error": 0.339,
+    "distance_from_target": 0.33,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "bias": [
+        0.1649,
+        0.6334
+      ],
+      "entertainment_fan": [
+        0.0474,
+        0.1431
+      ],
+      "current_affairs_fan": [
+        0.0963,
+        0.4819
+      ],
+      "home_topic": [
+        1.0966,
+        1.4262
+      ],
+      "in_headline": [
+        1.4436,
+        1.1731
+      ],
+      "home_and_headline": [
+        0.307,
+        -0.1209
+      ],
+      "oblique_clue": [
+        0.1114,
+        -0.6494
+      ],
+      "everyday_word": [
+        0.4462,
+        -1.9688
+      ],
+      "long_answer": [
+        -1.4004,
+        -0.6215
+      ],
+      "guessable": [
+        -0.0089,
+        0.1123
+      ]
+    },
+    "change": {
+      "action": "no_change",
+      "lesson_index": -1,
+      "text": "",
+      "oblique_share": -1.0,
+      "evidence": "All personas solved between 4 and 6 words, matching the target difficulty.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "overall",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "overall",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "overall",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Next round will maintain similar difficulty without adjustments."
+    },
+    "playbook_version": 2,
+    "lessons": [],
+    "oblique_share": 0.5
+  }
+}

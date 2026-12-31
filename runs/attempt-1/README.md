@@ -8,3 +8,8 @@ Of answers found only in articles a persona had not read, it solved 13 of 14 gue
 feature cut the forecast error on held-out rounds from 0.162 to 0.128 (leave one round out, 5 rounds).
 
 The feature was then added and training restarted from an empty playbook. This was a design change between attempts, not an edit between rounds.
+
+## Correction after the next run
+
+The `guessable` result did not hold up. In the following five rounds (`runs/main`) its learned weight ended near zero (-0.18), and
+leaving it out made forecasts slightly better (0.215 against 0.224, leave one round out). The first test used only 40 words, rated after the fact.

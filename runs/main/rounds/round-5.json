@@ -1,0 +1,554 @@
+{
+  "round": 5,
+  "puzzle": {
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-28",
+    "grid": [
+      "##VILLA#C",
+      "K#####N#R",
+      "INFANTINO",
+      "K###E#M#S",
+      "I###P#E#B",
+      "#DEBT###Y",
+      "####U####",
+      "####N####",
+      "##VIETJET"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 3,
+        "answer": "VILLA",
+        "clue": "City where the England forward spent a loan spell before returning to form",
+        "topic": "sports",
+        "source": {
+          "title": "Rashford raising United from the depths would be a fine redemption arc",
+          "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "ANIME",
+        "clue": "Genre that topped TikTok searches among 16‑24‑year‑olds this year",
+        "topic": "entertainment",
+        "source": {
+          "title": "Popularity of Japanese anime and manga surges among British teenagers",
+          "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "CROSBY",
+        "clue": "Legend whose festive album topped the US chart after a 69‑year gap",
+        "topic": "entertainment",
+        "source": {
+          "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+          "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 1,
+        "answer": "KIKI",
+        "clue": "Young witch who delivers pastries while searching for her own magic",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+          "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "INFANTINO",
+        "clue": "FIFA chief promising a line‑item breakdown of a scrapped development scheme",
+        "topic": "sports",
+        "source": {
+          "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+          "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 3,
+        "col": 5,
+        "answer": "NEPTUNE",
+        "clue": "Ukrainian sea‑god missile used in the strike on Bryansk",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+          "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 2,
+        "answer": "DEBT",
+        "clue": "Financial burden cited as a modern chain of colonial rule",
+        "topic": "other",
+        "source": {
+          "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+          "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 3,
+        "answer": "VIETJET",
+        "clue": "New low‑cost carrier landing in Australia to challenge the duopoly",
+        "topic": "current_affairs",
+        "source": {
+          "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+          "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+          "published_date": "2026-12-28"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "CROSBY"
+          },
+          {
+            "word": "1A",
+            "guess": "PARIS"
+          },
+          {
+            "word": "5A",
+            "guess": "INFANTINO"
+          },
+          {
+            "word": "8A",
+            "guess": "VIETJET"
+          },
+          {
+            "word": "4D",
+            "guess": "KIKI"
+          },
+          {
+            "word": "2D",
+            "guess": "ANIME"
+          },
+          {
+            "word": "6D",
+            "guess": "NEPTUNE"
+          },
+          {
+            "word": "7A",
+            "guess": "DEBT"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "CROSBY"
+          },
+          {
+            "word": "2D",
+            "guess": "ANIME"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "KIKI"
+          },
+          {
+            "word": "8A",
+            "guess": "VIETJET"
+          },
+          {
+            "word": "6D",
+            "guess": "NEPTUNE"
+          },
+          {
+            "word": "7A",
+            "guess": "DEBT"
+          },
+          {
+            "word": "1A",
+            "guess": "MONZA"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "CROSBY"
+          },
+          {
+            "word": "5A",
+            "guess": "GIANTINTO"
+          },
+          {
+            "word": "8A",
+            "guess": "VIETJET"
+          },
+          {
+            "word": "6D",
+            "guess": "NEPTUNE"
+          },
+          {
+            "word": "4D",
+            "guess": "KIKI"
+          },
+          {
+            "word": "1A",
+            "guess": "PARIS"
+          },
+          {
+            "word": "2D",
+            "guess": "ANIME"
+          },
+          {
+            "word": "7A",
+            "guess": "DEBT"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "ideas": {
+    "1A": {
+      "answer": "VILLA",
+      "clue": "City where the England forward spent a loan spell before returning to form",
+      "article_id": "football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": true
+    },
+    "2D": {
+      "answer": "ANIME",
+      "clue": "Genre that topped TikTok searches among 16‑24‑year‑olds this year",
+      "article_id": "culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": true
+    },
+    "3D": {
+      "answer": "CROSBY",
+      "clue": "Legend whose festive album topped the US chart after a 69‑year gap",
+      "article_id": "music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "4D": {
+      "answer": "KIKI",
+      "clue": "Young witch who delivers pastries while searching for her own magic",
+      "article_id": "film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "5A": {
+      "answer": "INFANTINO",
+      "clue": "FIFA chief promising a line‑item breakdown of a scrapped development scheme",
+      "article_id": "football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "6D": {
+      "answer": "NEPTUNE",
+      "clue": "Ukrainian sea‑god missile used in the strike on Bryansk",
+      "article_id": "world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "7A": {
+      "answer": "DEBT",
+      "clue": "Financial burden cited as a modern chain of colonial rule",
+      "article_id": "news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": true
+    },
+    "8A": {
+      "answer": "VIETJET",
+      "clue": "New low‑cost carrier landing in Australia to challenge the duopoly",
+      "article_id": "business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CROSBY",
+          "pattern": "______"
+        },
+        {
+          "word": "1A",
+          "guess": "PARIS",
+          "pattern": "_____"
+        },
+        {
+          "word": "5A",
+          "guess": "INFANTINO",
+          "pattern": "________O"
+        },
+        {
+          "word": "8A",
+          "guess": "VIETJET",
+          "pattern": "_______"
+        },
+        {
+          "word": "4D",
+          "guess": "KIKI",
+          "pattern": "_I__"
+        },
+        {
+          "word": "2D",
+          "guess": "ANIME",
+          "pattern": "__I__"
+        },
+        {
+          "word": "6D",
+          "guess": "NEPTUNE",
+          "pattern": "N_____E"
+        },
+        {
+          "word": "7A",
+          "guess": "DEBT",
+          "pattern": "___T"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CROSBY",
+          "pattern": "______"
+        },
+        {
+          "word": "2D",
+          "guess": "ANIME",
+          "pattern": "_____"
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "pattern": "______I_O"
+        },
+        {
+          "word": "4D",
+          "guess": "KIKI",
+          "pattern": "____"
+        },
+        {
+          "word": "8A",
+          "guess": "VIETJET",
+          "pattern": "_______"
+        },
+        {
+          "word": "6D",
+          "guess": "NEPTUNE",
+          "pattern": "______E"
+        },
+        {
+          "word": "7A",
+          "guess": "DEBT",
+          "pattern": "___T"
+        },
+        {
+          "word": "1A",
+          "guess": "MONZA",
+          "pattern": "____A"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CROSBY",
+          "pattern": "______"
+        },
+        {
+          "word": "5A",
+          "guess": "GIANTINTO",
+          "pattern": "________O"
+        },
+        {
+          "word": "8A",
+          "guess": "VIETJET",
+          "pattern": "_______"
+        },
+        {
+          "word": "6D",
+          "guess": "NEPTUNE",
+          "pattern": "______E"
+        },
+        {
+          "word": "4D",
+          "guess": "KIKI",
+          "pattern": "____"
+        },
+        {
+          "word": "1A",
+          "guess": "PARIS",
+          "pattern": "_____"
+        },
+        {
+          "word": "2D",
+          "guess": "ANIME",
+          "pattern": "_____"
+        },
+        {
+          "word": "7A",
+          "guess": "DEBT",
+          "pattern": "___T"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 5.65,
+      "entertainment_fan": 5.55,
+      "current_affairs_fan": 5.9
+    },
+    "forecast_error": 0.21,
+    "distance_from_target": 0.33,
+    "last_change": "kept (distance 0.33 -> 0.33)",
+    "weight_changes": {
+      "bias": [
+        0.3436,
+        0.6245
+      ],
+      "sports_fan": [
+        0.0535,
+        0.2314
+      ],
+      "entertainment_fan": [
+        -0.0441,
+        0.0481
+      ],
+      "home_topic": [
+        1.2219,
+        0.946
+      ],
+      "in_headline": [
+        1.2781,
+        0.9204
+      ],
+      "home_and_headline": [
+        -0.3061,
+        0.074
+      ],
+      "oblique_clue": [
+        -0.3104,
+        -0.6986
+      ],
+      "everyday_word": [
+        -0.888,
+        -0.1504
+      ],
+      "long_answer": [
+        0.2241,
+        -0.1396
+      ],
+      "guessable": [
+        -0.3455,
+        -0.1843
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "Limit clue specificity; avoid giving the answer's exact length or unique letter pattern in the clue.",
+      "oblique_share": -1.0,
+      "evidence": "Sports_fan solved 7/8, likely aided by overly specific clues like 1A and 5A.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1A",
+          "result": "missed"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "5A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future puzzles will see sports_fan solving 5‑6 words, balancing difficulty."
+    },
+    "playbook_version": 5,
+    "lessons": [
+      "Avoid embedding obvious letter patterns of the answer in the clue text; keep clues more abstract.",
+      "Limit clue specificity; avoid giving the answer's exact length or unique letter pattern in the clue."
+    ],
+    "oblique_share": 0.5
+  }
+}

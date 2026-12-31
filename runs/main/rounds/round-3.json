@@ -1,0 +1,558 @@
+{
+  "round": 3,
+  "puzzle": {
+    "puzzle_id": "round-3",
+    "news_date": "2026-12-26",
+    "grid": [
+      "#VILLA#C#",
+      "M#R####I#",
+      "APARTMENT",
+      "D#N####E#",
+      "D####J#M#",
+      "I#BAVUMA#",
+      "S####L###",
+      "O###KING#",
+      "N####E###"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "answer": "VILLA",
+        "clue": "Club whose unbeaten run reached thirteen games after a bizarre own‑goal",
+        "topic": "sports",
+        "source": {
+          "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+          "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "answer": "IRAN",
+        "clue": "Country that branded an overseas navy as a terrorist organisation",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 8,
+        "answer": "CINEMA",
+        "clue": "Venue hosting New Year’s Eve film screenings from Derby to Totnes",
+        "topic": "entertainment",
+        "source": {
+          "title": "From Jumanji to The Traitors: your complete entertainment guide to the week ahead",
+          "url": "https://www.theguardian.com/culture/2026/dec/26/jumanji-making-wallace-hokusai-gromit-your-complete-entertainment-guide-to-the-week-ahead",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 1,
+        "answer": "MADDISON",
+        "clue": "Midfielder whose tenacity helped Spurs beat Bournemouth",
+        "topic": "sports",
+        "source": {
+          "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+          "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "APARTMENT",
+        "clue": "Setting for the comedy where Wilde and Rogen’s characters live",
+        "topic": "entertainment",
+        "source": {
+          "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+          "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 6,
+        "answer": "JULIE",
+        "clue": "66‑year‑old influencer sharing skin‑care tips with ten‑thousand followers",
+        "topic": "current_affairs",
+        "source": {
+          "title": "The silver dollar: why 50-plus influencers are fashion and beauty’s hottest ticket",
+          "url": "https://www.theguardian.com/media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 3,
+        "answer": "BAVUMA",
+        "clue": "South African captain who turned a foggy day into a slow‑cooked innings",
+        "topic": "sports",
+        "source": {
+          "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 5,
+        "answer": "KING",
+        "clue": "Title of the prestigious chase where Lulamba triumphed",
+        "topic": "sports",
+        "source": {
+          "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+          "published_date": "2026-12-26"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "VILLA"
+          },
+          {
+            "word": "7A",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": "KING"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": "CINEMA"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "4D",
+            "guess": "MADDISON"
+          },
+          {
+            "word": "3D",
+            "guess": "TOTNES"
+          },
+          {
+            "word": "1A",
+            "guess": "ASTON"
+          },
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "5A",
+            "guess": "APARTMENT"
+          },
+          {
+            "word": "8A",
+            "guess": "GOLD"
+          },
+          {
+            "word": "7A",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "IRAN"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": "MADDISON"
+          },
+          {
+            "word": "7A",
+            "guess": "BAVUMA"
+          },
+          {
+            "word": "6D",
+            "guess": "JULIE"
+          },
+          {
+            "word": "8A",
+            "guess": "KING"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  "ideas": {
+    "1A": {
+      "answer": "VILLA",
+      "clue": "Club whose unbeaten run reached thirteen games after a bizarre own‑goal",
+      "article_id": "football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "2D": {
+      "answer": "IRAN",
+      "clue": "Country that branded an overseas navy as a terrorist organisation",
+      "article_id": "australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "3D": {
+      "answer": "CINEMA",
+      "clue": "Venue hosting New Year’s Eve film screenings from Derby to Totnes",
+      "article_id": "culture/2026/dec/26/jumanji-making-wallace-hokusai-gromit-your-complete-entertainment-guide-to-the-week-ahead",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    },
+    "4D": {
+      "answer": "MADDISON",
+      "clue": "Midfielder whose tenacity helped Spurs beat Bournemouth",
+      "article_id": "football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "5A": {
+      "answer": "APARTMENT",
+      "clue": "Setting for the comedy where Wilde and Rogen’s characters live",
+      "article_id": "film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": false
+    },
+    "6D": {
+      "answer": "JULIE",
+      "clue": "66‑year‑old influencer sharing skin‑care tips with ten‑thousand followers",
+      "article_id": "media/2026/dec/26/silver-dollar-influencers-50-plus-influencers-fashion-beauty",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": false
+    },
+    "7A": {
+      "answer": "BAVUMA",
+      "clue": "South African captain who turned a foggy day into a slow‑cooked innings",
+      "article_id": "sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "8A": {
+      "answer": "KING",
+      "clue": "Title of the prestigious chase where Lulamba triumphed",
+      "article_id": "sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "VILLA",
+          "pattern": "_____"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA",
+          "pattern": "______"
+        },
+        {
+          "word": "2D",
+          "guess": "IRAN",
+          "pattern": "I___"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "________"
+        },
+        {
+          "word": "8A",
+          "guess": "KING",
+          "pattern": "____"
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "pattern": "_U_I_"
+        },
+        {
+          "word": "3D",
+          "guess": "CINEMA",
+          "pattern": "_____A"
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "pattern": "__A____N_"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "MADDISON",
+          "pattern": "________"
+        },
+        {
+          "word": "3D",
+          "guess": "TOTNES",
+          "pattern": "______"
+        },
+        {
+          "word": "1A",
+          "guess": "ASTON",
+          "pattern": "_____"
+        },
+        {
+          "word": "2D",
+          "guess": "IRAN",
+          "pattern": "____"
+        },
+        {
+          "word": "5A",
+          "guess": "APARTMENT",
+          "pattern": "A_A______"
+        },
+        {
+          "word": "8A",
+          "guess": "GOLD",
+          "pattern": "____"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA",
+          "pattern": "______"
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "pattern": "_U___"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IRAN",
+          "pattern": "____"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "_I___"
+        },
+        {
+          "word": "4D",
+          "guess": "MADDISON",
+          "pattern": "________"
+        },
+        {
+          "word": "7A",
+          "guess": "BAVUMA",
+          "pattern": "______"
+        },
+        {
+          "word": "6D",
+          "guess": "JULIE",
+          "pattern": "_U___"
+        },
+        {
+          "word": "8A",
+          "guess": "KING",
+          "pattern": "_I__"
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "pattern": "A_A______"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "pattern": "_____A"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 5.35,
+      "entertainment_fan": 5.52,
+      "current_affairs_fan": 5.74
+    },
+    "forecast_error": 0.23,
+    "distance_from_target": 0.33,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "bias": [
+        0.6334,
+        0.2877
+      ],
+      "entertainment_fan": [
+        0.1431,
+        -0.0716
+      ],
+      "current_affairs_fan": [
+        0.4819,
+        0.3497
+      ],
+      "home_topic": [
+        1.4262,
+        1.5371
+      ],
+      "in_headline": [
+        1.1731,
+        0.9634
+      ],
+      "home_and_headline": [
+        -0.1209,
+        -0.4691
+      ],
+      "oblique_clue": [
+        -0.6494,
+        -0.4264
+      ],
+      "everyday_word": [
+        -1.9688,
+        -1.4714
+      ],
+      "long_answer": [
+        -0.6215,
+        -0.38
+      ],
+      "guessable": [
+        0.1123,
+        0.2583
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "For entertainment‑fan clues, include a unique keyword or context that doesn’t overlap with sports or current‑affairs terms.",
+      "oblique_share": -1.0,
+      "evidence": "Entertainment fan missed 1A (ASTON), 3D (TOTNES) and 8A (GOLD), indicating clues were too ambiguous with other domains.",
+      "proof": [
+        {
+          "persona": "entertainment_fan",
+          "word": "1A",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "3D",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "8A",
+          "result": "missed"
+        }
+      ],
+      "prediction": "Entertainment fan will solve 5‑6 of 8 words in the next round."
+    },
+    "playbook_version": 3,
+    "lessons": [
+      "For entertainment‑fan clues, include a unique keyword or context that doesn’t overlap with sports or current‑affairs terms."
+    ],
+    "oblique_share": 0.5
+  }
+}
