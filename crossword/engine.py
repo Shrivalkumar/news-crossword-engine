@@ -9,7 +9,7 @@ from pathlib import Path
 import check_puzzle
 
 from .creator import Creator, Playbook
-from .learner import Idea, band_distance
+from .learner import FEATURES, Idea, band_distance
 from .models import PERSONAS, Article, Layout, Play
 from .news import fetch_day
 from .referee import PuzzleWord
@@ -71,14 +71,37 @@ def scores(puzzle: dict) -> dict[str, int]:
     return {p["persona"]: p["words_solved"] for p in puzzle["plays"]}
 
 
-def train(root: Path, days: list[str], creator_llm, player, say=print) -> Playbook:
+def warm_up(book: Playbook, runs: list[Path]) -> list[dict]:
+    """Learn difficulty from rounds already played in earlier runs. Free, and only the statistics carry over, not lessons."""
+    used = []
+    for path in (p for run in runs for p in sorted((run / "rounds").glob("round-*.json"))):
+        r = read_json(path)
+        ideas = {k: Idea.model_validate(i) for k, i in r["ideas"].items()}
+        book.learner.learn(ideas, [Play.model_validate(p) for p in r["plays"]], 0)
+        used.append({"file": path.as_posix(), "news_date": r["puzzle"]["news_date"], "words_solved": scores(r["puzzle"])})
+    if runs and not used:
+        raise SystemExit(f"No saved rounds found in {', '.join(map(str, runs))}")
+    return used
+
+
+def train(root: Path, days: list[str], creator_llm, player, say=print, warm_runs: list[Path] = ()) -> Playbook:
     meta = root / "training.json"
     if meta.exists() and read_json(meta)["days"] != days:
         days = read_json(meta)["days"]
         say(f"Resuming the training already saved for {days[0]} to {days[-1]}.")
-    write_json(meta, {"days": days})
     book = Playbook()
-    write_json(root / "playbooks" / "v0.json", book.model_dump())
+    write_json(root / "playbooks" / "v0.json", book.model_dump())  # the untrained creator, before any warm-up
+    warm_file = root / "playbooks" / "warm-up.json"
+    if meta.exists():
+        used = read_json(meta).get("warm_up", [])
+        if used:
+            book = Playbook.model_validate(read_json(warm_file))
+    else:
+        used = warm_up(book, list(warm_runs))
+        if used:
+            write_json(warm_file, book.model_dump())
+            say(f"Warm-up: learned from {len(used)} saved rounds")
+    write_json(meta, {"days": days, "warm_up": used})
     for n, day in enumerate(days, 1):
         round_file, book_file = root / "rounds" / f"round-{n}.json", root / "playbooks" / f"v{n}.json"
         if round_file.exists() and book_file.exists():
@@ -92,7 +115,7 @@ def train(root: Path, days: list[str], creator_llm, player, say=print) -> Playbo
         write_json(round_file, {"round": n, "puzzle": puzzle, "ideas": {k: i.model_dump() for k, i in ideas.items()},
                                 "plays": [p.model_dump() for p in plays], "learning": entry})
         write_log(root)
-        say(f"Round {n} ({day}): {scores(puzzle)} | {entry['change']['action']}")
+        say(f"Round {n} ({day}): {scores(puzzle)} | {entry['change']['action']} | {getattr(creator_llm, 'tokens', 0)} creator tokens so far")
     write_log(root)
     return book
 
@@ -101,9 +124,11 @@ def finals(root: Path, days: list[str], creator_llm, player, trained: bool, say=
     """Play unseen days with a frozen playbook: the trained one, or v0 for the comparison."""
     if not (root / "training.json").exists():
         raise SystemExit("Training is not finished. Run: python3 -m crossword train")
-    train_days = read_json(root / "training.json")["days"]
-    if set(days) & set(train_days):
-        raise SystemExit(f"Final days {days} overlap training days {train_days}; choose a later --submit-date.")
+    training = read_json(root / "training.json")
+    train_days = training["days"]
+    seen = set(train_days) | {w["news_date"] for w in training.get("warm_up", [])}
+    if set(days) & seen:
+        raise SystemExit(f"Final days {days} overlap days used in training {sorted(seen)}; choose other days.")
     version, folder = (f"v{len(train_days)}", "final") if trained else ("v0", "untrained")
     book_file = root / "playbooks" / f"{version}.json"
     if not book_file.exists():
@@ -146,6 +171,12 @@ def write_log(root: Path) -> None:
     """The improvement log, generated only from saved rounds."""
     out = ["# Improvement log", "", "Written by `crossword/engine.py` from the saved rounds. Target: 5 or 6 of 8 for every persona.", ""]
     entries = []
+    if used := read_json(root / "training.json").get("warm_up"):
+        weights = read_json(root / "playbooks" / "warm-up.json")["learner"]["weights"]
+        out += ["## Warm-up: rounds replayed from earlier runs", "",
+                "Before round 1, the difficulty model learned from these saved plays. No lessons were carried over.", "",
+                *(f"- {w['news_date']} (`{w['file']}`): " + ", ".join(f"{k} {v}/8" for k, v in w["words_solved"].items()) for w in used),
+                "- Weights after warm-up: " + ", ".join(f"{f} {w:+.2f}" for f, w in zip(FEATURES, weights)), ""]
     for path in sorted((root / "rounds").glob("round-*.json")):
         r = read_json(path)
         s, e, c = scores(r["puzzle"]), r["learning"], r["learning"]["change"]

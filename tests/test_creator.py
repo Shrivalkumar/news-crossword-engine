@@ -1,6 +1,6 @@
 import random
 
-from crossword.creator import Change, ClueEdits, Creator, Playbook, RawIdea, leaks, to_idea
+from crossword.creator import Change, Checks, ClueEdits, Creator, Playbook, RawIdea, leaks, to_idea
 from crossword.learner import FEATURES, PRIOR_PRECISION, Idea, Learner, Observation, band_distance, band_probability, set_score, sigmoid, solve_table
 from crossword.models import HOME_TOPIC, MISS_LIMIT, PERSONAS, Article, Attempt, Play
 
@@ -71,6 +71,16 @@ def test_editor_silence_is_not_approval():
     class Silent:
         def json(self, *a, **k): return ClueEdits(edits=[])
     assert Creator(Silent(), Playbook())._edit([idea("MARLOW", art="a")], {"a": ART}) == {"MARLOW"}
+
+
+def test_fact_check_needs_a_verdict_and_a_real_quote():
+    def rejects(**k):
+        reply = {"answer": "MARLOW", "quote": "Dana Marlow saved a penalty", "problem": "", "correct": True, **k}
+        class Fake:
+            def json(self, *a, **k): return Checks(checks=[reply])
+        return Creator(Fake(), Playbook())._check([idea("MARLOW", art="a")], {"a": ART})
+    assert rejects() == set()
+    assert rejects(correct=False) == rejects(quote="Marlow scored the winning goal") == rejects(answer="OTHER") == {"MARLOW"}
 
 
 def test_changes_outside_the_rules_are_rejected():

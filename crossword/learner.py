@@ -4,6 +4,9 @@ A small Bayesian logistic regression predicts whether a persona solves a word.
 The features are ours (they follow the brief's persona table), but every weight
 starts at zero, so each word looks 50/50 until plays say otherwise. We chose it over a neural model or an LLM's opinion because there
 are only 24 outcomes a round, and because each weight can be read and argued with.
+
+An earlier version had 11 features and mostly learned noise. Leaving out one day at a time over its 16 saved puzzles, these
+three predicted unseen days better than all 11, and nothing we added back helped.
 """
 from __future__ import annotations
 
@@ -13,11 +16,7 @@ from pydantic import BaseModel, Field
 
 from .models import HOME_TOPIC, PERSONAS, WORDS, Candidate, Play
 
-FEATURES = (
-    "bias", "sports_fan", "entertainment_fan", "current_affairs_fan",
-    "home_topic", "in_headline", "home_and_headline", "oblique_clue", "everyday_word", "long_answer",
-    "guessable",
-)
+FEATURES = ("bias", "home_topic", "in_headline")  # the last two: did this persona read the story, or its headline?
 PRIOR_PRECISION = 0.5  # pull towards zero; stops one odd game dominating
 UNTRIED_WEIGHT = 0.5  # words left after giving up are weaker evidence than real misses
 BAND = (5, 6)
@@ -26,7 +25,6 @@ BAND = (5, 6)
 class Idea(Candidate):
     """A candidate plus the facts the learner uses."""
     everyday: bool = False  # appears in lower case in the article, so not a name
-    guessable: bool = False  # rated by the creator: gettable from general knowledge, without the news
 
 
 class Observation(BaseModel):
@@ -37,13 +35,7 @@ class Observation(BaseModel):
 
 
 def features(idea: Idea, persona: str) -> list[float]:
-    home = float(HOME_TOPIC[persona] == idea.topic)
-    headline = float(idea.depth == "headline")
-    return [
-        1.0, *(float(persona == p) for p in PERSONAS), home, headline, home * headline,
-        float(idea.style == "oblique"), float(idea.everyday), float(len(idea.answer) >= 7),
-        float(idea.guessable),
-    ]
+    return [1.0, float(HOME_TOPIC[persona] == idea.topic), float(idea.depth == "headline")]
 
 
 def sigmoid(z: float) -> float:

@@ -7,7 +7,7 @@ import pytest
 
 import check_puzzle
 from crossword import engine
-from crossword.creator import Change, ClueEdits, Playbook, Ratings, RawIdeas
+from crossword.creator import Change, Checks, ClueEdits, Playbook, RawIdeas
 from crossword.models import Article
 from crossword.player import Player
 
@@ -27,8 +27,9 @@ class FakeCreatorLLM:
         if schema is RawIdeas:
             found = re.findall(r"\[(\d+)\] .*\nPeople spoke about (\w+) today", user)
             return RawIdeas(ideas=[{"article": int(i), "answer": n, "clue": CLUE, "style": "direct"} for i, n in found])
-        if schema is Ratings:
-            return Ratings(ratings=[{"answer": a, "guessable": i % 3 == 0} for i, a in enumerate(re.findall(r"^(\w+) \(", user, re.M))])
+        if schema is Checks:
+            return Checks(checks=[{"answer": a, "quote": f"People spoke about {a.title()} today", "problem": "", "correct": True}
+                                  for a in re.findall(r"ANSWER (\w+)", user)])
         if schema is ClueEdits:
             return ClueEdits(edits=[{"answer": a, "supported": True, "clue": CLUE} for a in re.findall(r"ANSWER (\w+)", user)])
         return Change(action="no_change", evidence="none", prediction="none")
@@ -80,3 +81,18 @@ def test_finals_and_comparison_files_pass_the_checker(tmp_path):
     assert engine.compare(tmp_path, **QUIET)["final"]["in_target"] == "0/9"
     with pytest.raises(SystemExit):
         engine.finals(tmp_path, days[:3], llm, None, True, **QUIET)  # not unseen days
+
+
+def test_warm_up_learns_from_saved_rounds_and_leaves_v0_untrained(tmp_path):
+    llm, old, new = FakeCreatorLLM(), tmp_path / "old", tmp_path / "new"
+    engine.train(old, engine.training_days(SUBMIT), llm, Player(FakePlayerLLM()), **QUIET)
+    days = ["2026-12-10", "2026-12-11"]
+    with pytest.raises(RuntimeError):
+        engine.train(new, days, llm, Player(FakePlayerLLM(fail_after=1)), warm_runs=[old], **QUIET)
+    book = engine.train(new, days, llm, Player(FakePlayerLLM()), warm_runs=[old], **QUIET)  # resuming must not warm up twice
+    assert len(book.learner.observations) == (5 + 2) * 24
+    untrained = engine.read_json(new / "playbooks/v0.json")["learner"]
+    assert not any(untrained["weights"]) and not untrained["observations"]
+    assert "## Warm-up" in (new / "improvement_log.md").read_text()
+    with pytest.raises(SystemExit):
+        engine.finals(new, ["2026-12-23"], llm, None, True, **QUIET)  # a warm-up day is not unseen

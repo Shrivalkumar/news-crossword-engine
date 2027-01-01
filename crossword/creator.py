@@ -61,15 +61,6 @@ class RawIdeas(BaseModel):
     ideas: list[RawIdea]
 
 
-class Rating(BaseModel):
-    answer: str
-    guessable: bool
-
-
-class Ratings(BaseModel):
-    ratings: list[Rating]
-
-
 class ClueEdit(BaseModel):
     answer: str
     supported: bool = Field(description="false if the article does not back up the clue and answer")
@@ -78,6 +69,17 @@ class ClueEdit(BaseModel):
 
 class ClueEdits(BaseModel):
     edits: list[ClueEdit]
+
+
+class Check(BaseModel):
+    answer: str
+    quote: str = Field(description="4 to 20 words copied exactly from TEXT that best back up the clue")
+    problem: str = Field(description="the mismatch between clue, answer and TEXT, or empty if there is none")
+    correct: bool
+
+
+class Checks(BaseModel):
+    checks: list[Check]
 
 
 WRITER = """You set a small daily news crossword for general readers. From the articles, suggest answers with clues.
@@ -91,14 +93,17 @@ Rules:
 - style "direct" plainly describes the answer using the news. style "oblique" is a wittier or less obvious angle that is still fair.
 - Skip stories about sexual violence, abuse, killings, war casualties or disasters completely. This is a pleasant daily puzzle."""
 
-RATER = """You judge crossword clues. For each, set guessable=true if a well-read adult who has NOT seen today's news could still
-get the answer from the clue, its length and general knowledge (a famous person or character, a well-known place, an ordinary word
-the clue defines). Set false if it needs today's news. Rate every answer."""
-
 EDITOR = """You are the final editor of a news crossword. For each entry, compare the clue with its article text.
 Set supported=false if the clue or answer is not backed by the text. Otherwise return the clue, improved only if it is
 unclear, dull, clumsy or has several equally good answers. Keep its difficulty and angle. 4 to 14 words. Never include the answer
 or a form of it."""
+
+CHECKER = """You are a strict fact-checker for a news crossword. Trust only TEXT. Check every detail of each CLUE against it:
+- Kind: is the answer really the kind of thing the clue says? A club is not a city, a surname is not a team.
+- Number: a plural answer needs a clue for several things, a singular answer a clue for one.
+- Dates, ages, times and amounts: compare each with TEXT, counting from the PUBLISHED date. "Will turn 100" is not "turned 100".
+- Who did what: the right person, place and action.
+Set correct=false for any false or unsupported detail. Wit, paraphrase and leaving things out are fine. Check every answer."""
 
 REFLECTOR = """You are the self-improvement step of a crossword creator. Three personas just played your puzzle.
 Goal: every persona solves 5 or 6 of 8 words. Fewer is too hard, more is too easy.
@@ -153,6 +158,14 @@ def shown_text(article: Article) -> str:
     return " ".join(article.body.split()[:PROMPT_WORDS])
 
 
+def source_text(article: Article) -> str:
+    return f"{article.title}. {shown_text(article)}"
+
+
+def quoted(quote: str, text: str) -> bool:
+    return len(letters(quote)) >= 10 and all(letters(part) in letters(text) for part in re.split(r"\.\.\.|…", quote))
+
+
 def to_idea(raw: RawIdea, articles: list[Article], titles: str = "") -> Idea | None:
     """Turn a model suggestion into an idea, or reject it. The model is never trusted on facts code can check."""
     if not 0 <= raw.article < len(articles):
@@ -194,15 +207,6 @@ class Creator:
                     found.setdefault(idea.answer, idea)
         return found
 
-    def _rate(self, ideas: list[Idea]) -> None:
-        """Mark ideas that general knowledge alone could solve. What that does to difficulty is left to the learner."""
-        if not ideas:
-            return
-        text = "\n".join(f"{i.answer} ({len(i.answer)}) | {i.clue}" for i in ideas)
-        rated = {r.answer.strip().upper(): r.guessable for r in self.llm.json(RATER, text, Ratings, 0.0).ratings}
-        for idea in ideas:
-            idea.guessable = rated.get(idea.answer, False)
-
     def create(self, articles: list[Article]) -> tuple[Layout, dict[str, Idea]]:
         """Return a layout and its ideas keyed by crossword id."""
         by_id = {a.id: a for a in articles}
@@ -211,7 +215,6 @@ class Creator:
         for batch in range(3):  # a second or third batch only if the first cannot fill a grid
             fresh = {a: i for a, i in self.suggest(articles, f"batch-{batch}" if batch else "").items()
                      if a not in banned and a not in pool}
-            self._rate(list(fresh.values()))
             pool |= fresh
             while len(pool) >= WORDS:
                 table = solve_table(list(pool.values()), self.book.learner)
@@ -219,7 +222,9 @@ class Creator:
                 if layout is None:
                     break
                 chosen = [pool[p.answer] for p in layout.placements]
-                rejected = self._edit([i for i in chosen if i.answer not in approved], by_id)
+                new = [i for i in chosen if i.answer not in approved]
+                rejected = self._edit(new, by_id)
+                rejected |= self._check([i for i in new if i.answer not in rejected], by_id)
                 approved |= {i.answer for i in chosen} - rejected
                 if not rejected:
                     return layout, {p.id: pool[p.answer] for p in layout.placements}
@@ -229,10 +234,10 @@ class Creator:
         raise RuntimeError(f"No valid puzzle for {articles[0].published_date} from {len(pool)} ideas")
 
     def _edit(self, chosen: list[Idea], by_id: dict[str, Article]) -> set[str]:
-        """Fact-check and polish clues in place. Returns answers to drop, including any the editor skipped."""
+        """Polish clues in place. Returns answers to drop, including any the editor skipped."""
         if not chosen:
             return set()
-        text = "\n\n".join(f"ANSWER {i.answer}\nCLUE {i.clue}\nSTYLE {i.style}\nTEXT {by_id[i.article_id].title}. {shown_text(by_id[i.article_id])}"
+        text = "\n\n".join(f"ANSWER {i.answer}\nCLUE {i.clue}\nSTYLE {i.style}\nTEXT {source_text(by_id[i.article_id])}"
                            for i in chosen)
         edits = {e.answer.strip().upper(): e for e in self.llm.json(EDITOR, text, ClueEdits, 0.3).edits}
         rejected = set()
@@ -243,6 +248,16 @@ class Creator:
             elif clue_ok(idea.answer, edit.clue) and not copies_title(edit.clue, by_id[idea.article_id].title):
                 idea.clue = edit.clue.strip()
         return rejected
+
+    def _check(self, chosen: list[Idea], by_id: dict[str, Article]) -> set[str]:
+        """Fact-check the final wording, after editing. Returns answers to drop; no verdict or a made-up quote also fails."""
+        if not chosen:
+            return set()
+        text = "\n\n".join(f"ANSWER {i.answer}\nCLUE {i.clue}\nPUBLISHED {by_id[i.article_id].published_date}\nTEXT {source_text(by_id[i.article_id])}"
+                           for i in chosen)
+        checks = {c.answer.strip().upper(): c for c in self.llm.json(CHECKER, text, Checks, 0.0).checks}
+        return {i.answer for i in chosen
+                if (c := checks.get(i.answer)) is None or not c.correct or not quoted(c.quote, source_text(by_id[i.article_id]))}
 
     # ---- improving -------------------------------------------------------
     def improve(self, ideas: dict[str, Idea], plays: list[Play], round_no: int) -> dict:
@@ -319,7 +334,7 @@ class Creator:
             lines.append(f"{play.persona}: solved {play.words_solved} of 8{', gave up' if play.gave_up else ''}")
         by_persona = {p.persona: ({a.word: a for a in p.attempts}, solved_words(p, ideas)) for p in plays}
         for word_id, idea in ideas.items():
-            lines.append(f"\n{word_id} {idea.answer} | {idea.topic} | answer in {idea.depth} | {idea.style}{' | guessable without the news' if idea.guessable else ''} | clue: {idea.clue}")
+            lines.append(f"\n{word_id} {idea.answer} | {idea.topic} | answer in {idea.depth} | {idea.style} | clue: {idea.clue}")
             for persona in PERSONAS:
                 tried, solved = by_persona[persona]
                 a = tried.get(word_id)
