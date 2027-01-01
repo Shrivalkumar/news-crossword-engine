@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#S###ROSE",
+    "#P#####T#",
+    "#O#HERZOG",
+    "#I#O###K#",
+    "#LYON##E#",
+    "###D#####",
+    "##TIKTOK#",
+    "###E#####",
+    "PARSNIP##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "SPOIL",
+      "clue": "What the quarrymen left behind, piled like frozen glaciers",
+      "topic": "other",
+      "source": {
+        "title": "Country diary: Every time I come home, the slate heaps are a little bit smaller",
+        "url": "https://www.theguardian.com/environment/2026/dec/31/country-diary-every-time-i-come-home-the-slate-heaps-are-a-little-bit-smaller",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "ROSE",
+      "clue": "The flower that names the postponed New Year parade",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+        "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "STOKE",
+      "clue": "Club that refused to chase promotion to the women’s second tier",
+      "topic": "sports",
+      "source": {
+        "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+        "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "HERZOG",
+      "clue": "The famed director who narrated an AI‑co‑authored poetry audiobook",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+        "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "HOODIES",
+      "clue": "Item sold by the campaigner to spread the polytechnic message",
+      "topic": "other",
+      "source": {
+        "title": "‘Wiped off the face of the earth’: meet the UK man on a mission to bring back polytechnics",
+        "url": "https://www.theguardian.com/education/2026/dec/31/wiped-off-the-face-of-the-earth-meet-the-uk-man-on-a-mission-to-bring-back-polytechnics",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "LYON",
+      "clue": "Veteran Australian spinner slated to return for the India tour",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "TIKTOK",
+      "clue": "Short‑form video app that tried to block the new California law",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "PARSNIP",
+      "clue": "Transcendental vegetable that appears beside a glowing green possum",
+      "topic": "entertainment",
+      "source": {
+        "title": "Books to look out for in 2027 – fiction",
+        "url": "https://www.theguardian.com/books/2026/dec/31/books-to-look-out-for-in-2027-fiction",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "LYON"
+        },
+        {
+          "word": "6A",
+          "guess": "TIKTOK"
+        },
+        {
+          "word": "2A",
+          "guess": "ROSE"
+        },
+        {
+          "word": "3D",
+          "guess": "STOKE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "ROSE"
+        },
+        {
+          "word": "4A",
+          "guess": "WERNER"
+        },
+        {
+          "word": "5A",
+          "guess": "LYON"
+        },
+        {
+          "word": "7A",
+          "guess": "PARSNIP"
+        },
+        {
+          "word": "6A",
+          "guess": "TIKTOK"
+        },
+        {
+          "word": "3D",
+          "guess": "STOKE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "ROSE"
+        },
+        {
+          "word": "5A",
+          "guess": "LYON"
+        },
+        {
+          "word": "6A",
+          "guess": "TIKTOK"
+        },
+        {
+          "word": "3D",
+          "guess": "STOKE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

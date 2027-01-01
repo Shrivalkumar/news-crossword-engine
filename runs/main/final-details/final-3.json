@@ -1,0 +1,229 @@
+{
+  "playbook": "2ec54e22aa5a",
+  "ideas": {
+    "1D": {
+      "answer": "SPOIL",
+      "clue": "What the quarrymen left behind, piled like frozen glaciers",
+      "article_id": "environment/2026/dec/31/country-diary-every-time-i-come-home-the-slate-heaps-are-a-little-bit-smaller",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": false
+    },
+    "2A": {
+      "answer": "ROSE",
+      "clue": "The flower that names the postponed New Year parade",
+      "article_id": "us-news/2026/dec/30/rose-parade-california-storm",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "3D": {
+      "answer": "STOKE",
+      "clue": "Club that refused to chase promotion to the women’s second tier",
+      "article_id": "football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "4A": {
+      "answer": "HERZOG",
+      "clue": "The famed director who narrated an AI‑co‑authored poetry audiobook",
+      "article_id": "film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": true
+    },
+    "4D": {
+      "answer": "HOODIES",
+      "clue": "Item sold by the campaigner to spread the polytechnic message",
+      "article_id": "education/2026/dec/31/wiped-off-the-face-of-the-earth-meet-the-uk-man-on-a-mission-to-bring-back-polytechnics",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": false
+    },
+    "5A": {
+      "answer": "LYON",
+      "clue": "Veteran Australian spinner slated to return for the India tour",
+      "article_id": "sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "6A": {
+      "answer": "TIKTOK",
+      "clue": "Short‑form video app that tried to block the new California law",
+      "article_id": "technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    },
+    "7A": {
+      "answer": "PARSNIP",
+      "clue": "Transcendental vegetable that appears beside a glowing green possum",
+      "article_id": "books/2026/dec/31/books-to-look-out-for-in-2027-fiction",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "LYON",
+          "pattern": "____"
+        },
+        {
+          "word": "6A",
+          "guess": "TIKTOK",
+          "pattern": "______"
+        },
+        {
+          "word": "2A",
+          "guess": "ROSE",
+          "pattern": "____"
+        },
+        {
+          "word": "3D",
+          "guess": "STOKE",
+          "pattern": "S____"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "____L"
+        },
+        {
+          "word": "4A",
+          "guess": "",
+          "pattern": "____O_"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "__O_I__"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "ROSE",
+          "pattern": "____"
+        },
+        {
+          "word": "4A",
+          "guess": "WERNER",
+          "pattern": "______"
+        },
+        {
+          "word": "5A",
+          "guess": "LYON",
+          "pattern": "____"
+        },
+        {
+          "word": "7A",
+          "guess": "PARSNIP",
+          "pattern": "_______"
+        },
+        {
+          "word": "6A",
+          "guess": "TIKTOK",
+          "pattern": "______"
+        },
+        {
+          "word": "3D",
+          "guess": "STOKE",
+          "pattern": "S____"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "____L"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "__O_I_S"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "ROSE",
+          "pattern": "____"
+        },
+        {
+          "word": "5A",
+          "guess": "LYON",
+          "pattern": "____"
+        },
+        {
+          "word": "6A",
+          "guess": "TIKTOK",
+          "pattern": "______"
+        },
+        {
+          "word": "3D",
+          "guess": "STOKE",
+          "pattern": "S____"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "____L"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "__O_I__"
+        },
+        {
+          "word": "4A",
+          "guess": "",
+          "pattern": "____O_"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "pattern": "_______"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  "expected_solves": {
+    "sports_fan": 5.41,
+    "entertainment_fan": 5.41,
+    "current_affairs_fan": 5.63
+  },
+  "forecast_error": 0.135
+}

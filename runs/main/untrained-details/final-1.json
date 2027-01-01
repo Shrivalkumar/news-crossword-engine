@@ -1,0 +1,234 @@
+{
+  "playbook": "34cd947f5974",
+  "ideas": {
+    "1D": {
+      "answer": "WATERFALL",
+      "clue": "What prank‑map reviewers called a Manchester attraction that turned out to be a puddle",
+      "article_id": "uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": true,
+      "guessable": false
+    },
+    "2D": {
+      "answer": "NESO",
+      "clue": "Abbreviation for the body reporting the soaring cost of balancing Britain’s power system",
+      "article_id": "business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "3A": {
+      "answer": "WELFARE",
+      "clue": "Post‑war benefit system cited as a gift to the 80‑year‑olds",
+      "article_id": "inequality/2026/dec/29/80-year-olds-postwar-luckiest-generation-callout",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": false
+    },
+    "4D": {
+      "answer": "LEEDS",
+      "clue": "Club that climbed to fourth place with a crushing win over Hull",
+      "article_id": "football/2026/dec/29/hull-leeds-premier-league-match-report",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    },
+    "5A": {
+      "answer": "SUN",
+      "clue": "British tabloid whose early days inspire a forthcoming Boyle film",
+      "article_id": "film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "6A": {
+      "answer": "TEJERO",
+      "clue": "Air‑force lieutenant who stormed parliament during Spain’s transition",
+      "article_id": "music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    },
+    "7A": {
+      "answer": "SANDS",
+      "clue": "Lawyer championing a new crime for planetary destruction",
+      "article_id": "global-development/2026/dec/29/philippe-sands-interview-international-law-criminalising-ecocide-time-come",
+      "topic": "other",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "8A": {
+      "answer": "RULLI",
+      "clue": "Goalkeeper whose reflexes earned Everton a point against Manchester City",
+      "article_id": "football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+      "topic": "sports",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "RULLI",
+          "pattern": "_____"
+        },
+        {
+          "word": "4D",
+          "guess": "LEEDS",
+          "pattern": "_____"
+        },
+        {
+          "word": "7A",
+          "guess": "SANDS",
+          "pattern": "_____"
+        },
+        {
+          "word": "2D",
+          "guess": "NGES",
+          "pattern": "____"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "______A_L"
+        },
+        {
+          "word": "5A",
+          "guess": "SUN",
+          "pattern": "___"
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "pattern": "__L____"
+        },
+        {
+          "word": "6A",
+          "guess": "TEJERO",
+          "pattern": "_E____"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SUN",
+          "pattern": "___"
+        },
+        {
+          "word": "6A",
+          "guess": "TEJERO",
+          "pattern": "______"
+        },
+        {
+          "word": "4D",
+          "guess": "LEEDS",
+          "pattern": "__E__"
+        },
+        {
+          "word": "2D",
+          "guess": "NGSO",
+          "pattern": "__SO"
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "pattern": "_____"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "___E_____"
+        },
+        {
+          "word": "7A",
+          "guess": "SANDS",
+          "pattern": "_____"
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "pattern": "__L____"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NESO",
+          "pattern": "____"
+        },
+        {
+          "word": "7A",
+          "guess": "SANDS",
+          "pattern": "_____"
+        },
+        {
+          "word": "4D",
+          "guess": "LEEDS",
+          "pattern": "_____"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "______A__"
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "pattern": "_____"
+        },
+        {
+          "word": "5A",
+          "guess": "SUN",
+          "pattern": "S__"
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "pattern": "__L___E"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "pattern": "_E___O"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  "expected_solves": {
+    "sports_fan": 4.0,
+    "entertainment_fan": 4.0,
+    "current_affairs_fan": 4.0
+  },
+  "forecast_error": 0.25
+}

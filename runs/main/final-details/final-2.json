@@ -1,0 +1,234 @@
+{
+  "playbook": "2ec54e22aa5a",
+  "ideas": {
+    "1D": {
+      "answer": "RADUCANU",
+      "clue": "British tennis star hoping her body feels ready for the United Cup",
+      "article_id": "sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "2D": {
+      "answer": "TREE",
+      "clue": "Living monument that outlasts the people who planted it",
+      "article_id": "environment/2026/dec/30/country-diary-our-midwinter-trees-are-inching-into-the-light-once-more",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": true
+    },
+    "3D": {
+      "answer": "KYIV",
+      "clue": "Capital where sirens wailed just after midnight on New Year’s eve",
+      "article_id": "world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "4A": {
+      "answer": "FRY",
+      "clue": "BBC mathematician who dissected the psychology of a reality game",
+      "article_id": "tv-and-radio/2026/dec/30/tv-tonight-hannah-fry-reveals-the-knotty-science-behind-the-traitors",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "5A": {
+      "answer": "CHILDREN",
+      "clue": "Group that may soon be outnumbered by seniors in the UK",
+      "article_id": "business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": true,
+      "guessable": true
+    },
+    "6D": {
+      "answer": "ROGEN",
+      "clue": "Comedian whose looks sparked a novelist’s controversial comment",
+      "article_id": "film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "7A": {
+      "answer": "GOAL",
+      "clue": "Scoring moment that turned a deficit into a lead at half‑time",
+      "article_id": "football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": true
+    },
+    "8A": {
+      "answer": "WIGAN",
+      "clue": "Northern town where the famed all‑nighters were held",
+      "article_id": "music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": true
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RADUCANU",
+          "pattern": "________"
+        },
+        {
+          "word": "3D",
+          "guess": "KYIV",
+          "pattern": "____"
+        },
+        {
+          "word": "4A",
+          "guess": "HAN",
+          "pattern": "___"
+        },
+        {
+          "word": "5A",
+          "guess": "CHILDREN",
+          "pattern": "C_I_____"
+        },
+        {
+          "word": "8A",
+          "guess": "WIGAN",
+          "pattern": "_____"
+        },
+        {
+          "word": "6D",
+          "guess": "ROGEN",
+          "pattern": "R___N"
+        },
+        {
+          "word": "2D",
+          "guess": "TREE",
+          "pattern": "___E"
+        },
+        {
+          "word": "7A",
+          "guess": "GOAL",
+          "pattern": "G___"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "WIGAN",
+          "pattern": "_____"
+        },
+        {
+          "word": "6D",
+          "guess": "ROGEN",
+          "pattern": "____N"
+        },
+        {
+          "word": "4A",
+          "guess": "FRY",
+          "pattern": "___"
+        },
+        {
+          "word": "1D",
+          "guess": "RADUCANU",
+          "pattern": "________"
+        },
+        {
+          "word": "5A",
+          "guess": "CHILDREN",
+          "pattern": "C____R__"
+        },
+        {
+          "word": "3D",
+          "guess": "KYIV",
+          "pattern": "__I_"
+        },
+        {
+          "word": "7A",
+          "guess": "GOAL",
+          "pattern": "G___"
+        },
+        {
+          "word": "2D",
+          "guess": "TREE",
+          "pattern": "_R_E"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "HAN",
+          "pattern": "___"
+        },
+        {
+          "word": "3D",
+          "guess": "KYIV",
+          "pattern": "____"
+        },
+        {
+          "word": "1D",
+          "guess": "RADUCANU",
+          "pattern": "________"
+        },
+        {
+          "word": "5A",
+          "guess": "CHILDREN",
+          "pattern": "C_I_____"
+        },
+        {
+          "word": "8A",
+          "guess": "WIGAN",
+          "pattern": "_____"
+        },
+        {
+          "word": "6D",
+          "guess": "ROGEN",
+          "pattern": "R___N"
+        },
+        {
+          "word": "2D",
+          "guess": "TREE",
+          "pattern": "___E"
+        },
+        {
+          "word": "7A",
+          "guess": "GOAL",
+          "pattern": "G___"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "expected_solves": {
+    "sports_fan": 5.73,
+    "entertainment_fan": 5.55,
+    "current_affairs_fan": 5.84
+  },
+  "forecast_error": 0.178
+}

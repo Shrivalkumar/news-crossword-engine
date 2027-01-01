@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "####W#N##",
+    "WELFARE##",
+    "##E#T#SUN",
+    "#TEJERO##",
+    "##D#R####",
+    "##S#F####",
+    "###SANDS#",
+    "####L####",
+    "##RULLI##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "WATERFALL",
+      "clue": "What prank‑map reviewers called a Manchester attraction that turned out to be a puddle",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "NESO",
+      "clue": "Abbreviation for the body reporting the soaring cost of balancing Britain’s power system",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+        "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "WELFARE",
+      "clue": "Post‑war benefit system cited as a gift to the 80‑year‑olds",
+      "topic": "other",
+      "source": {
+        "title": "Tell us: do you agree that 80-year-olds are the luckiest generation?",
+        "url": "https://www.theguardian.com/inequality/2026/dec/29/80-year-olds-postwar-luckiest-generation-callout",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "LEEDS",
+      "clue": "Club that climbed to fourth place with a crushing win over Hull",
+      "topic": "sports",
+      "source": {
+        "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+        "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 7,
+      "answer": "SUN",
+      "clue": "British tabloid whose early days inspire a forthcoming Boyle film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "TEJERO",
+      "clue": "Air‑force lieutenant who stormed parliament during Spain’s transition",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of Spain’s post-Franco underground",
+        "url": "https://www.theguardian.com/music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "SANDS",
+      "clue": "Lawyer championing a new crime for planetary destruction",
+      "topic": "other",
+      "source": {
+        "title": "An idea whose time has come: lawyer Philippe Sands on making ecocide the fifth international crime",
+        "url": "https://www.theguardian.com/global-development/2026/dec/29/philippe-sands-interview-international-law-criminalising-ecocide-time-come",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "RULLI",
+      "clue": "Goalkeeper whose reflexes earned Everton a point against Manchester City",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "RULLI"
+        },
+        {
+          "word": "4D",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "7A",
+          "guess": "SANDS"
+        },
+        {
+          "word": "2D",
+          "guess": "NGES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "SUN"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "TEJERO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SUN"
+        },
+        {
+          "word": "6A",
+          "guess": "TEJERO"
+        },
+        {
+          "word": "4D",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "2D",
+          "guess": "NGSO"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "SANDS"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NESO"
+        },
+        {
+          "word": "7A",
+          "guess": "SANDS"
+        },
+        {
+          "word": "4D",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "SUN"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

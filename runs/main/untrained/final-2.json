@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#########",
+    "##INJURY#",
+    "####U#E##",
+    "##H#M#G##",
+    "##U#PHOTO",
+    "##N#E###A",
+    "INTERCEPT",
+    "##E#####E",
+    "#TRAITORS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "INJURY",
+      "clue": "Setback that kept Raducanu off court for months",
+      "topic": "sports",
+      "source": {
+        "title": "Emma Raducanu confident in body before latest comeback at United Cup",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "JUMPER",
+      "clue": "Knitted layer some Britons will need indoors before 4 p.m.",
+      "topic": "other",
+      "source": {
+        "title": "Your diaspora year in culture, sport and events",
+        "url": "https://www.theguardian.com/news/2026/dec/23/your-diaspora-year-in-culture-sport-and-events",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "REGO",
+      "clue": "Artist whose pastel drawings feature women posed like dogs",
+      "topic": "entertainment",
+      "source": {
+        "title": "Modern Monet, radical Rembrandt and burnished Bauhaus: the best art shows and architecture in 2027",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/30/the-best-art-shows-and-architecture-in-2027",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "HUNTER",
+      "clue": "NSW district warned of severe thunderstorms and hail in the forecast",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "PHOTO",
+      "clue": "Visual record selected among millions for 2026’s best sports moments",
+      "topic": "sports",
+      "source": {
+        "title": "The best sports photos of 2026 and the stories behind them",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "OATES",
+      "clue": "Novelist who sparked a stir over her comment on a comedian’s looks",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "INTERCEPT",
+      "clue": "What the newly‑formed unit aims to do with smugglers’ small vessels",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "TRAITORS",
+      "clue": "TV competition where contestants must spot the hidden saboteurs",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Hannah Fry reveals the knotty science behind The Traitors",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/tv-tonight-hannah-fry-reveals-the-knotty-science-behind-the-traitors",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "INJURY"
+        },
+        {
+          "word": "2D",
+          "guess": "JACKET"
+        },
+        {
+          "word": "6D",
+          "guess": "OATES"
+        },
+        {
+          "word": "5A",
+          "guess": "PHOTO"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAITORS"
+        },
+        {
+          "word": "7A",
+          "guess": "INTERCEPT"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "OATES"
+        },
+        {
+          "word": "2D",
+          "guess": "JACKET"
+        },
+        {
+          "word": "3D",
+          "guess": "REGO"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAITORS"
+        },
+        {
+          "word": "1A",
+          "guess": "INJURY"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "PHOTO"
+        },
+        {
+          "word": "7A",
+          "guess": "INTERCEPT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "TRAITORS"
+        },
+        {
+          "word": "6D",
+          "guess": "OATES"
+        },
+        {
+          "word": "1A",
+          "guess": "INJURY"
+        },
+        {
+          "word": "2D",
+          "guess": "JACKET"
+        },
+        {
+          "word": "5A",
+          "guess": "PHOTO"
+        },
+        {
+          "word": "4D",
+          "guess": "HUNTER"
+        },
+        {
+          "word": "3D",
+          "guess": "RIKO"
+        },
+        {
+          "word": "7A",
+          "guess": "INTERCEPT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

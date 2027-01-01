@@ -1,0 +1,234 @@
+{
+  "playbook": "34cd947f5974",
+  "ideas": {
+    "1A": {
+      "answer": "INJURY",
+      "clue": "Setback that kept Raducanu off court for months",
+      "article_id": "sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": false
+    },
+    "2D": {
+      "answer": "JUMPER",
+      "clue": "Knitted layer some Britons will need indoors before 4 p.m.",
+      "article_id": "news/2026/dec/23/your-diaspora-year-in-culture-sport-and-events",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": false
+    },
+    "3D": {
+      "answer": "REGO",
+      "clue": "Artist whose pastel drawings feature women posed like dogs",
+      "article_id": "artanddesign/2026/dec/30/the-best-art-shows-and-architecture-in-2027",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "4D": {
+      "answer": "HUNTER",
+      "clue": "NSW district warned of severe thunderstorms and hail in the forecast",
+      "article_id": "australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "5A": {
+      "answer": "PHOTO",
+      "clue": "Visual record selected among millions for 2026’s best sports moments",
+      "article_id": "sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": true
+    },
+    "6D": {
+      "answer": "OATES",
+      "clue": "Novelist who sparked a stir over her comment on a comedian’s looks",
+      "article_id": "film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": true
+    },
+    "7A": {
+      "answer": "INTERCEPT",
+      "clue": "What the newly‑formed unit aims to do with smugglers’ small vessels",
+      "article_id": "uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    },
+    "8A": {
+      "answer": "TRAITORS",
+      "clue": "TV competition where contestants must spot the hidden saboteurs",
+      "article_id": "tv-and-radio/2026/dec/30/tv-tonight-hannah-fry-reveals-the-knotty-science-behind-the-traitors",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "INJURY",
+          "pattern": "______"
+        },
+        {
+          "word": "2D",
+          "guess": "JACKET",
+          "pattern": "J_____"
+        },
+        {
+          "word": "6D",
+          "guess": "OATES",
+          "pattern": "_____"
+        },
+        {
+          "word": "5A",
+          "guess": "PHOTO",
+          "pattern": "____O"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAITORS",
+          "pattern": "_______S"
+        },
+        {
+          "word": "7A",
+          "guess": "INTERCEPT",
+          "pattern": "________T"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "___T_R"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "pattern": "R__O"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "OATES",
+          "pattern": "_____"
+        },
+        {
+          "word": "2D",
+          "guess": "JACKET",
+          "pattern": "______"
+        },
+        {
+          "word": "3D",
+          "guess": "REGO",
+          "pattern": "____"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAITORS",
+          "pattern": "_______S"
+        },
+        {
+          "word": "1A",
+          "guess": "INJURY",
+          "pattern": "____R_"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "_____R"
+        },
+        {
+          "word": "5A",
+          "guess": "PHOTO",
+          "pattern": "__O_O"
+        },
+        {
+          "word": "7A",
+          "guess": "INTERCEPT",
+          "pattern": "________T"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "TRAITORS",
+          "pattern": "________"
+        },
+        {
+          "word": "6D",
+          "guess": "OATES",
+          "pattern": "____S"
+        },
+        {
+          "word": "1A",
+          "guess": "INJURY",
+          "pattern": "______"
+        },
+        {
+          "word": "2D",
+          "guess": "JACKET",
+          "pattern": "J_____"
+        },
+        {
+          "word": "5A",
+          "guess": "PHOTO",
+          "pattern": "____O"
+        },
+        {
+          "word": "4D",
+          "guess": "HUNTER",
+          "pattern": "_____R"
+        },
+        {
+          "word": "3D",
+          "guess": "RIKO",
+          "pattern": "R__O"
+        },
+        {
+          "word": "7A",
+          "guess": "INTERCEPT",
+          "pattern": "__T_____T"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "expected_solves": {
+    "sports_fan": 4.0,
+    "entertainment_fan": 4.0,
+    "current_affairs_fan": 4.0
+  },
+  "forecast_error": 0.25
+}

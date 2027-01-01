@@ -1,0 +1,234 @@
+{
+  "playbook": "2ec54e22aa5a",
+  "ideas": {
+    "1A": {
+      "answer": "CAULDRON",
+      "clue": "How reporters described the blistering MCG atmosphere",
+      "article_id": "sport/2026/dec/29/play-allowed-to-continue-despite-temperatures-soaring-above-40c-at-mcg",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": false
+    },
+    "1D": {
+      "answer": "COUP",
+      "clue": "Brief term for the 1981 military attempt that rattled Spain’s fledgling democracy",
+      "article_id": "music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": true
+    },
+    "2D": {
+      "answer": "FINLAND",
+      "clue": "Northern European nation whose airspace briefly hosted a Russian missile",
+      "article_id": "world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": true
+    },
+    "3D": {
+      "answer": "FOFANA",
+      "clue": "Chelsea defender who faced a fan backlash after a YouTube interview",
+      "article_id": "football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "4A": {
+      "answer": "PRICE",
+      "clue": "Surname of the pioneering soprano who turned 100 this year",
+      "article_id": "music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    },
+    "5A": {
+      "answer": "CUBA",
+      "clue": "Island nation targeted in the latest U.S. air raids",
+      "article_id": "world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": true
+    },
+    "5D": {
+      "answer": "CERF",
+      "clue": "Surname of the author whose debut novel tackles a macabre surrogacy scheme",
+      "article_id": "books/2026/dec/29/compensation-by-augustine-cerf-review-a-savagely-funny-debut-about-surrogacy",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "6A": {
+      "answer": "VAPE",
+      "clue": "Disposable device whose ruined cell sparked a toxic fire",
+      "article_id": "environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true,
+      "guessable": true
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CUBA",
+          "pattern": "____"
+        },
+        {
+          "word": "4A",
+          "guess": "PRICE",
+          "pattern": "_____"
+        },
+        {
+          "word": "3D",
+          "guess": "FOFANA",
+          "pattern": "___A__"
+        },
+        {
+          "word": "2D",
+          "guess": "FINLAND",
+          "pattern": "_I_____"
+        },
+        {
+          "word": "5D",
+          "guess": "CERF",
+          "pattern": "C___"
+        },
+        {
+          "word": "6A",
+          "guess": "VAPE",
+          "pattern": "_A_E"
+        },
+        {
+          "word": "1A",
+          "guess": "CAULDRON",
+          "pattern": "________"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "C__P"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CUBA",
+          "pattern": "____"
+        },
+        {
+          "word": "4A",
+          "guess": "PRICE",
+          "pattern": "_____"
+        },
+        {
+          "word": "3D",
+          "guess": "FOFANA",
+          "pattern": "___A__"
+        },
+        {
+          "word": "1D",
+          "guess": "COUP",
+          "pattern": "___P"
+        },
+        {
+          "word": "2D",
+          "guess": "FINLAND",
+          "pattern": "_I_____"
+        },
+        {
+          "word": "5D",
+          "guess": "CERF",
+          "pattern": "C___"
+        },
+        {
+          "word": "6A",
+          "guess": "VAPE",
+          "pattern": "_A_E"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "C_______"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CUBA",
+          "pattern": "____"
+        },
+        {
+          "word": "2D",
+          "guess": "FINLAND",
+          "pattern": "_______"
+        },
+        {
+          "word": "3D",
+          "guess": "FOFANA",
+          "pattern": "___A__"
+        },
+        {
+          "word": "4A",
+          "guess": "PRICE",
+          "pattern": "__I__"
+        },
+        {
+          "word": "5D",
+          "guess": "CERF",
+          "pattern": "C___"
+        },
+        {
+          "word": "6A",
+          "guess": "VAPE",
+          "pattern": "_A_E"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "________"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "___P"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "expected_solves": {
+    "sports_fan": 5.66,
+    "entertainment_fan": 5.55,
+    "current_affairs_fan": 5.77
+  },
+  "forecast_error": 0.106
+}

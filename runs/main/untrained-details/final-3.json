@@ -1,0 +1,234 @@
+{
+  "playbook": "34cd947f5974",
+  "ideas": {
+    "1A": {
+      "answer": "FARAGE",
+      "clue": "Brexit firebrand whose party wants a BBC paywall",
+      "article_id": "politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    },
+    "2D": {
+      "answer": "ALMA",
+      "clue": "Woman who drives at night while tending chickens and maples",
+      "article_id": "books/2026/dec/31/the-shame-by-makenna-goodman-review-a-profound-portrait-of-a-womans-inner-life",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "3D": {
+      "answer": "EINSTEIN",
+      "clue": "Physicist named in the title of a minimalist opera",
+      "article_id": "music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": true
+    },
+    "4A": {
+      "answer": "MCDONALD",
+      "clue": "Coach who said the spinner is ‘in the plans’ for India",
+      "article_id": "sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+      "topic": "sports",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "5D": {
+      "answer": "DOWMAN",
+      "clue": "Arsenal teen who signed a professional deal through 2029",
+      "article_id": "football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "6D": {
+      "answer": "DAVILA",
+      "clue": "Judge Edward who denied the tech firms’ injunction",
+      "article_id": "technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false,
+      "guessable": false
+    },
+    "7A": {
+      "answer": "BALI",
+      "clue": "Indonesian island where ICC media‑rights talks were held",
+      "article_id": "sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
+      "topic": "sports",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false,
+      "guessable": true
+    },
+    "8A": {
+      "answer": "NUSA",
+      "clue": "Norwegian forward whose €100 million price tag stalls Arsenal’s plans",
+      "article_id": "football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false,
+      "guessable": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "MCDONALD",
+          "pattern": "________"
+        },
+        {
+          "word": "8A",
+          "guess": "NUSA",
+          "pattern": "____"
+        },
+        {
+          "word": "5D",
+          "guess": "DOWMAN",
+          "pattern": "D_____"
+        },
+        {
+          "word": "7A",
+          "guess": "BALI",
+          "pattern": "_A__"
+        },
+        {
+          "word": "1A",
+          "guess": "FARAGE",
+          "pattern": "______"
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "pattern": "D____A"
+        },
+        {
+          "word": "3D",
+          "guess": "EINSTEIN",
+          "pattern": "E_N___IN"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "pattern": "A_M_"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "DOWMAN",
+          "pattern": "______"
+        },
+        {
+          "word": "2D",
+          "guess": "ALMA",
+          "pattern": "____"
+        },
+        {
+          "word": "4A",
+          "guess": "MCDONALD",
+          "pattern": "M_D_____"
+        },
+        {
+          "word": "1A",
+          "guess": "FARAGE",
+          "pattern": "_A____"
+        },
+        {
+          "word": "3D",
+          "guess": "EINSTEIN",
+          "pattern": "E_N_____"
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "pattern": "N___"
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "pattern": "D_____"
+        },
+        {
+          "word": "7A",
+          "guess": "BALI",
+          "pattern": "_A_I"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "DOWMAN",
+          "pattern": "______"
+        },
+        {
+          "word": "1A",
+          "guess": "FARAGE",
+          "pattern": "______"
+        },
+        {
+          "word": "6D",
+          "guess": "DAVILA",
+          "pattern": "______"
+        },
+        {
+          "word": "4A",
+          "guess": "MCDONALD",
+          "pattern": "__D____D"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "pattern": "_A__"
+        },
+        {
+          "word": "3D",
+          "guess": "EINSTEIN",
+          "pattern": "E_N_____"
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "pattern": "N__A"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "pattern": "A_M_"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  "expected_solves": {
+    "sports_fan": 4.0,
+    "entertainment_fan": 4.0,
+    "current_affairs_fan": 4.0
+  },
+  "forecast_error": 0.25
+}

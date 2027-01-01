@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "FARAGE###",
+    "#L###I###",
+    "#MCDONALD",
+    "#A#O#S##A",
+    "###W#T##V",
+    "###M#E##I",
+    "##BALI##L",
+    "###N#NUSA",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "FARAGE",
+      "clue": "Brexit firebrand whose party wants a BBC paywall",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK challenged over BBC paywall plans",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "ALMA",
+      "clue": "Woman who drives at night while tending chickens and maples",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Shame by Makenna Goodman review – a profound portrait of a woman’s inner life",
+        "url": "https://www.theguardian.com/books/2026/dec/31/the-shame-by-makenna-goodman-review-a-profound-portrait-of-a-womans-inner-life",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "EINSTEIN",
+      "clue": "Physicist named in the title of a minimalist opera",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
+        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "MCDONALD",
+      "clue": "Coach who said the spinner is ‘in the plans’ for India",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "DOWMAN",
+      "clue": "Arsenal teen who signed a professional deal through 2029",
+      "topic": "sports",
+      "source": {
+        "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
+        "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "DAVILA",
+      "clue": "Judge Edward who denied the tech firms’ injunction",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "BALI",
+      "clue": "Indonesian island where ICC media‑rights talks were held",
+      "topic": "sports",
+      "source": {
+        "title": "English cricket warned to expect major finance hit after slump in Indian media rights",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "NUSA",
+      "clue": "Norwegian forward whose €100 million price tag stalls Arsenal’s plans",
+      "topic": "sports",
+      "source": {
+        "title": "January transfer window 2027: what every Premier League club wants",
+        "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "MCDONALD"
+        },
+        {
+          "word": "8A",
+          "guess": "NUSA"
+        },
+        {
+          "word": "5D",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "7A",
+          "guess": "BALI"
+        },
+        {
+          "word": "1A",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "EINSTEIN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "2D",
+          "guess": "ALMA"
+        },
+        {
+          "word": "4A",
+          "guess": "MCDONALD"
+        },
+        {
+          "word": "1A",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "3D",
+          "guess": "EINSTEIN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "BALI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "1A",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "6D",
+          "guess": "DAVILA"
+        },
+        {
+          "word": "4A",
+          "guess": "MCDONALD"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "EINSTEIN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "R########",
+    "A#####T##",
+    "D#K##FRY#",
+    "U#Y###E##",
+    "CHILDREN#",
+    "A#V##O###",
+    "N####GOAL",
+    "U####E###",
+    "#WIGAN###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "RADUCANU",
+      "clue": "British tennis star hoping her body feels ready for the United Cup",
+      "topic": "sports",
+      "source": {
+        "title": "Emma Raducanu confident in body before latest comeback at United Cup",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "TREE",
+      "clue": "Living monument that outlasts the people who planted it",
+      "topic": "other",
+      "source": {
+        "title": "Country diary: Our midwinter trees are inching into the light once more",
+        "url": "https://www.theguardian.com/environment/2026/dec/30/country-diary-our-midwinter-trees-are-inching-into-the-light-once-more",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "KYIV",
+      "clue": "Capital where sirens wailed just after midnight on New Year’s eve",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine war briefing: Russian airstrikes hit Kyiv ahead of New Year ceasefire",
+        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "FRY",
+      "clue": "BBC mathematician who dissected the psychology of a reality game",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Hannah Fry reveals the knotty science behind The Traitors",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/tv-tonight-hannah-fry-reveals-the-knotty-science-behind-the-traitors",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "CHILDREN",
+      "clue": "Group that may soon be outnumbered by seniors in the UK",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK population could shrink in 2027 for first time in more than 40 years, says thinktank",
+        "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "ROGEN",
+      "clue": "Comedian whose looks sparked a novelist’s controversial comment",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "GOAL",
+      "clue": "Scoring moment that turned a deficit into a lead at half‑time",
+      "topic": "sports",
+      "source": {
+        "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+        "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "WIGAN",
+      "clue": "Northern town where the famed all‑nighters were held",
+      "topic": "entertainment",
+      "source": {
+        "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
+        "url": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "RADUCANU"
+        },
+        {
+          "word": "3D",
+          "guess": "KYIV"
+        },
+        {
+          "word": "4A",
+          "guess": "HAN"
+        },
+        {
+          "word": "5A",
+          "guess": "CHILDREN"
+        },
+        {
+          "word": "8A",
+          "guess": "WIGAN"
+        },
+        {
+          "word": "6D",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "2D",
+          "guess": "TREE"
+        },
+        {
+          "word": "7A",
+          "guess": "GOAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "WIGAN"
+        },
+        {
+          "word": "6D",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "4A",
+          "guess": "FRY"
+        },
+        {
+          "word": "1D",
+          "guess": "RADUCANU"
+        },
+        {
+          "word": "5A",
+          "guess": "CHILDREN"
+        },
+        {
+          "word": "3D",
+          "guess": "KYIV"
+        },
+        {
+          "word": "7A",
+          "guess": "GOAL"
+        },
+        {
+          "word": "2D",
+          "guess": "TREE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "HAN"
+        },
+        {
+          "word": "3D",
+          "guess": "KYIV"
+        },
+        {
+          "word": "1D",
+          "guess": "RADUCANU"
+        },
+        {
+          "word": "5A",
+          "guess": "CHILDREN"
+        },
+        {
+          "word": "8A",
+          "guess": "WIGAN"
+        },
+        {
+          "word": "6D",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "2D",
+          "guess": "TREE"
+        },
+        {
+          "word": "7A",
+          "guess": "GOAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

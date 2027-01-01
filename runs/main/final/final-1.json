@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#CAULDRON",
+    "#O#######",
+    "#U#F####F",
+    "#PRICE##O",
+    "###N####F",
+    "###L#CUBA",
+    "##VAPE##N",
+    "###N#R##A",
+    "###D#F###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "CAULDRON",
+      "clue": "How reporters described the blistering MCG atmosphere",
+      "topic": "sports",
+      "source": {
+        "title": "Play allowed to continue despite temperatures soaring above 40C at MCG",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/play-allowed-to-continue-despite-temperatures-soaring-above-40c-at-mcg",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "COUP",
+      "clue": "Brief term for the 1981 military attempt that rattled Spain’s fledgling democracy",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of Spain’s post-Franco underground",
+        "url": "https://www.theguardian.com/music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "FINLAND",
+      "clue": "Northern European nation whose airspace briefly hosted a Russian missile",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine war briefing: Putin admits Russian missile entered Finland in ‘unintentional incident’",
+        "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "FOFANA",
+      "clue": "Chelsea defender who faced a fan backlash after a YouTube interview",
+      "topic": "sports",
+      "source": {
+        "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+        "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "PRICE",
+      "clue": "Surname of the pioneering soprano who turned 100 this year",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "CUBA",
+      "clue": "Island nation targeted in the latest U.S. air raids",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "CERF",
+      "clue": "Surname of the author whose debut novel tackles a macabre surrogacy scheme",
+      "topic": "entertainment",
+      "source": {
+        "title": "Compensation by Augustine Cerf review – a savagely funny debut about surrogacy",
+        "url": "https://www.theguardian.com/books/2026/dec/29/compensation-by-augustine-cerf-review-a-savagely-funny-debut-about-surrogacy",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "VAPE",
+      "clue": "Disposable device whose ruined cell sparked a toxic fire",
+      "topic": "other",
+      "source": {
+        "title": "How our throwaway society is creating a ‘mounting wave’ of toxic battery waste",
+        "url": "https://www.theguardian.com/environment/2026/dec/29/throwaway-society-mounting-wave-toxic-battery-waste",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "4A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "3D",
+          "guess": "FOFANA"
+        },
+        {
+          "word": "2D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "5D",
+          "guess": "CERF"
+        },
+        {
+          "word": "6A",
+          "guess": "VAPE"
+        },
+        {
+          "word": "1A",
+          "guess": "CAULDRON"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "4A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "3D",
+          "guess": "FOFANA"
+        },
+        {
+          "word": "1D",
+          "guess": "COUP"
+        },
+        {
+          "word": "2D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "5D",
+          "guess": "CERF"
+        },
+        {
+          "word": "6A",
+          "guess": "VAPE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "2D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "3D",
+          "guess": "FOFANA"
+        },
+        {
+          "word": "4A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "5D",
+          "guess": "CERF"
+        },
+        {
+          "word": "6A",
+          "guess": "VAPE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

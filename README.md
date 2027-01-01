@@ -38,6 +38,10 @@ If a free daily quota runs out, run the same command again after it resets. Fini
 
 The creator learns only from finished plays. It never test-plays a puzzle before publishing it.
 
+## Result
+On three unseen days the untrained creator put 7 of 9 scores on target and the trained one 2 of 9, so training did not improve the puzzles.
+`ONE_PAGE.md` explains why.
+
 ## Where to look
 `runs/main/improvement_log.md`, `runs/main/final/`, `runs/main/comparison.json` (trained against untrained on the same days),
 `runs/main/playbooks/` (the creator after every round),
