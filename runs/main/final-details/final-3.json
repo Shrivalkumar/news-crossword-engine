@@ -1,0 +1,221 @@
+{
+  "playbook": "d2ada05f249c",
+  "ideas": {
+    "1A": {
+      "answer": "SUNSET",
+      "clue": "Boulevard where the alleged assault occurred just after midnight",
+      "article_id": "culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "1D": {
+      "answer": "SIMAKAN",
+      "clue": "Al‑Nassr defender rumored to be on United’s defensive shopping list",
+      "article_id": "football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "topic": "sports",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "2D": {
+      "answer": "ENERGY",
+      "clue": "Sector that saw a record surge in debt‑help calls in 2026",
+      "article_id": "money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": true
+    },
+    "3D": {
+      "answer": "PERKINS",
+      "clue": "MP who cautioned about economic risks of mishandled hyperscale datacentres",
+      "article_id": "uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "4A": {
+      "answer": "SCREEN",
+      "clue": "Flat surface where pupils attend double‑speed AI‑driven lessons",
+      "article_id": "education/2027/jan/01/us-alpha-school-group-ai-london",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "4D": {
+      "answer": "STORM",
+      "clue": "Weather system threatening life‑threatening floods across Los Angeles to San Diego",
+      "article_id": "us-news/2026/dec/31/southern-california-storm-new-year",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": true
+    },
+    "5D": {
+      "answer": "PATER",
+      "clue": "Northampton’s 19‑year‑old full‑back topping the try‑scoring chart",
+      "article_id": "sport/2027/jan/01/2027-watchlist-talents-breakthrough-year-rugby-union-james-pater-james-mcnabney-england-ireland",
+      "topic": "sports",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "6A": {
+      "answer": "PITT",
+      "clue": "Emergency‑room drama hailed as a lifeline for TV",
+      "article_id": "tv-and-radio/2027/jan/01/the-52-must-see-tv-shows-for-2027",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "PATER",
+          "pattern": "_____"
+        },
+        {
+          "word": "1D",
+          "guess": "SIMAKAN",
+          "pattern": "_______"
+        },
+        {
+          "word": "2D",
+          "guess": "ENERGY",
+          "pattern": "______"
+        },
+        {
+          "word": "4D",
+          "guess": "STORM",
+          "pattern": "_____"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "pattern": "___T"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "pattern": "_______"
+        },
+        {
+          "word": "4A",
+          "guess": "",
+          "pattern": "S_R___"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SUNSET",
+          "pattern": "______"
+        },
+        {
+          "word": "6A",
+          "guess": "PITT",
+          "pattern": "____"
+        },
+        {
+          "word": "4D",
+          "guess": "STORM",
+          "pattern": "_____"
+        },
+        {
+          "word": "2D",
+          "guess": "ENERGY",
+          "pattern": "E_____"
+        },
+        {
+          "word": "4A",
+          "guess": "SCREEN",
+          "pattern": "S_R___"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "pattern": "_E__I__"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "S______"
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "pattern": "__T__"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PERKINS",
+          "pattern": "_______"
+        },
+        {
+          "word": "2D",
+          "guess": "ENERGY",
+          "pattern": "______"
+        },
+        {
+          "word": "4D",
+          "guess": "STORM",
+          "pattern": "_____"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "pattern": "_I__"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "____E_"
+        },
+        {
+          "word": "4A",
+          "guess": "SCREEN",
+          "pattern": "S_R_E_"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "_______"
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "pattern": "_____"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  "expected_solves": {
+    "sports_fan": 5.73,
+    "entertainment_fan": 5.73,
+    "current_affairs_fan": 5.68
+  },
+  "forecast_error": 0.167
+}

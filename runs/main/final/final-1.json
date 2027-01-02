@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-20",
+  "grid": [
+    "####LUNDH",
+    "###R##D##",
+    "REDOCTANE",
+    "###B####V",
+    "#DEEPFAKE",
+    "###R####R",
+    "##STEWART",
+    "###S####O",
+    "####BUSAN"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "LUNDH",
+      "clue": "Swedish journalist honoured despite missing the voting panel",
+      "topic": "sports",
+      "source": {
+        "title": "How the Guardian ranked the 100 best male footballers in the world 2026",
+        "url": "https://www.theguardian.com/football/2026/dec/20/100-best-male-footballers-in-the-world-2026-methodology-panel",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "NDA",
+      "clue": "Quango publishing the cost forecast for Sellafield",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+        "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "ROBERTS",
+      "clue": "Olympic climber likens his training warehouse to a secret academy",
+      "topic": "sports",
+      "source": {
+        "title": "Olympics hero Toby Roberts on his year of hell: ‘I questioned if I would ever climb again’",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/olympics-hero-toby-roberts-interview-climbing",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "REDOCTANE",
+      "clue": "Original publisher aiming to resurrect plastic‑instrument rhythm games",
+      "topic": "entertainment",
+      "source": {
+        "title": "Stage Tour review – Guitar Hero revival hits a bum note",
+        "url": "https://www.theguardian.com/games/2026/dec/20/stage-tour-rhythm-game-redoctane-review",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "EVERTON",
+      "clue": "Premier League club stuck in a six‑match winless run",
+      "topic": "sports",
+      "source": {
+        "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "DEEPFAKE",
+      "clue": "AI‑generated video that pretends to be real",
+      "topic": "other",
+      "source": {
+        "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
+        "url": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "STEWART",
+      "clue": "Actor whose character hears bells and earns wings",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Everyone wants to believe in angels’: the making of It’s a Wonderful Life at 80",
+        "url": "https://www.theguardian.com/film/2026/dec/20/its-a-wonderful-life-making-at-80",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "BUSAN",
+      "clue": "Port city where a club’s dance ban sparked protests",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Let’s dance! Calls grow for South Korea to shake up small-club dancing ban",
+        "url": "https://www.theguardian.com/world/2026/dec/20/lets-dance-calls-grow-for-south-korea-to-shake-up-small-club-dancing-ban",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "ROBERTS"
+        },
+        {
+          "word": "5D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "6A",
+          "guess": "DEEPFAKE"
+        },
+        {
+          "word": "7A",
+          "guess": "STEWART"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "PUSAN"
+        },
+        {
+          "word": "2D",
+          "guess": "NDA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "REDOCTANE"
+        },
+        {
+          "word": "7A",
+          "guess": "STEWART"
+        },
+        {
+          "word": "8A",
+          "guess": "SEOUL"
+        },
+        {
+          "word": "3D",
+          "guess": "ROBERTS"
+        },
+        {
+          "word": "5D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "DEEPFAKE"
+        },
+        {
+          "word": "2D",
+          "guess": "NDA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NDA"
+        },
+        {
+          "word": "8A",
+          "guess": "BUSAN"
+        },
+        {
+          "word": "3D",
+          "guess": "ROBERTS"
+        },
+        {
+          "word": "7A",
+          "guess": "STEWART"
+        },
+        {
+          "word": "5D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "DEEPFAKE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

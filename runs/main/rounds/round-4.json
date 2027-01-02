@@ -1,0 +1,514 @@
+{
+  "round": 4,
+  "puzzle": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-18",
+    "grid": [
+      "PARLBY##L",
+      "###E####O",
+      "#S#GIBSON",
+      "#I#U#R##D",
+      "#L#I#O##O",
+      "FITZROY#N",
+      "#C#A#K###",
+      "#A#M#####",
+      "##COLES##"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "PARLBY",
+        "clue": "Secretary‑manager who turned a church team into Manchester City",
+        "topic": "sports",
+        "source": {
+          "title": "Look back in wonder – but Manchester City museum leaves out certain recent history",
+          "url": "https://www.theguardian.com/football/2026/dec/18/looking-back-in-wonder-manchester-city-museum-comes-with-strings-attached",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "LEGUIZAMO",
+        "clue": "Actor who voices a radio therapist in a hit video game",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘I’ll be who I am and I’ll take the consequences’: John Leguizamo on The Odyssey, the Oscars and boycotting You Can See Everything",
+          "url": "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "LONDON",
+        "clue": "Capital city where the Hasanah Centre attack occurred",
+        "topic": "other",
+        "source": {
+          "title": "‘It makes us worried about the future’: the growing fears of Britain’s Muslim communities",
+          "url": "https://www.theguardian.com/news/2026/dec/18/worried-about-future-inside-growing-security-fears-britain-muslim-communities",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 2,
+        "answer": "SILICA",
+        "clue": "Fine mineral whose dust causes a deadly occupational lung disease",
+        "topic": "current_affairs",
+        "source": {
+          "title": "California passes historic ban on some artificial stone products amid lung disease crisis",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 3,
+        "col": 4,
+        "answer": "GIBSON",
+        "clue": "Actor reprising a younger, rough‑around‑the‑edges Bond in a sequel",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘We found an amazing Bond’: a sequel to 007 First Light is in development",
+          "url": "https://www.theguardian.com/games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 3,
+        "col": 6,
+        "answer": "BROOK",
+        "clue": "England all‑rounder blocked from a multimillion‑dollar PSL deal",
+        "topic": "sports",
+        "source": {
+          "title": "ECB criticised over block on Harry Brook’s Pakistan Super League move",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/players-body-ecb-pakistan-super-league-harry-brook-affair-cricket",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "FITZROY",
+        "clue": "Island off Queensland where a rare crocodile bite was reported",
+        "topic": "other",
+        "source": {
+          "title": "Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
+          "published_date": "2026-12-18"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 3,
+        "answer": "COLES",
+        "clue": "Supermarket chain urging shoppers to complete Christmas lists early",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+          "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+          "published_date": "2026-12-18"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "6D",
+            "guess": "BROOK"
+          },
+          {
+            "word": "8A",
+            "guess": "COLES"
+          },
+          {
+            "word": "7A",
+            "guess": "FITZROY"
+          },
+          {
+            "word": "1A",
+            "guess": "PARLBY"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": "ORBACH"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5A",
+            "guess": "GIBSON"
+          },
+          {
+            "word": "8A",
+            "guess": "COLES"
+          },
+          {
+            "word": "2D",
+            "guess": "LEGUIZAMO"
+          },
+          {
+            "word": "6D",
+            "guess": "BROOK"
+          },
+          {
+            "word": "7A",
+            "guess": "FITZROY"
+          },
+          {
+            "word": "4D",
+            "guess": "SILICA"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "8A",
+            "guess": "COLES"
+          },
+          {
+            "word": "4D",
+            "guess": "SILICA"
+          },
+          {
+            "word": "6D",
+            "guess": "BROOK"
+          },
+          {
+            "word": "7A",
+            "guess": "FITZROY"
+          },
+          {
+            "word": "5A",
+            "guess": "ORBAAN"
+          },
+          {
+            "word": "1A",
+            "guess": "MERTON"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ]
+  },
+  "ideas": {
+    "1A": {
+      "answer": "PARLBY",
+      "clue": "Secretary‑manager who turned a church team into Manchester City",
+      "article_id": "football/2026/dec/18/looking-back-in-wonder-manchester-city-museum-comes-with-strings-attached",
+      "topic": "sports",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "2D": {
+      "answer": "LEGUIZAMO",
+      "clue": "Actor who voices a radio therapist in a hit video game",
+      "article_id": "film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "3D": {
+      "answer": "LONDON",
+      "clue": "Capital city where the Hasanah Centre attack occurred",
+      "article_id": "news/2026/dec/18/worried-about-future-inside-growing-security-fears-britain-muslim-communities",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "4D": {
+      "answer": "SILICA",
+      "clue": "Fine mineral whose dust causes a deadly occupational lung disease",
+      "article_id": "us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "5A": {
+      "answer": "GIBSON",
+      "clue": "Actor reprising a younger, rough‑around‑the‑edges Bond in a sequel",
+      "article_id": "games/2026/dec/18/we-found-an-amazing-bond-a-sequel-to-007-first-light-is-in-development",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "6D": {
+      "answer": "BROOK",
+      "clue": "England all‑rounder blocked from a multimillion‑dollar PSL deal",
+      "article_id": "sport/2026/dec/18/players-body-ecb-pakistan-super-league-harry-brook-affair-cricket",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "7A": {
+      "answer": "FITZROY",
+      "clue": "Island off Queensland where a rare crocodile bite was reported",
+      "article_id": "environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
+      "topic": "other",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "8A": {
+      "answer": "COLES",
+      "clue": "Supermarket chain urging shoppers to complete Christmas lists early",
+      "article_id": "business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "BROOK",
+          "pattern": "_____"
+        },
+        {
+          "word": "8A",
+          "guess": "COLES",
+          "pattern": "_____"
+        },
+        {
+          "word": "7A",
+          "guess": "FITZROY",
+          "pattern": "_____O_"
+        },
+        {
+          "word": "1A",
+          "guess": "PARLBY",
+          "pattern": "______"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "___I__"
+        },
+        {
+          "word": "5A",
+          "guess": "ORBACH",
+          "pattern": "__B___"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "pattern": "______"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GIBSON",
+          "pattern": "______"
+        },
+        {
+          "word": "8A",
+          "guess": "COLES",
+          "pattern": "_____"
+        },
+        {
+          "word": "2D",
+          "guess": "LEGUIZAMO",
+          "pattern": "__G_____O"
+        },
+        {
+          "word": "6D",
+          "guess": "BROOK",
+          "pattern": "B____"
+        },
+        {
+          "word": "7A",
+          "guess": "FITZROY",
+          "pattern": "___Z_O_"
+        },
+        {
+          "word": "4D",
+          "guess": "SILICA",
+          "pattern": "___I__"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "pattern": "__N___"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "___L__"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "COLES",
+          "pattern": "_____"
+        },
+        {
+          "word": "4D",
+          "guess": "SILICA",
+          "pattern": "______"
+        },
+        {
+          "word": "6D",
+          "guess": "BROOK",
+          "pattern": "_____"
+        },
+        {
+          "word": "7A",
+          "guess": "FITZROY",
+          "pattern": "_I___O_"
+        },
+        {
+          "word": "5A",
+          "guess": "ORBAAN",
+          "pattern": "__B___"
+        },
+        {
+          "word": "1A",
+          "guess": "MERTON",
+          "pattern": "______"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "pattern": "______"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "pattern": "_____Z__O"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 6.21,
+      "entertainment_fan": 6.21,
+      "current_affairs_fan": 6.21
+    },
+    "forecast_error": 0.201,
+    "distance_from_target": 0.67,
+    "last_change": "kept (distance 1.33 -> 0.67)",
+    "weight_changes": {
+      "bias": [
+        0.4906,
+        0.3483
+      ],
+      "home_topic": [
+        1.8963,
+        2.0529
+      ],
+      "in_headline": [
+        1.0349,
+        1.1669
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "When an oblique clue yields all blanks, add a small explicit hint (e.g., a parenthetical definition) to guide solvers.",
+      "oblique_share": -1.0,
+      "evidence": "All three personas left 3D LONDON blank despite other clues being solved, indicating the oblique clue was too vague.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "3D",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "3D",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "3D",
+          "result": "missed"
+        }
+      ],
+      "prediction": "In the next puzzle, the previously missed oblique word will be solved by most solvers, keeping overall solves in the 5‑6 range."
+    },
+    "playbook_version": 4,
+    "lessons": [
+      "When most solvers crack >6 words, make clues less specific or add mild misdirection to increase difficulty.",
+      "When an oblique clue yields all blanks, add a small explicit hint (e.g., a parenthetical definition) to guide solvers."
+    ],
+    "oblique_share": 0.5
+  }
+}

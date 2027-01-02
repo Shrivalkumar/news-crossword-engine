@@ -1,0 +1,226 @@
+{
+  "playbook": "d2ada05f249c",
+  "ideas": {
+    "1A": {
+      "answer": "LUNDH",
+      "clue": "Swedish journalist honoured despite missing the voting panel",
+      "article_id": "football/2026/dec/20/100-best-male-footballers-in-the-world-2026-methodology-panel",
+      "topic": "sports",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "2D": {
+      "answer": "NDA",
+      "clue": "Quango publishing the cost forecast for Sellafield",
+      "article_id": "business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "3D": {
+      "answer": "ROBERTS",
+      "clue": "Olympic climber likens his training warehouse to a secret academy",
+      "article_id": "sport/2026/dec/20/olympics-hero-toby-roberts-interview-climbing",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "4A": {
+      "answer": "REDOCTANE",
+      "clue": "Original publisher aiming to resurrect plastic‑instrument rhythm games",
+      "article_id": "games/2026/dec/20/stage-tour-rhythm-game-redoctane-review",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "5D": {
+      "answer": "EVERTON",
+      "clue": "Premier League club stuck in a six‑match winless run",
+      "article_id": "football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "6A": {
+      "answer": "DEEPFAKE",
+      "clue": "AI‑generated video that pretends to be real",
+      "article_id": "society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "7A": {
+      "answer": "STEWART",
+      "clue": "Actor whose character hears bells and earns wings",
+      "article_id": "film/2026/dec/20/its-a-wonderful-life-making-at-80",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "8A": {
+      "answer": "BUSAN",
+      "clue": "Port city where a club’s dance ban sparked protests",
+      "article_id": "world/2026/dec/20/lets-dance-calls-grow-for-south-korea-to-shake-up-small-club-dancing-ban",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "_____"
+        },
+        {
+          "word": "3D",
+          "guess": "ROBERTS",
+          "pattern": "_______"
+        },
+        {
+          "word": "5D",
+          "guess": "EVERTON",
+          "pattern": "_______"
+        },
+        {
+          "word": "6A",
+          "guess": "DEEPFAKE",
+          "pattern": "__E____E"
+        },
+        {
+          "word": "7A",
+          "guess": "STEWART",
+          "pattern": "_T____T"
+        },
+        {
+          "word": "4A",
+          "guess": "",
+          "pattern": "___O____E"
+        },
+        {
+          "word": "8A",
+          "guess": "PUSAN",
+          "pattern": "____N"
+        },
+        {
+          "word": "2D",
+          "guess": "NDA",
+          "pattern": "___"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "REDOCTANE",
+          "pattern": "_________"
+        },
+        {
+          "word": "7A",
+          "guess": "STEWART",
+          "pattern": "_______"
+        },
+        {
+          "word": "8A",
+          "guess": "SEOUL",
+          "pattern": "_____"
+        },
+        {
+          "word": "3D",
+          "guess": "ROBERTS",
+          "pattern": "_O___T_"
+        },
+        {
+          "word": "5D",
+          "guess": "EVERTON",
+          "pattern": "E___T__"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "_____"
+        },
+        {
+          "word": "6A",
+          "guess": "DEEPFAKE",
+          "pattern": "__E____E"
+        },
+        {
+          "word": "2D",
+          "guess": "NDA",
+          "pattern": "__A"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NDA",
+          "pattern": "___"
+        },
+        {
+          "word": "8A",
+          "guess": "BUSAN",
+          "pattern": "_____"
+        },
+        {
+          "word": "3D",
+          "guess": "ROBERTS",
+          "pattern": "_______"
+        },
+        {
+          "word": "7A",
+          "guess": "STEWART",
+          "pattern": "_T_____"
+        },
+        {
+          "word": "5D",
+          "guess": "EVERTON",
+          "pattern": "____T_N"
+        },
+        {
+          "word": "4A",
+          "guess": "",
+          "pattern": "___O__A_E"
+        },
+        {
+          "word": "6A",
+          "guess": "DEEPFAKE",
+          "pattern": "__E____E"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "__N__"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "expected_solves": {
+    "sports_fan": 5.68,
+    "entertainment_fan": 5.73,
+    "current_affairs_fan": 5.73
+  },
+  "forecast_error": 0.177
+}

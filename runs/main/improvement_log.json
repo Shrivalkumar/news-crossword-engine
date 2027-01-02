@@ -1,0 +1,429 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-15",
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 7
+    },
+    "expected_solves": {
+      "sports_fan": 5.6,
+      "entertainment_fan": 5.6,
+      "current_affairs_fan": 5.75
+    },
+    "forecast_error": 0.152,
+    "distance_from_target": 0.33,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "home_topic": [
+        1.7418,
+        1.8286
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "When many solvers crack >6 words, tone down clue specificity to avoid overly obvious hints.",
+      "oblique_share": -1.0,
+      "evidence": "current_affairs_fan solved 7 of 8 words, indicating clues were too easy for that persona.",
+      "proof": [
+        {
+          "persona": "current_affairs_fan",
+          "word": "1A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "3A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "4D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "5A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "6A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future puzzles will see current_affairs_fan solving no more than 6 words."
+    },
+    "playbook_version": 1,
+    "lessons": [
+      "When many solvers crack >6 words, tone down clue specificity to avoid overly obvious hints."
+    ],
+    "oblique_share": 0.5
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-16",
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "expected_solves": {
+      "sports_fan": 5.77,
+      "entertainment_fan": 5.62,
+      "current_affairs_fan": 5.62
+    },
+    "forecast_error": 0.151,
+    "distance_from_target": 0.0,
+    "last_change": "kept (distance 0.33 -> 0.0)",
+    "weight_changes": {
+      "home_topic": [
+        1.8286,
+        1.9084
+      ]
+    },
+    "change": {
+      "action": "no_change",
+      "lesson_index": -1,
+      "text": "",
+      "oblique_share": -1.0,
+      "evidence": "All three personas solved exactly 6 of 8 words, within the target range.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "3A",
+          "result": "missed"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "4D",
+          "result": "missed"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "8A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "1A",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "3A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "4D",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "8A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "1A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "3A",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "4D",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "8A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "No adjustment needed; next round should maintain current clue specificity."
+    },
+    "playbook_version": 2,
+    "lessons": [
+      "When many solvers crack >6 words, tone down clue specificity to avoid overly obvious hints."
+    ],
+    "oblique_share": 0.5
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-17",
+    "words_solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "expected_solves": {
+      "sports_fan": 5.8,
+      "entertainment_fan": 5.63,
+      "current_affairs_fan": 5.63
+    },
+    "forecast_error": 0.121,
+    "distance_from_target": 1.33,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "bias": [
+        0.3588,
+        0.4906
+      ],
+      "in_headline": [
+        1.1166,
+        1.0349
+      ]
+    },
+    "change": {
+      "action": "replace_lesson",
+      "lesson_index": 0,
+      "text": "When most solvers crack >6 words, make clues less specific or add mild misdirection to increase difficulty.",
+      "oblique_share": -1.0,
+      "evidence": "All three personas solved 7 or 8 of 8 words, indicating the puzzle was too easy.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "2A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "5A",
+          "result": "missed"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "5A",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "5A",
+          "result": "missed"
+        }
+      ],
+      "prediction": "Next round will feature slightly less specific clues, resulting in each persona solving around 5‑6 words."
+    },
+    "playbook_version": 3,
+    "lessons": [
+      "When most solvers crack >6 words, make clues less specific or add mild misdirection to increase difficulty."
+    ],
+    "oblique_share": 0.5
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-18",
+    "words_solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 4
+    },
+    "expected_solves": {
+      "sports_fan": 6.21,
+      "entertainment_fan": 6.21,
+      "current_affairs_fan": 6.21
+    },
+    "forecast_error": 0.201,
+    "distance_from_target": 0.67,
+    "last_change": "kept (distance 1.33 -> 0.67)",
+    "weight_changes": {
+      "bias": [
+        0.4906,
+        0.3483
+      ],
+      "home_topic": [
+        1.8963,
+        2.0529
+      ],
+      "in_headline": [
+        1.0349,
+        1.1669
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "When an oblique clue yields all blanks, add a small explicit hint (e.g., a parenthetical definition) to guide solvers.",
+      "oblique_share": -1.0,
+      "evidence": "All three personas left 3D LONDON blank despite other clues being solved, indicating the oblique clue was too vague.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "3D",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "3D",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "3D",
+          "result": "missed"
+        }
+      ],
+      "prediction": "In the next puzzle, the previously missed oblique word will be solved by most solvers, keeping overall solves in the 5‑6 range."
+    },
+    "playbook_version": 4,
+    "lessons": [
+      "When most solvers crack >6 words, make clues less specific or add mild misdirection to increase difficulty.",
+      "When an oblique clue yields all blanks, add a small explicit hint (e.g., a parenthetical definition) to guide solvers."
+    ],
+    "oblique_share": 0.5
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-19",
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 4
+    },
+    "expected_solves": {
+      "sports_fan": 5.58,
+      "entertainment_fan": 5.58,
+      "current_affairs_fan": 5.74
+    },
+    "forecast_error": 0.183,
+    "distance_from_target": 0.33,
+    "last_change": "kept (distance 0.67 -> 0.33)",
+    "weight_changes": {
+      "bias": [
+        0.3483,
+        0.2482
+      ],
+      "home_topic": [
+        2.0529,
+        2.2141
+      ],
+      "in_headline": [
+        1.1669,
+        1.2735
+      ]
+    },
+    "change": {
+      "action": "no_change",
+      "lesson_index": -1,
+      "text": "",
+      "oblique_share": -1.0,
+      "evidence": "All personas solved between 4-5 words, within target range; no systematic issue observed.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "overall",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "overall",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "overall",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Maintain current clue style; next round should similarly yield 5‑6 solves per persona."
+    },
+    "playbook_version": 5,
+    "lessons": [
+      "When most solvers crack >6 words, make clues less specific or add mild misdirection to increase difficulty.",
+      "When an oblique clue yields all blanks, add a small explicit hint (e.g., a parenthetical definition) to guide solvers."
+    ],
+    "oblique_share": 0.5
+  }
+]

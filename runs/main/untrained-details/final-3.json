@@ -1,0 +1,226 @@
+{
+  "playbook": "96f6d07bca52",
+  "ideas": {
+    "1A": {
+      "answer": "SWIFT",
+      "clue": "Pop icon rumored to become a minority owner of the Kansas City Chiefs",
+      "article_id": "sport/2027/jan/01/bold-sports-predictions-2027",
+      "topic": "sports",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "2D": {
+      "answer": "FERRARI",
+      "clue": "Surname of Nigel Farage’s New Year’s Eve partner",
+      "article_id": "politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "3D": {
+      "answer": "STROKE",
+      "clue": "Medical event that caused the death of a Los Lobos co‑founder",
+      "article_id": "music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "4D": {
+      "answer": "GUIDES",
+      "clue": "What the AI‑driven school calls its teacher replacements",
+      "article_id": "education/2027/jan/01/us-alpha-school-group-ai-london",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "5A": {
+      "answer": "PATER",
+      "clue": "Northampton’s 19‑year‑old full‑back dubbed the Slim Reaper",
+      "article_id": "sport/2027/jan/01/2027-watchlist-talents-breakthrough-year-rugby-union-james-pater-james-mcnabney-england-ireland",
+      "topic": "sports",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "5D": {
+      "answer": "PITT",
+      "clue": "Hospital drama hailed as TV’s biggest rescue effort",
+      "article_id": "tv-and-radio/2027/jan/01/the-52-must-see-tv-shows-for-2027",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "6A": {
+      "answer": "TORNADO",
+      "clue": "Twisting wind that threatened Southern California’s New Year celebrations",
+      "article_id": "us-news/2026/dec/31/southern-california-storm-new-year",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "7A": {
+      "answer": "CITIZENS",
+      "clue": "Charity that logged a record surge in energy‑debt queries",
+      "article_id": "money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SWIFT",
+          "pattern": "_____"
+        },
+        {
+          "word": "5A",
+          "guess": "PATER",
+          "pattern": "_____"
+        },
+        {
+          "word": "2D",
+          "guess": "FERRARI",
+          "pattern": "F_R____"
+        },
+        {
+          "word": "6A",
+          "guess": "TORNADO",
+          "pattern": "____A__"
+        },
+        {
+          "word": "7A",
+          "guess": "CITIZENS",
+          "pattern": "___I____"
+        },
+        {
+          "word": "3D",
+          "guess": "STROKE",
+          "pattern": "___O_E"
+        },
+        {
+          "word": "5D",
+          "guess": "POTS",
+          "pattern": "P_T_"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "_____S"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "STROKE",
+          "pattern": "______"
+        },
+        {
+          "word": "2D",
+          "guess": "FERRARI",
+          "pattern": "_______"
+        },
+        {
+          "word": "5D",
+          "guess": "PIIT",
+          "pattern": "____"
+        },
+        {
+          "word": "7A",
+          "guess": "CITIZENS",
+          "pattern": "___I_E__"
+        },
+        {
+          "word": "6A",
+          "guess": "TORNADO",
+          "pattern": "____A_O"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "___F_"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "_____S"
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "pattern": "____R"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "TORNADO",
+          "pattern": "_______"
+        },
+        {
+          "word": "7A",
+          "guess": "CITIZENS",
+          "pattern": "________"
+        },
+        {
+          "word": "2D",
+          "guess": "FERRARI",
+          "pattern": "____A_I"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "___F_"
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "pattern": "____R"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "pattern": "___O_E"
+        },
+        {
+          "word": "5D",
+          "guess": "",
+          "pattern": "__T_"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "_____S"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ],
+  "expected_solves": {
+    "sports_fan": 4.0,
+    "entertainment_fan": 4.0,
+    "current_affairs_fan": 4.0
+  },
+  "forecast_error": 0.25
+}

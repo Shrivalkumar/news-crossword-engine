@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "#########",
+    "#SWIFT###",
+    "####E#S#G",
+    "PATER#T#U",
+    "I###R#R#I",
+    "TORNADO#D",
+    "T###R#K#E",
+    "#CITIZENS",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "SWIFT",
+      "clue": "Pop icon rumored to become a minority owner of the Kansas City Chiefs",
+      "topic": "sports",
+      "source": {
+        "title": "Biles comes back, Stephen A checks out and Taylor buys in: our bold sports predictions for 2027",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/bold-sports-predictions-2027",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "FERRARI",
+      "clue": "Surname of Nigel Farage’s New Year’s Eve partner",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "STROKE",
+      "clue": "Medical event that caused the death of a Los Lobos co‑founder",
+      "topic": "entertainment",
+      "source": {
+        "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+        "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "GUIDES",
+      "clue": "What the AI‑driven school calls its teacher replacements",
+      "topic": "other",
+      "source": {
+        "title": "US school group that educates children using AI prepares to open London branch",
+        "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "PATER",
+      "clue": "Northampton’s 19‑year‑old full‑back dubbed the Slim Reaper",
+      "topic": "sports",
+      "source": {
+        "title": "The 2027 watchlist: six top rugby union talents on track for breakthrough year",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/2027-watchlist-talents-breakthrough-year-rugby-union-james-pater-james-mcnabney-england-ireland",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "PITT",
+      "clue": "Hospital drama hailed as TV’s biggest rescue effort",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 52 must-see TV shows for 2027",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-52-must-see-tv-shows-for-2027",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "TORNADO",
+      "clue": "Twisting wind that threatened Southern California’s New Year celebrations",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Potentially catastrophic new year storm bears down on California",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "CITIZENS",
+      "clue": "Charity that logged a record surge in energy‑debt queries",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+        "url": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SWIFT"
+        },
+        {
+          "word": "5A",
+          "guess": "PATER"
+        },
+        {
+          "word": "2D",
+          "guess": "FERRARI"
+        },
+        {
+          "word": "6A",
+          "guess": "TORNADO"
+        },
+        {
+          "word": "7A",
+          "guess": "CITIZENS"
+        },
+        {
+          "word": "3D",
+          "guess": "STROKE"
+        },
+        {
+          "word": "5D",
+          "guess": "POTS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "STROKE"
+        },
+        {
+          "word": "2D",
+          "guess": "FERRARI"
+        },
+        {
+          "word": "5D",
+          "guess": "PIIT"
+        },
+        {
+          "word": "7A",
+          "guess": "CITIZENS"
+        },
+        {
+          "word": "6A",
+          "guess": "TORNADO"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "TORNADO"
+        },
+        {
+          "word": "7A",
+          "guess": "CITIZENS"
+        },
+        {
+          "word": "2D",
+          "guess": "FERRARI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

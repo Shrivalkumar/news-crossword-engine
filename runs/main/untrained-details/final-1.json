@@ -1,0 +1,226 @@
+{
+  "playbook": "96f6d07bca52",
+  "ideas": {
+    "1A": {
+      "answer": "STEWART",
+      "clue": "Actor who hoisted a six‑year‑old on his shoulder in a classic Christmas film",
+      "article_id": "film/2026/dec/20/its-a-wonderful-life-making-at-80",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "2D": {
+      "answer": "ELEPHANTS",
+      "clue": "Large mammals observed using bark and leaves as natural medicine",
+      "article_id": "environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "topic": "other",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": true
+    },
+    "3D": {
+      "answer": "ROMANIA",
+      "clue": "Eastern European country blaming Russia for Black Sea drone attacks",
+      "article_id": "world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "4D": {
+      "answer": "ROBERTS",
+      "clue": "Olympic climber who likens his training warehouse to a secret lair",
+      "article_id": "sport/2026/dec/20/olympics-hero-toby-roberts-interview-climbing",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "5A": {
+      "answer": "LABOR",
+      "clue": "Party that announced an £800 million cut to research grants",
+      "article_id": "australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "6A": {
+      "answer": "MCALPINE",
+      "clue": "Construction firm where Mick Rooney’s father worked as a steel foreman",
+      "article_id": "artanddesign/2026/dec/20/mick-rooney-obituary",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "6D": {
+      "answer": "MOON",
+      "clue": "Celestial body some athletes claim was faked in 1969",
+      "article_id": "us-news/2026/dec/21/sports-athletes-moon-landing-conspiracy-theory",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": true
+    },
+    "7A": {
+      "answer": "DANSO",
+      "clue": "Defender who turned a shaky start into a last‑minute equaliser",
+      "article_id": "football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ROBERTS",
+          "pattern": "_______"
+        },
+        {
+          "word": "6D",
+          "guess": "MOON",
+          "pattern": "____"
+        },
+        {
+          "word": "2D",
+          "guess": "ELEPHANTS",
+          "pattern": "_________"
+        },
+        {
+          "word": "5A",
+          "guess": "LABOR",
+          "pattern": "___O_"
+        },
+        {
+          "word": "3D",
+          "guess": "ROMANIA",
+          "pattern": "___A___"
+        },
+        {
+          "word": "7A",
+          "guess": "DANSO",
+          "pattern": "___S_"
+        },
+        {
+          "word": "1A",
+          "guess": "STEWART",
+          "pattern": "__E__R_"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "pattern": "M_A__I_E"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "STEWART",
+          "pattern": "_______"
+        },
+        {
+          "word": "5A",
+          "guess": "LABOR",
+          "pattern": "_____"
+        },
+        {
+          "word": "6D",
+          "guess": "MOON",
+          "pattern": "____"
+        },
+        {
+          "word": "6A",
+          "guess": "MCALPINE",
+          "pattern": "M_______"
+        },
+        {
+          "word": "3D",
+          "guess": "ROMANIA",
+          "pattern": "R__A_I_"
+        },
+        {
+          "word": "2D",
+          "guess": "ELEPHANTS",
+          "pattern": "E____A___"
+        },
+        {
+          "word": "4D",
+          "guess": "ROBERTS",
+          "pattern": "_O_E___"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "pattern": "___S_"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "MOON",
+          "pattern": "____"
+        },
+        {
+          "word": "3D",
+          "guess": "ROMANIA",
+          "pattern": "_______"
+        },
+        {
+          "word": "2D",
+          "guess": "ELEPHANTS",
+          "pattern": "_________"
+        },
+        {
+          "word": "5A",
+          "guess": "LABOR",
+          "pattern": "_A___"
+        },
+        {
+          "word": "4D",
+          "guess": "ROBERTS",
+          "pattern": "_O_____"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "pattern": "___S_"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "__E__R_"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "pattern": "M_A__I_E"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  "expected_solves": {
+    "sports_fan": 4.0,
+    "entertainment_fan": 4.0,
+    "current_affairs_fan": 4.0
+  },
+  "forecast_error": 0.25
+}

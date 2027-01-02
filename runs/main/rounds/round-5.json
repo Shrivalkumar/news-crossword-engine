@@ -1,0 +1,523 @@
+{
+  "round": 5,
+  "puzzle": {
+    "puzzle_id": "round-5",
+    "news_date": "2026-12-19",
+    "grid": [
+      "##LABORDA",
+      "###S####V",
+      "###O####A",
+      "M#ESA#F#N",
+      "A####HART",
+      "M#####R#I",
+      "BURNHAM##",
+      "O########",
+      "#########"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 3,
+        "answer": "LABORDA",
+        "clue": "Uruguayan defender whose 65th‑minute goal clinched the MLS Cup",
+        "topic": "sports",
+        "source": {
+          "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+          "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+          "published_date": "2026-12-19"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "ASOS",
+        "clue": "Fashion retailer using AI‑generated models without telling shoppers",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+          "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+          "published_date": "2026-12-19"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "AVANTI",
+        "clue": "Train service once dubbed the political leader’s personal ‘Rail Force One’",
+        "topic": "current_affairs",
+        "source": {
+          "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+          "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
+          "published_date": "2026-12-19"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 4,
+        "col": 1,
+        "answer": "MAMBO",
+        "clue": "Nickname for the day‑three stadium chant celebrating a Test century",
+        "topic": "sports",
+        "source": {
+          "title": "Travis Head reigns supreme in Adelaide but natural home remains up for debate",
+          "url": "https://www.theguardian.com/sport/2026/dec/19/travis-head-adelaide-oval-centuries-australia-opener-batting-order",
+          "published_date": "2026-12-19"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 4,
+        "col": 3,
+        "answer": "ESA",
+        "clue": "European agency whose funding talks with Australia fell through",
+        "topic": "other",
+        "source": {
+          "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+          "published_date": "2026-12-19"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 4,
+        "col": 7,
+        "answer": "FARM",
+        "clue": "Absurd sketch setting Lano and Woodley joked might host their next show",
+        "topic": "entertainment",
+        "source": {
+          "title": "Lano and Woodley: ‘Jason Sudeikis thought that I was a complete idiot’",
+          "url": "https://www.theguardian.com/stage/2026/dec/20/lano-and-woodley-jason-sudeikis-thought-that-i-was-a-complete-idiot",
+          "published_date": "2026-12-19"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 5,
+        "col": 6,
+        "answer": "HART",
+        "clue": "Comedian‑host leading a Victorian‑era parlour‑games TV special",
+        "topic": "entertainment",
+        "source": {
+          "title": "Celebrity Parlour Games: this ludicrously odd British show is Christmas-cracker funny",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/celebrity-parlour-games-this-ludicrously-odd-british-show-is-christmas-cracker-funny",
+          "published_date": "2026-12-19"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "BURNHAM",
+        "clue": "Mayor who vows to run through treacle to overhaul the House of Lords",
+        "topic": "current_affairs",
+        "source": {
+          "title": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords",
+          "published_date": "2026-12-19"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "LABORDA"
+          },
+          {
+            "word": "5A",
+            "guess": "ESA"
+          },
+          {
+            "word": "4D",
+            "guess": "MAMBO"
+          },
+          {
+            "word": "8A",
+            "guess": "BURNHAM"
+          },
+          {
+            "word": "2D",
+            "guess": "ASOS"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "HART"
+          },
+          {
+            "word": "6D",
+            "guess": "FARM"
+          },
+          {
+            "word": "5A",
+            "guess": "ESA"
+          },
+          {
+            "word": "8A",
+            "guess": "BURNHAM"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": "ASOS"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "ASOS"
+          },
+          {
+            "word": "8A",
+            "guess": "BURNHAM"
+          },
+          {
+            "word": "3D",
+            "guess": "AVANTI"
+          },
+          {
+            "word": "5A",
+            "guess": "ESA"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": "ROOM"
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ]
+  },
+  "ideas": {
+    "1A": {
+      "answer": "LABORDA",
+      "clue": "Uruguayan defender whose 65th‑minute goal clinched the MLS Cup",
+      "article_id": "football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "2D": {
+      "answer": "ASOS",
+      "clue": "Fashion retailer using AI‑generated models without telling shoppers",
+      "article_id": "technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "3D": {
+      "answer": "AVANTI",
+      "clue": "Train service once dubbed the political leader’s personal ‘Rail Force One’",
+      "article_id": "money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "4D": {
+      "answer": "MAMBO",
+      "clue": "Nickname for the day‑three stadium chant celebrating a Test century",
+      "article_id": "sport/2026/dec/19/travis-head-adelaide-oval-centuries-australia-opener-batting-order",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "5A": {
+      "answer": "ESA",
+      "clue": "European agency whose funding talks with Australia fell through",
+      "article_id": "australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "6D": {
+      "answer": "FARM",
+      "clue": "Absurd sketch setting Lano and Woodley joked might host their next show",
+      "article_id": "stage/2026/dec/20/lano-and-woodley-jason-sudeikis-thought-that-i-was-a-complete-idiot",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": true
+    },
+    "7A": {
+      "answer": "HART",
+      "clue": "Comedian‑host leading a Victorian‑era parlour‑games TV special",
+      "article_id": "tv-and-radio/2026/dec/19/celebrity-parlour-games-this-ludicrously-odd-british-show-is-christmas-cracker-funny",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "8A": {
+      "answer": "BURNHAM",
+      "clue": "Mayor who vows to run through treacle to overhaul the House of Lords",
+      "article_id": "uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LABORDA",
+          "pattern": "_______"
+        },
+        {
+          "word": "5A",
+          "guess": "ESA",
+          "pattern": "___"
+        },
+        {
+          "word": "4D",
+          "guess": "MAMBO",
+          "pattern": "_____"
+        },
+        {
+          "word": "8A",
+          "guess": "BURNHAM",
+          "pattern": "B______"
+        },
+        {
+          "word": "2D",
+          "guess": "ASOS",
+          "pattern": "A__S"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "pattern": "____"
+        },
+        {
+          "word": "6D",
+          "guess": "",
+          "pattern": "___M"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "pattern": "A_____"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "HART",
+          "pattern": "____"
+        },
+        {
+          "word": "6D",
+          "guess": "FARM",
+          "pattern": "_A__"
+        },
+        {
+          "word": "5A",
+          "guess": "ESA",
+          "pattern": "___"
+        },
+        {
+          "word": "8A",
+          "guess": "BURNHAM",
+          "pattern": "______M"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "___B_"
+        },
+        {
+          "word": "3D",
+          "guess": "",
+          "pattern": "____T_"
+        },
+        {
+          "word": "2D",
+          "guess": "ASOS",
+          "pattern": "___S"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "_A_____"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ASOS",
+          "pattern": "____"
+        },
+        {
+          "word": "8A",
+          "guess": "BURNHAM",
+          "pattern": "_______"
+        },
+        {
+          "word": "3D",
+          "guess": "AVANTI",
+          "pattern": "______"
+        },
+        {
+          "word": "5A",
+          "guess": "ESA",
+          "pattern": "_S_"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "_A____A"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "___B_"
+        },
+        {
+          "word": "6D",
+          "guess": "ROOM",
+          "pattern": "___M"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "pattern": "___T"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 5.58,
+      "entertainment_fan": 5.58,
+      "current_affairs_fan": 5.74
+    },
+    "forecast_error": 0.183,
+    "distance_from_target": 0.33,
+    "last_change": "kept (distance 0.67 -> 0.33)",
+    "weight_changes": {
+      "bias": [
+        0.3483,
+        0.2482
+      ],
+      "home_topic": [
+        2.0529,
+        2.2141
+      ],
+      "in_headline": [
+        1.1669,
+        1.2735
+      ]
+    },
+    "change": {
+      "action": "no_change",
+      "lesson_index": -1,
+      "text": "",
+      "oblique_share": -1.0,
+      "evidence": "All personas solved between 4-5 words, within target range; no systematic issue observed.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "overall",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "overall",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "overall",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Maintain current clue style; next round should similarly yield 5‑6 solves per persona."
+    },
+    "playbook_version": 5,
+    "lessons": [
+      "When most solvers crack >6 words, make clues less specific or add mild misdirection to increase difficulty.",
+      "When an oblique clue yields all blanks, add a small explicit hint (e.g., a parenthetical definition) to guide solvers."
+    ],
+    "oblique_share": 0.5
+  }
+}

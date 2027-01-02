@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "SUNSET###",
+    "I###N####",
+    "M###E#P##",
+    "A#SCREEN#",
+    "K#T#G#R#P",
+    "A#O#Y#K#A",
+    "N#R##PITT",
+    "##M###N#E",
+    "######S#R"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "SUNSET",
+      "clue": "Boulevard where the alleged assault occurred just after midnight",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+        "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SIMAKAN",
+      "clue": "Al‑Nassr defender rumored to be on United’s defensive shopping list",
+      "topic": "sports",
+      "source": {
+        "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+        "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ENERGY",
+      "clue": "Sector that saw a record surge in debt‑help calls in 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Record numbers sought help with energy debt in 2026, says Citizens Advice",
+        "url": "https://www.theguardian.com/money/2027/jan/01/energy-debt-in-2026-citizens-advice-price-rise",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "PERKINS",
+      "clue": "MP who cautioned about economic risks of mishandled hyperscale datacentres",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+        "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "SCREEN",
+      "clue": "Flat surface where pupils attend double‑speed AI‑driven lessons",
+      "topic": "other",
+      "source": {
+        "title": "US school group that educates children using AI prepares to open London branch",
+        "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "STORM",
+      "clue": "Weather system threatening life‑threatening floods across Los Angeles to San Diego",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Potentially catastrophic new year storm bears down on California",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "PATER",
+      "clue": "Northampton’s 19‑year‑old full‑back topping the try‑scoring chart",
+      "topic": "sports",
+      "source": {
+        "title": "The 2027 watchlist: six top rugby union talents on track for breakthrough year",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/2027-watchlist-talents-breakthrough-year-rugby-union-james-pater-james-mcnabney-england-ireland",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "PITT",
+      "clue": "Emergency‑room drama hailed as a lifeline for TV",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 52 must-see TV shows for 2027",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-52-must-see-tv-shows-for-2027",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "PATER"
+        },
+        {
+          "word": "1D",
+          "guess": "SIMAKAN"
+        },
+        {
+          "word": "2D",
+          "guess": "ENERGY"
+        },
+        {
+          "word": "4D",
+          "guess": "STORM"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SUNSET"
+        },
+        {
+          "word": "6A",
+          "guess": "PITT"
+        },
+        {
+          "word": "4D",
+          "guess": "STORM"
+        },
+        {
+          "word": "2D",
+          "guess": "ENERGY"
+        },
+        {
+          "word": "4A",
+          "guess": "SCREEN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PERKINS"
+        },
+        {
+          "word": "2D",
+          "guess": "ENERGY"
+        },
+        {
+          "word": "4D",
+          "guess": "STORM"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "SCREEN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

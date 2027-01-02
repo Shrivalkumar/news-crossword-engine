@@ -1,0 +1,533 @@
+{
+  "round": 3,
+  "puzzle": {
+    "puzzle_id": "round-3",
+    "news_date": "2026-12-17",
+    "grid": [
+      "########N",
+      "SPENCER#E",
+      "A#G#####E",
+      "L#R#####D",
+      "A#E#F###L",
+      "RATCLIFFE",
+      "Y###U##I#",
+      "#######S#",
+      "######BAN"
+    ],
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "NEEDLE",
+        "clue": "Tiny object hidden among millions of strands in a quirky simulator",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up",
+          "url": "https://www.theguardian.com/games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 1,
+        "answer": "SPENCER",
+        "clue": "Green MP who celebrated a historic win in northern England",
+        "topic": "current_affairs",
+        "source": {
+          "title": "‘I was labelled a fun sponge’: Hannah Spencer on the highs and lows of her year as a Green MP",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/i-was-labelled-a-fun-sponge-hannah-spencer-on-the-highs-and-lows-of-her-year-as-a-green-mp",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 1,
+        "answer": "SALARY",
+        "clue": "Cap frozen at £3.1 million as the ECB tightens county finances",
+        "topic": "sports",
+        "source": {
+          "title": "English cricket brings in financial controls to stop counties relying on Lord’s handouts",
+          "url": "https://www.theguardian.com/sport/2026/dec/17/cricket-ecb-financial-controls-penalties-deductions",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 3,
+        "answer": "EGRET",
+        "clue": "Tall white wader perched on a stilts‑topped advert",
+        "topic": "other",
+        "source": {
+          "title": "Country diary: Back and forth go the sanderlings, like the Keystone Cops",
+          "url": "https://www.theguardian.com/environment/2026/dec/17/country-diary-back-and-forth-go-the-sanderlings-like-the-keystone-cops",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 5,
+        "col": 5,
+        "answer": "FLU",
+        "clue": "Illness that briefly sidelined the Brighton striker before his seventh goal",
+        "topic": "sports",
+        "source": {
+          "title": "‘My confidence comes from me’: Charalampos Kostoulas on Brighton teething troubles and Batistuta comparisons",
+          "url": "https://www.theguardian.com/football/2026/dec/17/brighton-charalampos-kostoulas-interview-panathinaikos",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "RATCLIFFE",
+        "clue": "Name of Britain’s final coal‑fired power station",
+        "topic": "other",
+        "source": {
+          "title": "Toxic fumes, trespassers and 100lb fish: the strange final days of the UK’s last coal plant",
+          "url": "https://www.theguardian.com/news/2026/dec/17/toxic-fumes-trespassers-and-100lb-fish-the-strange-final-days-of-the-uks-last-coal-plant",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 6,
+        "col": 8,
+        "answer": "FISA",
+        "clue": "The surveillance statute renewed for another year by the House",
+        "topic": "current_affairs",
+        "source": {
+          "title": "House approves short-term extension of powerful surveillance law",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-reauthorizes-fisa",
+          "published_date": "2026-12-17"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 7,
+        "answer": "BAN",
+        "clue": "Japanese architect famed for cardboard‑tube creations",
+        "topic": "entertainment",
+        "source": {
+          "title": "Pass the square loo roll! How Shigeru Ban fixed the planet – with cardboard tube schools, shelters, cathedrals and more",
+          "url": "https://www.theguardian.com/artanddesign/2026/dec/17/shigeru-ban-cardboard-tube-pompidou-metz-schools-shelters",
+          "published_date": "2026-12-17"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "SALARY"
+          },
+          {
+            "word": "4D",
+            "guess": "FLU"
+          },
+          {
+            "word": "2A",
+            "guess": "SPENCER"
+          },
+          {
+            "word": "6D",
+            "guess": "FISA"
+          },
+          {
+            "word": "5A",
+            "guess": "RATCLIFFE"
+          },
+          {
+            "word": "7A",
+            "guess": "BAN"
+          },
+          {
+            "word": "3D",
+            "guess": "EGRET"
+          },
+          {
+            "word": "1D",
+            "guess": "NEEDLE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 8
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "BAN"
+          },
+          {
+            "word": "2A",
+            "guess": "SPENCER"
+          },
+          {
+            "word": "1D",
+            "guess": "NEEDLE"
+          },
+          {
+            "word": "6D",
+            "guess": "FISA"
+          },
+          {
+            "word": "5A",
+            "guess": "RATESEEFE"
+          },
+          {
+            "word": "2D",
+            "guess": "SALARY"
+          },
+          {
+            "word": "3D",
+            "guess": "EGRET"
+          },
+          {
+            "word": "4D",
+            "guess": "FLU"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2A",
+            "guess": "SPENCER"
+          },
+          {
+            "word": "6D",
+            "guess": "FISA"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": "BAN"
+          },
+          {
+            "word": "2D",
+            "guess": "SALARY"
+          },
+          {
+            "word": "3D",
+            "guess": "EGRET"
+          },
+          {
+            "word": "4D",
+            "guess": "FLU"
+          },
+          {
+            "word": "1D",
+            "guess": "NEEDLE"
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  },
+  "ideas": {
+    "1D": {
+      "answer": "NEEDLE",
+      "clue": "Tiny object hidden among millions of strands in a quirky simulator",
+      "article_id": "games/2026/dec/18/ai-coding-video-game-clones-flooding-gaming-market-roblox-steam",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": true
+    },
+    "2A": {
+      "answer": "SPENCER",
+      "clue": "Green MP who celebrated a historic win in northern England",
+      "article_id": "politics/2026/dec/17/i-was-labelled-a-fun-sponge-hannah-spencer-on-the-highs-and-lows-of-her-year-as-a-green-mp",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "2D": {
+      "answer": "SALARY",
+      "clue": "Cap frozen at £3.1 million as the ECB tightens county finances",
+      "article_id": "sport/2026/dec/17/cricket-ecb-financial-controls-penalties-deductions",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "3D": {
+      "answer": "EGRET",
+      "clue": "Tall white wader perched on a stilts‑topped advert",
+      "article_id": "environment/2026/dec/17/country-diary-back-and-forth-go-the-sanderlings-like-the-keystone-cops",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "4D": {
+      "answer": "FLU",
+      "clue": "Illness that briefly sidelined the Brighton striker before his seventh goal",
+      "article_id": "football/2026/dec/17/brighton-charalampos-kostoulas-interview-panathinaikos",
+      "topic": "sports",
+      "depth": "body",
+      "style": "direct",
+      "everyday": true
+    },
+    "5A": {
+      "answer": "RATCLIFFE",
+      "clue": "Name of Britain’s final coal‑fired power station",
+      "article_id": "news/2026/dec/17/toxic-fumes-trespassers-and-100lb-fish-the-strange-final-days-of-the-uks-last-coal-plant",
+      "topic": "other",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "6D": {
+      "answer": "FISA",
+      "clue": "The surveillance statute renewed for another year by the House",
+      "article_id": "us-news/2026/dec/17/us-house-reauthorizes-fisa",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "7A": {
+      "answer": "BAN",
+      "clue": "Japanese architect famed for cardboard‑tube creations",
+      "article_id": "artanddesign/2026/dec/17/shigeru-ban-cardboard-tube-pompidou-metz-schools-shelters",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SALARY",
+          "pattern": "______"
+        },
+        {
+          "word": "4D",
+          "guess": "FLU",
+          "pattern": "___"
+        },
+        {
+          "word": "2A",
+          "guess": "SPENCER",
+          "pattern": "S______"
+        },
+        {
+          "word": "6D",
+          "guess": "FISA",
+          "pattern": "____"
+        },
+        {
+          "word": "5A",
+          "guess": "RATCLIFFE",
+          "pattern": "R___L__F_"
+        },
+        {
+          "word": "7A",
+          "guess": "BAN",
+          "pattern": "_A_"
+        },
+        {
+          "word": "3D",
+          "guess": "EGRET",
+          "pattern": "E___T"
+        },
+        {
+          "word": "1D",
+          "guess": "NEEDLE",
+          "pattern": "_____E"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BAN",
+          "pattern": "___"
+        },
+        {
+          "word": "2A",
+          "guess": "SPENCER",
+          "pattern": "_______"
+        },
+        {
+          "word": "1D",
+          "guess": "NEEDLE",
+          "pattern": "______"
+        },
+        {
+          "word": "6D",
+          "guess": "FISA",
+          "pattern": "___A"
+        },
+        {
+          "word": "5A",
+          "guess": "RATESEEFE",
+          "pattern": "_______FE"
+        },
+        {
+          "word": "2D",
+          "guess": "SALARY",
+          "pattern": "S_____"
+        },
+        {
+          "word": "3D",
+          "guess": "EGRET",
+          "pattern": "E____"
+        },
+        {
+          "word": "4D",
+          "guess": "FLU",
+          "pattern": "___"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "SPENCER",
+          "pattern": "_______"
+        },
+        {
+          "word": "6D",
+          "guess": "FISA",
+          "pattern": "____"
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "pattern": "_______F_"
+        },
+        {
+          "word": "7A",
+          "guess": "BAN",
+          "pattern": "_A_"
+        },
+        {
+          "word": "2D",
+          "guess": "SALARY",
+          "pattern": "S_____"
+        },
+        {
+          "word": "3D",
+          "guess": "EGRET",
+          "pattern": "E____"
+        },
+        {
+          "word": "4D",
+          "guess": "FLU",
+          "pattern": "___"
+        },
+        {
+          "word": "1D",
+          "guess": "NEEDLE",
+          "pattern": "______"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 5.8,
+      "entertainment_fan": 5.63,
+      "current_affairs_fan": 5.63
+    },
+    "forecast_error": 0.121,
+    "distance_from_target": 1.33,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "bias": [
+        0.3588,
+        0.4906
+      ],
+      "in_headline": [
+        1.1166,
+        1.0349
+      ]
+    },
+    "change": {
+      "action": "replace_lesson",
+      "lesson_index": 0,
+      "text": "When most solvers crack >6 words, make clues less specific or add mild misdirection to increase difficulty.",
+      "oblique_share": -1.0,
+      "evidence": "All three personas solved 7 or 8 of 8 words, indicating the puzzle was too easy.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "2A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "5A",
+          "result": "missed"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "5A",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "5A",
+          "result": "missed"
+        }
+      ],
+      "prediction": "Next round will feature slightly less specific clues, resulting in each persona solving around 5‑6 words."
+    },
+    "playbook_version": 3,
+    "lessons": [
+      "When most solvers crack >6 words, make clues less specific or add mild misdirection to increase difficulty."
+    ],
+    "oblique_share": 0.5
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "days": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19"
+  ],
+  "warm_up": [
+    {
+      "file": "runs/attempt-1/rounds/round-1.json",
+      "news_date": "2026-12-23",
+      "words_solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      }
+    },
+    {
+      "file": "runs/attempt-1/rounds/round-2.json",
+      "news_date": "2026-12-24",
+      "words_solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 7
+      }
+    },
+    {
+      "file": "runs/attempt-1/rounds/round-3.json",
+      "news_date": "2026-12-25",
+      "words_solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      }
+    },
+    {
+      "file": "runs/attempt-1/rounds/round-4.json",
+      "news_date": "2026-12-26",
+      "words_solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 5
+      }
+    },
+    {
+      "file": "runs/attempt-1/rounds/round-5.json",
+      "news_date": "2026-12-27",
+      "words_solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 8
+      }
+    },
+    {
+      "file": "runs/attempt-2/rounds/round-1.json",
+      "news_date": "2026-12-24",
+      "words_solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      }
+    },
+    {
+      "file": "runs/attempt-2/rounds/round-2.json",
+      "news_date": "2026-12-25",
+      "words_solved": {
+        "sports_fan": 4,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      }
+    },
+    {
+      "file": "runs/attempt-2/rounds/round-3.json",
+      "news_date": "2026-12-26",
+      "words_solved": {
+        "sports_fan": 5,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 5
+      }
+    },
+    {
+      "file": "runs/attempt-2/rounds/round-4.json",
+      "news_date": "2026-12-27",
+      "words_solved": {
+        "sports_fan": 8,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 8
+      }
+    },
+    {
+      "file": "runs/attempt-2/rounds/round-5.json",
+      "news_date": "2026-12-28",
+      "words_solved": {
+        "sports_fan": 7,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      }
+    }
+  ]
+}

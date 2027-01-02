@@ -1,0 +1,619 @@
+{
+  "round": 2,
+  "puzzle": {
+    "puzzle_id": "round-2",
+    "news_date": "2026-12-16",
+    "grid": [
+      "#####VELA",
+      "########R",
+      "KORNYEV#T",
+      "##A#####E",
+      "##I##L##T",
+      "##N#CADIA",
+      "#BBC#G###",
+      "##E##O###",
+      "GATISS###"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 6,
+        "answer": "VELA",
+        "clue": "MLS forward whose single‑season assist record Messi pursued",
+        "topic": "sports",
+        "source": {
+          "title": "Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does",
+          "url": "https://www.theguardian.com/football/2026/dec/16/lionel-messi-statistics-leaders-mls-gradient",
+          "published_date": "2026-12-16"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "ARTETA",
+        "clue": "Gunners manager who guided a title win despite a record injury list",
+        "topic": "sports",
+        "source": {
+          "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
+          "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
+          "published_date": "2026-12-16"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "KORNYEV",
+        "clue": "Young district prosecutor who receives a blood‑stained letter in 1937 Bryansk",
+        "topic": "entertainment",
+        "source": {
+          "title": "Best films of 2026 in the UK: No 3 – Two Prosecutors",
+          "url": "https://www.theguardian.com/film/2026/dec/16/best-films-of-2026-in-the-uk-no-3-two-prosecutors",
+          "published_date": "2026-12-16"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 3,
+        "answer": "RAINBET",
+        "clue": "Crypto casino whose logo splashed across a chaotic boxing livestream",
+        "topic": "other",
+        "source": {
+          "title": "Betting on rage: the rogue gambling website making millions off toxic online content",
+          "url": "https://www.theguardian.com/society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls",
+          "published_date": "2026-12-16"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 5,
+        "col": 6,
+        "answer": "LAGOS",
+        "clue": "West African megacity attracting returning diaspora members",
+        "topic": "other",
+        "source": {
+          "title": "‘I really like who I am here’: why are young Black people leaving the west for Africa?",
+          "url": "https://www.theguardian.com/news/2026/dec/16/young-black-people-leaving-west-moving-to-africa",
+          "published_date": "2026-12-16"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 5,
+        "answer": "CADIA",
+        "clue": "Gold‑mining operation near Orange under health‑impact scrutiny",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
+          "published_date": "2026-12-16"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 2,
+        "answer": "BBC",
+        "clue": "British broadcaster whose licence fee will become universal",
+        "topic": "current_affairs",
+        "source": {
+          "title": "BBC to be funded by £150 fee for all households",
+          "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham",
+          "published_date": "2026-12-16"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "GATISS",
+        "clue": "Surname of the writer‑actor whose post‑war crime drama receives a Christmas two‑parter",
+        "topic": "entertainment",
+        "source": {
+          "title": "TV tonight: Mark Gatiss’s clever crime drama gets a Christmas special",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/16/tv-tonight-mark-gatisss-clever-drama-gets-a-christmas-special",
+          "published_date": "2026-12-16"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "7A",
+            "guess": "BBC"
+          },
+          {
+            "word": "2D",
+            "guess": "ARTETA"
+          },
+          {
+            "word": "3A",
+            "guess": "LOBANOV"
+          },
+          {
+            "word": "1A",
+            "guess": "VELA"
+          },
+          {
+            "word": "8A",
+            "guess": "GATISS"
+          },
+          {
+            "word": "5D",
+            "guess": "LAGOS"
+          },
+          {
+            "word": "6A",
+            "guess": "CADIA"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3A",
+            "guess": "KORNYEV"
+          },
+          {
+            "word": "7A",
+            "guess": "BBC"
+          },
+          {
+            "word": "2D",
+            "guess": "ARTETA"
+          },
+          {
+            "word": "8A",
+            "guess": "GATISS"
+          },
+          {
+            "word": "5D",
+            "guess": "LAGOS"
+          },
+          {
+            "word": "6A",
+            "guess": "CADIA"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "CADIA"
+          },
+          {
+            "word": "7A",
+            "guess": "BBC"
+          },
+          {
+            "word": "2D",
+            "guess": "ARTETA"
+          },
+          {
+            "word": "3A",
+            "guess": "PROSECU"
+          },
+          {
+            "word": "8A",
+            "guess": "GATISS"
+          },
+          {
+            "word": "5D",
+            "guess": "LAGOS"
+          },
+          {
+            "word": "1A",
+            "guess": "VELA"
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  "ideas": {
+    "1A": {
+      "answer": "VELA",
+      "clue": "MLS forward whose single‑season assist record Messi pursued",
+      "article_id": "football/2026/dec/16/lionel-messi-statistics-leaders-mls-gradient",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "2D": {
+      "answer": "ARTETA",
+      "clue": "Gunners manager who guided a title win despite a record injury list",
+      "article_id": "football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
+      "topic": "sports",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "3A": {
+      "answer": "KORNYEV",
+      "clue": "Young district prosecutor who receives a blood‑stained letter in 1937 Bryansk",
+      "article_id": "film/2026/dec/16/best-films-of-2026-in-the-uk-no-3-two-prosecutors",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "4D": {
+      "answer": "RAINBET",
+      "clue": "Crypto casino whose logo splashed across a chaotic boxing livestream",
+      "article_id": "society/2026/dec/16/gambling-website-rainbet-crypto-casino-safety-controls",
+      "topic": "other",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "5D": {
+      "answer": "LAGOS",
+      "clue": "West African megacity attracting returning diaspora members",
+      "article_id": "news/2026/dec/16/young-black-people-leaving-west-moving-to-africa",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "6A": {
+      "answer": "CADIA",
+      "clue": "Gold‑mining operation near Orange under health‑impact scrutiny",
+      "article_id": "australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "7A": {
+      "answer": "BBC",
+      "clue": "British broadcaster whose licence fee will become universal",
+      "article_id": "media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "8A": {
+      "answer": "GATISS",
+      "clue": "Surname of the writer‑actor whose post‑war crime drama receives a Christmas two‑parter",
+      "article_id": "tv-and-radio/2026/dec/16/tv-tonight-mark-gatisss-clever-drama-gets-a-christmas-special",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BBC",
+          "pattern": "___"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTETA",
+          "pattern": "______"
+        },
+        {
+          "word": "3A",
+          "guess": "LOBANOV",
+          "pattern": "_______"
+        },
+        {
+          "word": "1A",
+          "guess": "VELA",
+          "pattern": "___A"
+        },
+        {
+          "word": "8A",
+          "guess": "GATISS",
+          "pattern": "______"
+        },
+        {
+          "word": "5D",
+          "guess": "LAGOS",
+          "pattern": "____S"
+        },
+        {
+          "word": "6A",
+          "guess": "CADIA",
+          "pattern": "_A__A"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "____B_T"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "KORNYEV",
+          "pattern": "_______"
+        },
+        {
+          "word": "7A",
+          "guess": "BBC",
+          "pattern": "___"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTETA",
+          "pattern": "______"
+        },
+        {
+          "word": "8A",
+          "guess": "GATISS",
+          "pattern": "______"
+        },
+        {
+          "word": "5D",
+          "guess": "LAGOS",
+          "pattern": "____S"
+        },
+        {
+          "word": "6A",
+          "guess": "CADIA",
+          "pattern": "_A__A"
+        },
+        {
+          "word": "1A",
+          "guess": "",
+          "pattern": "___A"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "R___B_T"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "CADIA",
+          "pattern": "_____"
+        },
+        {
+          "word": "7A",
+          "guess": "BBC",
+          "pattern": "___"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTETA",
+          "pattern": "_____A"
+        },
+        {
+          "word": "3A",
+          "guess": "PROSECU",
+          "pattern": "_______"
+        },
+        {
+          "word": "8A",
+          "guess": "GATISS",
+          "pattern": "______"
+        },
+        {
+          "word": "5D",
+          "guess": "LAGOS",
+          "pattern": "_A__S"
+        },
+        {
+          "word": "1A",
+          "guess": "VELA",
+          "pattern": "___A"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "____B_T"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 5.77,
+      "entertainment_fan": 5.62,
+      "current_affairs_fan": 5.62
+    },
+    "forecast_error": 0.151,
+    "distance_from_target": 0.0,
+    "last_change": "kept (distance 0.33 -> 0.0)",
+    "weight_changes": {
+      "home_topic": [
+        1.8286,
+        1.9084
+      ]
+    },
+    "change": {
+      "action": "no_change",
+      "lesson_index": -1,
+      "text": "",
+      "oblique_share": -1.0,
+      "evidence": "All three personas solved exactly 6 of 8 words, within the target range.",
+      "proof": [
+        {
+          "persona": "sports_fan",
+          "word": "1A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "3A",
+          "result": "missed"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "4D",
+          "result": "missed"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "sports_fan",
+          "word": "8A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "1A",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "3A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "4D",
+          "result": "missed"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "entertainment_fan",
+          "word": "8A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "1A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "2D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "3A",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "4D",
+          "result": "missed"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "5D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "6A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "7A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "8A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "No adjustment needed; next round should maintain current clue specificity."
+    },
+    "playbook_version": 2,
+    "lessons": [
+      "When many solvers crack >6 words, tone down clue specificity to avoid overly obvious hints."
+    ],
+    "oblique_share": 0.5
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#########",
+    "######W##",
+    "##COOPER#",
+    "#K####S##",
+    "#ANXIETY#",
+    "#T####E##",
+    "#A#IPPR#M",
+    "#N####NPC",
+    "GANTRY##G"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "WESTERN",
+      "clue": "Half of the twin treatment plants slated for a long‑term lease in Victoria",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Melbourne households could face $270 water bill hike under Jess Wilson’s sewage privatisation plan, report claims",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/22/melbourne-water-bill-cost-jess-wilson-coalition-sewage-privitisation-plan",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "COOPER",
+      "clue": "Podcaster who slammed swimming body’s culture after online flare‑up",
+      "topic": "sports",
+      "source": {
+        "title": "‘The girls got upset about it’: Isaac Cooper weighs into Australian swimming culture crisis after online barbs",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/isaac-cooper-night-swim-podcast-comments-swimming-australia-culture-ntwnfb",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "KATANA",
+      "clue": "Sword Mishima famously brandished in a famous photograph",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Adventures of Natsuko by Yukio Mishima review – everything about the Japanese great’s early novel is a surprise",
+        "url": "https://www.theguardian.com/books/2026/dec/22/the-adventures-of-natsuko-by-yukio-mishima-review-everything-about-the-japanese-greats-early-novel-is-a-surprise",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "ANXIETY",
+      "clue": "Rising dread after a botched audition",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I taught Patrick Stewart the word bloodclaat!’ Riz Ahmed on his wickedly funny hit show",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "IPPR",
+      "clue": "Think‑tank warns AI could cost Britain £110 bn in taxes",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 9,
+      "answer": "MCG",
+      "clue": "Melbourne stadium whose curator turned to high‑tech tracking after a costly test match",
+      "topic": "sports",
+      "source": {
+        "title": "Drone tech and ball tracking: MCG curator goes to great lengths to avoid another short Boxing Day Test",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/mcg-curator-melbourne-cricket-ground-pitch-grass-boxing-day-test",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 7,
+      "answer": "NPC",
+      "clue": "Abbreviation for the FA’s national performance centre where referees train",
+      "topic": "sports",
+      "source": {
+        "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+        "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "GANTRY",
+      "clue": "Structure that seized SpaceX's Starship on its return",
+      "topic": "other",
+      "source": {
+        "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
+        "url": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "MCG"
+        },
+        {
+          "word": "2A",
+          "guess": "COOPER"
+        },
+        {
+          "word": "7A",
+          "guess": "NPC"
+        },
+        {
+          "word": "8A",
+          "guess": "TOWERS"
+        },
+        {
+          "word": "5A",
+          "guess": "THES"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "MCG"
+        },
+        {
+          "word": "4A",
+          "guess": "ANXIETY"
+        },
+        {
+          "word": "3D",
+          "guess": "KATANA"
+        },
+        {
+          "word": "8A",
+          "guess": "GANTRY"
+        },
+        {
+          "word": "2A",
+          "guess": "COOPER"
+        },
+        {
+          "word": "5A",
+          "guess": "FISC"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "IPPR"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "MCG"
+        },
+        {
+          "word": "2A",
+          "guess": "COOPER"
+        },
+        {
+          "word": "1D",
+          "guess": "WESTERN"
+        },
+        {
+          "word": "7A",
+          "guess": "NPC"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "RAPIER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

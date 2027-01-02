@@ -1,0 +1,2661 @@
+{
+  "version": 1,
+  "lessons": [
+    "When many solvers crack >6 words, tone down clue specificity to avoid overly obvious hints."
+  ],
+  "oblique_share": 0.5,
+  "learner": {
+    "weights": [
+      0.3617,
+      1.8286,
+      1.0737
+    ],
+    "observations": [
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 0.5,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 0
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": false,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          1.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      },
+      {
+        "x": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "solved": true,
+        "weight": 1.0,
+        "round": 1
+      }
+    ]
+  },
+  "trial_from": {
+    "lessons": [],
+    "oblique_share": 0.5
+  },
+  "baseline": 0.33
+}

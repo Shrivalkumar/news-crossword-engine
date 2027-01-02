@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "KONSTAS##",
+    "####Y#T##",
+    "M#VINTAGE",
+    "I#I#E#N##",
+    "S#V#R#D##",
+    "H#A###A##",
+    "I#LIZARD#",
+    "M#D###D##",
+    "ANIMALS##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "KONSTAS",
+      "clue": "Unexpected pick for Australia's Boxing Day Test after 18‑month gap",
+      "topic": "sports",
+      "source": {
+        "title": "Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing Day Test",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/australia-cricket-sam-konstas-boxing-day-test-squad-todd-murphy",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "TYNER",
+      "clue": "Pianist whose 1962 debut became a beloved Christmas record",
+      "topic": "entertainment",
+      "source": {
+        "title": "My Christmas ritual at this little London jazz shop has brought so much to my life",
+        "url": "https://www.theguardian.com/music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "STANDARDS",
+      "clue": "What remained flat in the UK’s third‑quarter report",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK living standards stagnated in third quarter of year – ONS",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "MISHIMA",
+      "clue": "Japanese writer whose dramatic suicide sparked worldwide fascination",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Adventures of Natsuko by Yukio Mishima review – everything about the Japanese great’s early novel is a surprise",
+        "url": "https://www.theguardian.com/books/2026/dec/22/the-adventures-of-natsuko-by-yukio-mishima-review-everything-about-the-japanese-greats-early-novel-is-a-surprise",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "VINTAGE",
+      "clue": "Classic car used for a nostalgic Black Country Living Museum tour",
+      "topic": "sports",
+      "source": {
+        "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+        "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "VIVALDI",
+      "clue": "Baroque composer sharing its name with Ukraine’s fifth offensive",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine war briefing: Kyiv says 100 sq km of frontline territory reclaimed across eastern Donbas",
+        "url": "https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "LIZARD",
+      "clue": "Cornish headland at risk of losing protection if regulator ends",
+      "topic": "other",
+      "source": {
+        "title": "What will happen to more than 200 nature reserves if Natural England is abolished?",
+        "url": "https://www.theguardian.com/environment/2026/dec/22/natural-england-abolished-200-nature-reserves",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ANIMALS",
+      "clue": "Creatures that convene for a dramatic sit‑down with humanity",
+      "topic": "entertainment",
+      "source": {
+        "title": "What do you get if you cross a chicken, a rat and a snow leopard? A wild new play, The Animals Come to the Table",
+        "url": "https://www.theguardian.com/stage/2026/dec/22/the-animals-come-to-the-table-wanamaker-playhouse-timberlake-wertenbaker",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KONSTAS"
+        },
+        {
+          "word": "5A",
+          "guess": "VINTAGE"
+        },
+        {
+          "word": "4D",
+          "guess": "MISHIMA"
+        },
+        {
+          "word": "3D",
+          "guess": "STANDARDS"
+        },
+        {
+          "word": "7A",
+          "guess": "ANIMALS"
+        },
+        {
+          "word": "2D",
+          "guess": "TUNES"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "VIVALDI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ANIMALS"
+        },
+        {
+          "word": "2D",
+          "guess": "TYNER"
+        },
+        {
+          "word": "4D",
+          "guess": "MISHIMA"
+        },
+        {
+          "word": "1A",
+          "guess": "KONSTAS"
+        },
+        {
+          "word": "3D",
+          "guess": "STANDARDS"
+        },
+        {
+          "word": "5D",
+          "guess": "VIVALDI"
+        },
+        {
+          "word": "6A",
+          "guess": "LIZARD"
+        },
+        {
+          "word": "5A",
+          "guess": "VINTAGE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "VIVALDI"
+        },
+        {
+          "word": "1A",
+          "guess": "KONSTAS"
+        },
+        {
+          "word": "3D",
+          "guess": "STANDARDS"
+        },
+        {
+          "word": "4D",
+          "guess": "MISHIMA"
+        },
+        {
+          "word": "7A",
+          "guess": "ANIMALS"
+        },
+        {
+          "word": "5A",
+          "guess": "VINTAGE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "TUNES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

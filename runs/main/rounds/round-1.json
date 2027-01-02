@@ -1,0 +1,534 @@
+{
+  "round": 1,
+  "puzzle": {
+    "puzzle_id": "round-1",
+    "news_date": "2026-12-15",
+    "grid": [
+      "###STAGE#",
+      "###H####M",
+      "BREACH##I",
+      "A##R####N",
+      "R##D#R##A",
+      "R###DORAL",
+      "E####O##L",
+      "T####T###",
+      "TETRIS###"
+    ],
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 4,
+        "answer": "STAGE",
+        "clue": "Venue where she spent six decades walking before retiring",
+        "topic": "entertainment",
+        "source": {
+          "title": "Dionne Warwick, 86, announces retirement from performing: ‘My feet are getting a little tired’",
+          "url": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
+          "published_date": "2026-12-15"
+        }
+      },
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "SHARD",
+        "clue": "London glass tower the climber visited before tackling the Eiffel Tower",
+        "topic": "entertainment",
+        "source": {
+          "title": "TV tonight: a thrilling, dizzying climb up the Eiffel Tower",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/15/tv-tonight-a-thrilling-dizzying-climb-up-the-eiffel-tower",
+          "published_date": "2026-12-15"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 9,
+        "answer": "MINALL",
+        "clue": "First‑year mother who earned a micro‑qualification at Bristol’s Hartcliffe campus",
+        "topic": "other",
+        "source": {
+          "title": "University’s first ‘micro-qualification’ graduates: ‘This sort of thing isn’t usually for us’",
+          "url": "https://www.theguardian.com/education/2026/dec/15/bristol-university-micro-qualification-graduates",
+          "published_date": "2026-12-15"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "BREACH",
+        "clue": "What to verify on haveibeenpwned.com after a cyber‑attack",
+        "topic": "other",
+        "source": {
+          "title": "Conversations wrapped: why are Australian companies that get hacked treated as victims when they lose our data?",
+          "url": "https://www.theguardian.com/community/2026/dec/16/conversations-wrapped-australia-cyber-attacks-woolworths-australia-post-businesses-hack-data-breach",
+          "published_date": "2026-12-15"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 1,
+        "answer": "BARRETT",
+        "clue": "All‑Blacks fly‑half moving to Bristol for a late‑career payday",
+        "topic": "sports",
+        "source": {
+          "title": "The Breakdown | Beauden Barrett has attributes to avoid joining list of big-money overseas flops",
+          "url": "https://www.theguardian.com/sport/2026/dec/15/beauden-barrett-has-attributes-to-avoid-joining-list-of-big-money-overseas-flops",
+          "published_date": "2026-12-15"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 5,
+        "col": 6,
+        "answer": "ROOTS",
+        "clue": "USL Championship side that fielded Tommy McCabe in 2026",
+        "topic": "sports",
+        "source": {
+          "title": "Folding clubs, pro-rel plans and $25m expansion fees: has USL become soccer’s wild west?",
+          "url": "https://www.theguardian.com/football/2026/dec/15/usl-club-folding-business-model-oakland-roots",
+          "published_date": "2026-12-15"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 6,
+        "col": 5,
+        "answer": "DORAL",
+        "clue": "Golf resort where Trump’s golden statue greets G20 delegates",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Bruised at home, a Trump-branded G20 keeps the president front and centre on the world stage",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-branded-g20-summit-miami-resorts",
+          "published_date": "2026-12-15"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "TETRIS",
+        "clue": "Block‑stacking game that even AI agents pause to play",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Even AI agents get distracted by video games, study finds",
+          "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+          "published_date": "2026-12-15"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "BARRETT"
+          },
+          {
+            "word": "6A",
+            "guess": "TETRIS"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOTS"
+          },
+          {
+            "word": "5A",
+            "guess": "DORAL"
+          },
+          {
+            "word": "1D",
+            "guess": "SHARD"
+          },
+          {
+            "word": "1A",
+            "guess": "STAGE"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "SHARD"
+          },
+          {
+            "word": "1A",
+            "guess": "STAGE"
+          },
+          {
+            "word": "3D",
+            "guess": "BARRETT"
+          },
+          {
+            "word": "6A",
+            "guess": "TETRIS"
+          },
+          {
+            "word": "3A",
+            "guess": "BREACH"
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6A",
+            "guess": "TETRIS"
+          },
+          {
+            "word": "5A",
+            "guess": "DORAL"
+          },
+          {
+            "word": "3D",
+            "guess": "BARRETT"
+          },
+          {
+            "word": "3A",
+            "guess": "BREACH"
+          },
+          {
+            "word": "1A",
+            "guess": "STAGE"
+          },
+          {
+            "word": "1D",
+            "guess": "SHARD"
+          },
+          {
+            "word": "4D",
+            "guess": "ROOTS"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  },
+  "ideas": {
+    "1A": {
+      "answer": "STAGE",
+      "clue": "Venue where she spent six decades walking before retiring",
+      "article_id": "music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": true
+    },
+    "1D": {
+      "answer": "SHARD",
+      "clue": "London glass tower the climber visited before tackling the Eiffel Tower",
+      "article_id": "tv-and-radio/2026/dec/15/tv-tonight-a-thrilling-dizzying-climb-up-the-eiffel-tower",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "2D": {
+      "answer": "MINALL",
+      "clue": "First‑year mother who earned a micro‑qualification at Bristol’s Hartcliffe campus",
+      "article_id": "education/2026/dec/15/bristol-university-micro-qualification-graduates",
+      "topic": "other",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "3A": {
+      "answer": "BREACH",
+      "clue": "What to verify on haveibeenpwned.com after a cyber‑attack",
+      "article_id": "community/2026/dec/16/conversations-wrapped-australia-cyber-attacks-woolworths-australia-post-businesses-hack-data-breach",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "3D": {
+      "answer": "BARRETT",
+      "clue": "All‑Blacks fly‑half moving to Bristol for a late‑career payday",
+      "article_id": "sport/2026/dec/15/beauden-barrett-has-attributes-to-avoid-joining-list-of-big-money-overseas-flops",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "4D": {
+      "answer": "ROOTS",
+      "clue": "USL Championship side that fielded Tommy McCabe in 2026",
+      "article_id": "football/2026/dec/15/usl-club-folding-business-model-oakland-roots",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "5A": {
+      "answer": "DORAL",
+      "clue": "Golf resort where Trump’s golden statue greets G20 delegates",
+      "article_id": "us-news/2026/dec/15/trump-branded-g20-summit-miami-resorts",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "6A": {
+      "answer": "TETRIS",
+      "clue": "Block‑stacking game that even AI agents pause to play",
+      "article_id": "technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BARRETT",
+          "pattern": "_______"
+        },
+        {
+          "word": "6A",
+          "guess": "TETRIS",
+          "pattern": "T_____"
+        },
+        {
+          "word": "4D",
+          "guess": "ROOTS",
+          "pattern": "____S"
+        },
+        {
+          "word": "5A",
+          "guess": "DORAL",
+          "pattern": "_O___"
+        },
+        {
+          "word": "1D",
+          "guess": "SHARD",
+          "pattern": "_____"
+        },
+        {
+          "word": "1A",
+          "guess": "STAGE",
+          "pattern": "S____"
+        },
+        {
+          "word": "3A",
+          "guess": "",
+          "pattern": "B__A__"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "pattern": "____L_"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SHARD",
+          "pattern": "_____"
+        },
+        {
+          "word": "1A",
+          "guess": "STAGE",
+          "pattern": "S____"
+        },
+        {
+          "word": "3D",
+          "guess": "BARRETT",
+          "pattern": "_______"
+        },
+        {
+          "word": "6A",
+          "guess": "TETRIS",
+          "pattern": "T_____"
+        },
+        {
+          "word": "3A",
+          "guess": "BREACH",
+          "pattern": "B__A__"
+        },
+        {
+          "word": "5A",
+          "guess": "",
+          "pattern": "_____"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "pattern": "______"
+        },
+        {
+          "word": "4D",
+          "guess": "",
+          "pattern": "____S"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "TETRIS",
+          "pattern": "______"
+        },
+        {
+          "word": "5A",
+          "guess": "DORAL",
+          "pattern": "_____"
+        },
+        {
+          "word": "3D",
+          "guess": "BARRETT",
+          "pattern": "______T"
+        },
+        {
+          "word": "3A",
+          "guess": "BREACH",
+          "pattern": "B_____"
+        },
+        {
+          "word": "1A",
+          "guess": "STAGE",
+          "pattern": "_____"
+        },
+        {
+          "word": "1D",
+          "guess": "SHARD",
+          "pattern": "S_A__"
+        },
+        {
+          "word": "4D",
+          "guess": "ROOTS",
+          "pattern": "_O__S"
+        },
+        {
+          "word": "2D",
+          "guess": "",
+          "pattern": "____L_"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ],
+  "learning": {
+    "expected_solves": {
+      "sports_fan": 5.6,
+      "entertainment_fan": 5.6,
+      "current_affairs_fan": 5.75
+    },
+    "forecast_error": 0.152,
+    "distance_from_target": 0.33,
+    "last_change": "nothing on trial",
+    "weight_changes": {
+      "home_topic": [
+        1.7418,
+        1.8286
+      ]
+    },
+    "change": {
+      "action": "add_lesson",
+      "lesson_index": -1,
+      "text": "When many solvers crack >6 words, tone down clue specificity to avoid overly obvious hints.",
+      "oblique_share": -1.0,
+      "evidence": "current_affairs_fan solved 7 of 8 words, indicating clues were too easy for that persona.",
+      "proof": [
+        {
+          "persona": "current_affairs_fan",
+          "word": "1A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "1D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "3A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "3D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "4D",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "5A",
+          "result": "solved"
+        },
+        {
+          "persona": "current_affairs_fan",
+          "word": "6A",
+          "result": "solved"
+        }
+      ],
+      "prediction": "Future puzzles will see current_affairs_fan solving no more than 6 words."
+    },
+    "playbook_version": 1,
+    "lessons": [
+      "When many solvers crack >6 words, tone down clue specificity to avoid overly obvious hints."
+    ],
+    "oblique_share": 0.5
+  }
+}

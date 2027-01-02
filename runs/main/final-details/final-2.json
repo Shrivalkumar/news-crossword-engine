@@ -1,0 +1,216 @@
+{
+  "playbook": "d2ada05f249c",
+  "ideas": {
+    "1D": {
+      "answer": "WESTERN",
+      "clue": "Half of the twin treatment plants slated for a long‑term lease in Victoria",
+      "article_id": "australia-news/2026/dec/22/melbourne-water-bill-cost-jess-wilson-coalition-sewage-privitisation-plan",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "2A": {
+      "answer": "COOPER",
+      "clue": "Podcaster who slammed swimming body’s culture after online flare‑up",
+      "article_id": "sport/2026/dec/22/isaac-cooper-night-swim-podcast-comments-swimming-australia-culture-ntwnfb",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "3D": {
+      "answer": "KATANA",
+      "clue": "Sword Mishima famously brandished in a famous photograph",
+      "article_id": "books/2026/dec/22/the-adventures-of-natsuko-by-yukio-mishima-review-everything-about-the-japanese-greats-early-novel-is-a-surprise",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "4A": {
+      "answer": "ANXIETY",
+      "clue": "Rising dread after a botched audition",
+      "article_id": "tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "5A": {
+      "answer": "IPPR",
+      "clue": "Think‑tank warns AI could cost Britain £110 bn in taxes",
+      "article_id": "technology/2026/dec/22/ai-britain-public-finances-2036",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "6D": {
+      "answer": "MCG",
+      "clue": "Melbourne stadium whose curator turned to high‑tech tracking after a costly test match",
+      "article_id": "sport/2026/dec/22/mcg-curator-melbourne-cricket-ground-pitch-grass-boxing-day-test",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "7A": {
+      "answer": "NPC",
+      "clue": "Abbreviation for the FA’s national performance centre where referees train",
+      "article_id": "football/2026/dec/22/football-association-referees-camp-premier-league",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "8A": {
+      "answer": "GANTRY",
+      "clue": "Structure that seized SpaceX's Starship on its return",
+      "article_id": "science/2026/dec/22/spacex-starship-full-capture",
+      "topic": "other",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "MCG",
+          "pattern": "___"
+        },
+        {
+          "word": "2A",
+          "guess": "COOPER",
+          "pattern": "______"
+        },
+        {
+          "word": "7A",
+          "guess": "NPC",
+          "pattern": "__C"
+        },
+        {
+          "word": "8A",
+          "guess": "TOWERS",
+          "pattern": "______"
+        },
+        {
+          "word": "5A",
+          "guess": "THES",
+          "pattern": "____"
+        },
+        {
+          "word": "4A",
+          "guess": "",
+          "pattern": "_______"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "MCG",
+          "pattern": "___"
+        },
+        {
+          "word": "4A",
+          "guess": "ANXIETY",
+          "pattern": "_______"
+        },
+        {
+          "word": "3D",
+          "guess": "KATANA",
+          "pattern": "_A____"
+        },
+        {
+          "word": "8A",
+          "guess": "GANTRY",
+          "pattern": "_A____"
+        },
+        {
+          "word": "2A",
+          "guess": "COOPER",
+          "pattern": "______"
+        },
+        {
+          "word": "5A",
+          "guess": "FISC",
+          "pattern": "____"
+        },
+        {
+          "word": "7A",
+          "guess": "",
+          "pattern": "__C"
+        },
+        {
+          "word": "1D",
+          "guess": "",
+          "pattern": "_E_T___"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "IPPR",
+          "pattern": "____"
+        },
+        {
+          "word": "8A",
+          "guess": "",
+          "pattern": "______"
+        },
+        {
+          "word": "6D",
+          "guess": "MCG",
+          "pattern": "___"
+        },
+        {
+          "word": "2A",
+          "guess": "COOPER",
+          "pattern": "______"
+        },
+        {
+          "word": "1D",
+          "guess": "WESTERN",
+          "pattern": "_E___R_"
+        },
+        {
+          "word": "7A",
+          "guess": "NPC",
+          "pattern": "N_C"
+        },
+        {
+          "word": "4A",
+          "guess": "",
+          "pattern": "_____T_"
+        },
+        {
+          "word": "3D",
+          "guess": "RAPIER",
+          "pattern": "______"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ],
+  "expected_solves": {
+    "sports_fan": 5.68,
+    "entertainment_fan": 5.73,
+    "current_affairs_fan": 5.73
+  },
+  "forecast_error": 0.167
+}

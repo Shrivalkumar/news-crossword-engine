@@ -1,0 +1,226 @@
+{
+  "playbook": "96f6d07bca52",
+  "ideas": {
+    "1A": {
+      "answer": "KONSTAS",
+      "clue": "Unexpected pick for Australia's Boxing Day Test after 18‑month gap",
+      "article_id": "sport/2026/dec/22/australia-cricket-sam-konstas-boxing-day-test-squad-todd-murphy",
+      "topic": "sports",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": false
+    },
+    "2D": {
+      "answer": "TYNER",
+      "clue": "Pianist whose 1962 debut became a beloved Christmas record",
+      "article_id": "music/2026/dec/22/my-christmas-ritual-at-this-little-london-jazz-shop-has-brought-so-much-to-my-life",
+      "topic": "entertainment",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "3D": {
+      "answer": "STANDARDS",
+      "clue": "What remained flat in the UK’s third‑quarter report",
+      "article_id": "uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": true
+    },
+    "4D": {
+      "answer": "MISHIMA",
+      "clue": "Japanese writer whose dramatic suicide sparked worldwide fascination",
+      "article_id": "books/2026/dec/22/the-adventures-of-natsuko-by-yukio-mishima-review-everything-about-the-japanese-greats-early-novel-is-a-surprise",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "oblique",
+      "everyday": false
+    },
+    "5A": {
+      "answer": "VINTAGE",
+      "clue": "Classic car used for a nostalgic Black Country Living Museum tour",
+      "article_id": "football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+      "topic": "sports",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": true
+    },
+    "5D": {
+      "answer": "VIVALDI",
+      "clue": "Baroque composer sharing its name with Ukraine’s fifth offensive",
+      "article_id": "world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas",
+      "topic": "current_affairs",
+      "depth": "body",
+      "style": "oblique",
+      "everyday": false
+    },
+    "6A": {
+      "answer": "LIZARD",
+      "clue": "Cornish headland at risk of losing protection if regulator ends",
+      "article_id": "environment/2026/dec/22/natural-england-abolished-200-nature-reserves",
+      "topic": "other",
+      "depth": "body",
+      "style": "direct",
+      "everyday": false
+    },
+    "7A": {
+      "answer": "ANIMALS",
+      "clue": "Creatures that convene for a dramatic sit‑down with humanity",
+      "article_id": "stage/2026/dec/22/the-animals-come-to-the-table-wanamaker-playhouse-timberlake-wertenbaker",
+      "topic": "entertainment",
+      "depth": "headline",
+      "style": "direct",
+      "everyday": true
+    }
+  },
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KONSTAS",
+          "pattern": "_______"
+        },
+        {
+          "word": "5A",
+          "guess": "VINTAGE",
+          "pattern": "_______"
+        },
+        {
+          "word": "4D",
+          "guess": "MISHIMA",
+          "pattern": "_______"
+        },
+        {
+          "word": "3D",
+          "guess": "STANDARDS",
+          "pattern": "S_A______"
+        },
+        {
+          "word": "7A",
+          "guess": "ANIMALS",
+          "pattern": "A_____S"
+        },
+        {
+          "word": "2D",
+          "guess": "TUNES",
+          "pattern": "T_N__"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "pattern": "____R_"
+        },
+        {
+          "word": "5D",
+          "guess": "VIVALDI",
+          "pattern": "V_____I"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ANIMALS",
+          "pattern": "_______"
+        },
+        {
+          "word": "2D",
+          "guess": "TYNER",
+          "pattern": "_____"
+        },
+        {
+          "word": "4D",
+          "guess": "MISHIMA",
+          "pattern": "______A"
+        },
+        {
+          "word": "1A",
+          "guess": "KONSTAS",
+          "pattern": "____T__"
+        },
+        {
+          "word": "3D",
+          "guess": "STANDARDS",
+          "pattern": "S_______S"
+        },
+        {
+          "word": "5D",
+          "guess": "VIVALDI",
+          "pattern": "______I"
+        },
+        {
+          "word": "6A",
+          "guess": "LIZARD",
+          "pattern": "L___R_"
+        },
+        {
+          "word": "5A",
+          "guess": "VINTAGE",
+          "pattern": "V_N_A__"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "VIVALDI",
+          "pattern": "_______"
+        },
+        {
+          "word": "1A",
+          "guess": "KONSTAS",
+          "pattern": "_______"
+        },
+        {
+          "word": "3D",
+          "guess": "STANDARDS",
+          "pattern": "S________"
+        },
+        {
+          "word": "4D",
+          "guess": "MISHIMA",
+          "pattern": "_______"
+        },
+        {
+          "word": "7A",
+          "guess": "ANIMALS",
+          "pattern": "A_I___S"
+        },
+        {
+          "word": "5A",
+          "guess": "VINTAGE",
+          "pattern": "V___A__"
+        },
+        {
+          "word": "6A",
+          "guess": "",
+          "pattern": "L___R_"
+        },
+        {
+          "word": "2D",
+          "guess": "TUNES",
+          "pattern": "T_N__"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ],
+  "expected_solves": {
+    "sports_fan": 4.0,
+    "entertainment_fan": 4.0,
+    "current_affairs_fan": 4.0
+  },
+  "forecast_error": 0.25
+}

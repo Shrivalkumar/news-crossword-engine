@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-20",
+  "grid": [
+    "STEWART##",
+    "##L##O###",
+    "##E##M#R#",
+    "##P#LABOR",
+    "##H##N#B#",
+    "MCALPINE#",
+    "O#N##A#R#",
+    "O#T####T#",
+    "N#S#DANSO"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "STEWART",
+      "clue": "Actor who hoisted a six‑year‑old on his shoulder in a classic Christmas film",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Everyone wants to believe in angels’: the making of It’s a Wonderful Life at 80",
+        "url": "https://www.theguardian.com/film/2026/dec/20/its-a-wonderful-life-making-at-80",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ELEPHANTS",
+      "clue": "Large mammals observed using bark and leaves as natural medicine",
+      "topic": "other",
+      "source": {
+        "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+        "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "ROMANIA",
+      "clue": "Eastern European country blaming Russia for Black Sea drone attacks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea",
+        "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-war-briefing-romania-has-no-doubt-russia-is-responsible-for-drone-attacks-on-black-sea",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "ROBERTS",
+      "clue": "Olympic climber who likens his training warehouse to a secret lair",
+      "topic": "sports",
+      "source": {
+        "title": "Olympics hero Toby Roberts on his year of hell: ‘I questioned if I would ever climb again’",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/olympics-hero-toby-roberts-interview-climbing",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "LABOR",
+      "clue": "Party that announced an £800 million cut to research grants",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Labor’s $800m research funding cuts are ‘economic self-harm’, postgraduate groups say",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "MCALPINE",
+      "clue": "Construction firm where Mick Rooney’s father worked as a steel foreman",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mick Rooney obituary",
+        "url": "https://www.theguardian.com/artanddesign/2026/dec/20/mick-rooney-obituary",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "MOON",
+      "clue": "Celestial body some athletes claim was faked in 1969",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Mom, there’s no way’: why do some pro athletes think the US moon landing was fake?",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/sports-athletes-moon-landing-conspiracy-theory",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "DANSO",
+      "clue": "Defender who turned a shaky start into a last‑minute equaliser",
+      "topic": "sports",
+      "source": {
+        "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
+        "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ROBERTS"
+        },
+        {
+          "word": "6D",
+          "guess": "MOON"
+        },
+        {
+          "word": "2D",
+          "guess": "ELEPHANTS"
+        },
+        {
+          "word": "5A",
+          "guess": "LABOR"
+        },
+        {
+          "word": "3D",
+          "guess": "ROMANIA"
+        },
+        {
+          "word": "7A",
+          "guess": "DANSO"
+        },
+        {
+          "word": "1A",
+          "guess": "STEWART"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "STEWART"
+        },
+        {
+          "word": "5A",
+          "guess": "LABOR"
+        },
+        {
+          "word": "6D",
+          "guess": "MOON"
+        },
+        {
+          "word": "6A",
+          "guess": "MCALPINE"
+        },
+        {
+          "word": "3D",
+          "guess": "ROMANIA"
+        },
+        {
+          "word": "2D",
+          "guess": "ELEPHANTS"
+        },
+        {
+          "word": "4D",
+          "guess": "ROBERTS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "MOON"
+        },
+        {
+          "word": "3D",
+          "guess": "ROMANIA"
+        },
+        {
+          "word": "2D",
+          "guess": "ELEPHANTS"
+        },
+        {
+          "word": "5A",
+          "guess": "LABOR"
+        },
+        {
+          "word": "4D",
+          "guess": "ROBERTS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
